@@ -1,0 +1,2290 @@
+series,dwelling_type,quarter_end,median_weekly_rent,bond_count
+Metro,1 bedroom flat,1999-06-30,130.0,3618
+Metro,1 bedroom flat,1999-09-30,135.0,3902
+Metro,1 bedroom flat,1999-12-31,135.0,3747
+Metro,1 bedroom flat,2000-03-31,138.0,4546
+Metro,1 bedroom flat,2000-06-30,140.0,3907
+Metro,1 bedroom flat,2000-09-30,145.0,4289
+Metro,1 bedroom flat,2000-12-31,150.0,3750
+Metro,1 bedroom flat,2001-03-31,150.0,4875
+Metro,1 bedroom flat,2001-06-30,150.0,3872
+Metro,1 bedroom flat,2001-09-30,160.0,4148
+Metro,1 bedroom flat,2001-12-31,160.0,3844
+Metro,1 bedroom flat,2002-03-31,161.0,5000
+Metro,1 bedroom flat,2002-06-30,160.0,4001
+Metro,1 bedroom flat,2002-09-30,165.0,4422
+Metro,1 bedroom flat,2002-12-31,165.0,3848
+Metro,1 bedroom flat,2003-03-31,170.0,5454
+Metro,1 bedroom flat,2003-06-30,170.0,4138
+Metro,1 bedroom flat,2003-09-30,170.0,4523
+Metro,1 bedroom flat,2003-12-31,170.0,4062
+Metro,1 bedroom flat,2004-03-31,180.0,5833
+Metro,1 bedroom flat,2004-06-30,180.0,3816
+Metro,1 bedroom flat,2004-09-30,180.0,4834
+Metro,1 bedroom flat,2004-12-31,180.0,4217
+Metro,1 bedroom flat,2005-03-31,190.0,5819
+Metro,1 bedroom flat,2005-06-30,185.0,4637
+Metro,1 bedroom flat,2005-09-30,190.0,5132
+Metro,1 bedroom flat,2005-12-31,190.0,4058
+Metro,1 bedroom flat,2006-03-31,200.0,5678
+Metro,1 bedroom flat,2006-06-30,200.0,4286
+Metro,1 bedroom flat,2006-09-30,200.0,4693
+Metro,1 bedroom flat,2006-12-31,210.0,4135
+Metro,1 bedroom flat,2007-03-31,220.0,5527
+Metro,1 bedroom flat,2007-06-30,230.0,4340
+Metro,1 bedroom flat,2007-09-30,230.0,4399
+Metro,1 bedroom flat,2007-12-31,230.0,3792
+Metro,1 bedroom flat,2008-03-31,250.0,5222
+Metro,1 bedroom flat,2008-06-30,260.0,4427
+Metro,1 bedroom flat,2008-09-30,260.0,4459
+Metro,1 bedroom flat,2008-12-31,260.0,4167
+Metro,1 bedroom flat,2009-03-31,270.0,5351
+Metro,1 bedroom flat,2009-06-30,275.0,4524
+Metro,1 bedroom flat,2009-09-30,280.0,5215
+Metro,1 bedroom flat,2009-12-31,280.0,4548
+Metro,1 bedroom flat,2010-03-31,286.0,5753
+Metro,1 bedroom flat,2010-06-30,290.0,4516
+Metro,1 bedroom flat,2010-09-30,290.0,5029
+Metro,1 bedroom flat,2010-12-31,290.0,4808
+Metro,1 bedroom flat,2011-03-31,295.0,6219
+Metro,1 bedroom flat,2011-06-30,300.0,4779
+Metro,1 bedroom flat,2011-09-30,300.0,5610
+Metro,1 bedroom flat,2011-12-31,300.0,4975
+Metro,1 bedroom flat,2012-03-31,305.0,6616
+Metro,1 bedroom flat,2012-06-30,306.0,5159
+Metro,1 bedroom flat,2012-09-30,300.0,5835
+Metro,1 bedroom flat,2012-12-31,300.0,5438
+Metro,1 bedroom flat,2013-03-31,310.0,7366
+Metro,1 bedroom flat,2013-06-30,315.0,6087
+Metro,1 bedroom flat,2013-09-30,315.0,6822
+Metro,1 bedroom flat,2013-12-31,320.0,6304
+Metro,1 bedroom flat,2014-03-31,320.0,7648
+Metro,1 bedroom flat,2014-06-30,320.0,6155
+Metro,1 bedroom flat,2014-09-30,320.0,7469
+Metro,1 bedroom flat,2014-12-31,320.0,6238
+Metro,1 bedroom flat,2015-03-31,320.0,8746
+Metro,1 bedroom flat,2015-06-30,330.0,6079
+Metro,1 bedroom flat,2015-09-30,330.0,7972
+Metro,1 bedroom flat,2015-12-31,330.0,6898
+Metro,1 bedroom flat,2016-03-31,340.0,8436
+Metro,1 bedroom flat,2016-06-30,340.0,6875
+Metro,1 bedroom flat,2016-09-30,340.0,8183
+Metro,1 bedroom flat,2016-12-31,340.0,7048
+Metro,1 bedroom flat,2017-03-31,350.0,9185
+Metro,1 bedroom flat,2017-06-30,350.0,7002
+Metro,1 bedroom flat,2017-09-30,360.0,7815
+Metro,1 bedroom flat,2017-12-31,365.0,7034
+Metro,1 bedroom flat,2018-03-31,370.0,8781
+Metro,1 bedroom flat,2018-06-30,370.0,6848
+Metro,1 bedroom flat,2018-09-30,370.0,7914
+Metro,1 bedroom flat,2018-12-31,370.0,6957
+Metro,1 bedroom flat,2019-03-31,380.0,8534
+Metro,1 bedroom flat,2019-06-30,380.0,6512
+Metro,1 bedroom flat,2019-09-30,380.0,8026
+Metro,1 bedroom flat,2019-12-31,375.0,7172
+Metro,1 bedroom flat,2020-03-31,380.0,9229
+Metro,1 bedroom flat,2020-06-30,350.0,7046
+Metro,1 bedroom flat,2020-09-30,350.0,7450
+Metro,1 bedroom flat,2020-12-31,325.0,9129
+Metro,1 bedroom flat,2021-03-31,320.0,11514
+Metro,1 bedroom flat,2021-06-30,310.0,9987
+Metro,1 bedroom flat,2021-09-30,315.0,8668
+Metro,1 bedroom flat,2021-12-31,320.0,9044
+Metro,1 bedroom flat,2022-03-31,335.0,11041
+Metro,1 bedroom flat,2022-06-30,350.0,8547
+Metro,1 bedroom flat,2022-09-30,370.0,9026
+Metro,1 bedroom flat,2022-12-31,390.0,7714
+Metro,1 bedroom flat,2023-03-31,420.0,9002
+Metro,1 bedroom flat,2023-06-30,430.0,7058
+Metro,1 bedroom flat,2023-09-30,450.0,8165
+Metro,1 bedroom flat,2023-12-31,450.0,6947
+Metro,1 bedroom flat,2024-03-31,485.0,8711
+Metro,1 bedroom flat,2024-06-30,470.0,7309
+Metro,1 bedroom flat,2024-09-30,479.0,8352
+Metro,1 bedroom flat,2024-12-31,470.0,7151
+Metro,1 bedroom flat,2025-03-31,500.0,9308
+Metro,1 bedroom flat,2025-06-30,490.0,6924
+Metro,1 bedroom flat,2025-09-30,500.0,8012
+Metro,1 bedroom flat,2025-12-31,500.0,7054
+Metro,1 bedroom flat,2026-03-31,550.0,9111
+Metro,1 bedroom flat,2026-06-30,520.0,6293
+Metro,2 bedroom flat,1999-06-30,160.0,7904
+Metro,2 bedroom flat,1999-09-30,165.0,8165
+Metro,2 bedroom flat,1999-12-31,165.0,8148
+Metro,2 bedroom flat,2000-03-31,175.0,10021
+Metro,2 bedroom flat,2000-06-30,170.0,8021
+Metro,2 bedroom flat,2000-09-30,175.0,8750
+Metro,2 bedroom flat,2000-12-31,180.0,8104
+Metro,2 bedroom flat,2001-03-31,185.0,10134
+Metro,2 bedroom flat,2001-06-30,185.0,8040
+Metro,2 bedroom flat,2001-09-30,185.0,8540
+Metro,2 bedroom flat,2001-12-31,190.0,8132
+Metro,2 bedroom flat,2002-03-31,200.0,10219
+Metro,2 bedroom flat,2002-06-30,190.0,8011
+Metro,2 bedroom flat,2002-09-30,195.0,8701
+Metro,2 bedroom flat,2002-12-31,195.0,8220
+Metro,2 bedroom flat,2003-03-31,205.0,10832
+Metro,2 bedroom flat,2003-06-30,200.0,8169
+Metro,2 bedroom flat,2003-09-30,200.0,8877
+Metro,2 bedroom flat,2003-12-31,200.0,8268
+Metro,2 bedroom flat,2004-03-31,220.0,10938
+Metro,2 bedroom flat,2004-06-30,210.0,7455
+Metro,2 bedroom flat,2004-09-30,210.0,8899
+Metro,2 bedroom flat,2004-12-31,210.0,8334
+Metro,2 bedroom flat,2005-03-31,225.0,10492
+Metro,2 bedroom flat,2005-06-30,220.0,8439
+Metro,2 bedroom flat,2005-09-30,220.0,9135
+Metro,2 bedroom flat,2005-12-31,225.0,7976
+Metro,2 bedroom flat,2006-03-31,235.0,9794
+Metro,2 bedroom flat,2006-06-30,235.0,7531
+Metro,2 bedroom flat,2006-09-30,240.0,8189
+Metro,2 bedroom flat,2006-12-31,245.0,7439
+Metro,2 bedroom flat,2007-03-31,260.0,9340
+Metro,2 bedroom flat,2007-06-30,260.0,7424
+Metro,2 bedroom flat,2007-09-30,275.0,7570
+Metro,2 bedroom flat,2007-12-31,280.0,7192
+Metro,2 bedroom flat,2008-03-31,295.0,9072
+Metro,2 bedroom flat,2008-06-30,300.0,7503
+Metro,2 bedroom flat,2008-09-30,310.0,7856
+Metro,2 bedroom flat,2008-12-31,310.0,7570
+Metro,2 bedroom flat,2009-03-31,320.0,8627
+Metro,2 bedroom flat,2009-06-30,320.0,7398
+Metro,2 bedroom flat,2009-09-30,325.0,8407
+Metro,2 bedroom flat,2009-12-31,325.0,8018
+Metro,2 bedroom flat,2010-03-31,340.0,9547
+Metro,2 bedroom flat,2010-06-30,340.0,8241
+Metro,2 bedroom flat,2010-09-30,345.0,9098
+Metro,2 bedroom flat,2010-12-31,345.0,8888
+Metro,2 bedroom flat,2011-03-31,355.0,10500
+Metro,2 bedroom flat,2011-06-30,350.0,8485
+Metro,2 bedroom flat,2011-09-30,350.0,10013
+Metro,2 bedroom flat,2011-12-31,350.0,9348
+Metro,2 bedroom flat,2012-03-31,360.0,12065
+Metro,2 bedroom flat,2012-06-30,360.0,9865
+Metro,2 bedroom flat,2012-09-30,355.0,10954
+Metro,2 bedroom flat,2012-12-31,355.0,10579
+Metro,2 bedroom flat,2013-03-31,370.0,13377
+Metro,2 bedroom flat,2013-06-30,360.0,10912
+Metro,2 bedroom flat,2013-09-30,360.0,11788
+Metro,2 bedroom flat,2013-12-31,365.0,11176
+Metro,2 bedroom flat,2014-03-31,380.0,14455
+Metro,2 bedroom flat,2014-06-30,360.0,11196
+Metro,2 bedroom flat,2014-09-30,373.0,12454
+Metro,2 bedroom flat,2014-12-31,370.0,12250
+Metro,2 bedroom flat,2015-03-31,390.0,14438
+Metro,2 bedroom flat,2015-06-30,380.0,12233
+Metro,2 bedroom flat,2015-09-30,390.0,12850
+Metro,2 bedroom flat,2015-12-31,380.0,12363
+Metro,2 bedroom flat,2016-03-31,400.0,15747
+Metro,2 bedroom flat,2016-06-30,390.0,12086
+Metro,2 bedroom flat,2016-09-30,400.0,14222
+Metro,2 bedroom flat,2016-12-31,400.0,12982
+Metro,2 bedroom flat,2017-03-31,420.0,15925
+Metro,2 bedroom flat,2017-06-30,410.0,12419
+Metro,2 bedroom flat,2017-09-30,420.0,13467
+Metro,2 bedroom flat,2017-12-31,420.0,12611
+Metro,2 bedroom flat,2018-03-31,440.0,15772
+Metro,2 bedroom flat,2018-06-30,425.0,12203
+Metro,2 bedroom flat,2018-09-30,435.0,13419
+Metro,2 bedroom flat,2018-12-31,430.0,12148
+Metro,2 bedroom flat,2019-03-31,450.0,15762
+Metro,2 bedroom flat,2019-06-30,430.0,11805
+Metro,2 bedroom flat,2019-09-30,445.0,13264
+Metro,2 bedroom flat,2019-12-31,440.0,12822
+Metro,2 bedroom flat,2020-03-31,460.0,16468
+Metro,2 bedroom flat,2020-06-30,420.0,11397
+Metro,2 bedroom flat,2020-09-30,415.0,12125
+Metro,2 bedroom flat,2020-12-31,400.0,15680
+Metro,2 bedroom flat,2021-03-31,400.0,20214
+Metro,2 bedroom flat,2021-06-30,390.0,16878
+Metro,2 bedroom flat,2021-09-30,395.0,14402
+Metro,2 bedroom flat,2021-12-31,400.0,15213
+Metro,2 bedroom flat,2022-03-31,425.0,18848
+Metro,2 bedroom flat,2022-06-30,435.0,14572
+Metro,2 bedroom flat,2022-09-30,450.0,15684
+Metro,2 bedroom flat,2022-12-31,460.0,13617
+Metro,2 bedroom flat,2023-03-31,520.0,14996
+Metro,2 bedroom flat,2023-06-30,525.0,11837
+Metro,2 bedroom flat,2023-09-30,550.0,12757
+Metro,2 bedroom flat,2023-12-31,550.0,11557
+Metro,2 bedroom flat,2024-03-31,600.0,14377
+Metro,2 bedroom flat,2024-06-30,580.0,11170
+Metro,2 bedroom flat,2024-09-30,580.0,12984
+Metro,2 bedroom flat,2024-12-31,575.0,11661
+Metro,2 bedroom flat,2025-03-31,625.0,15307
+Metro,2 bedroom flat,2025-06-30,600.0,10897
+Metro,2 bedroom flat,2025-09-30,600.0,12564
+Metro,2 bedroom flat,2025-12-31,600.0,11293
+Metro,2 bedroom flat,2026-03-31,650.0,14707
+Metro,2 bedroom flat,2026-06-30,620.0,10107
+Metro,2 bedroom house,1999-06-30,190.0,2175
+Metro,2 bedroom house,1999-09-30,195.0,2380
+Metro,2 bedroom house,1999-12-31,200.0,2239
+Metro,2 bedroom house,2000-03-31,200.0,2777
+Metro,2 bedroom house,2000-06-30,200.0,2252
+Metro,2 bedroom house,2000-09-30,205.0,2437
+Metro,2 bedroom house,2000-12-31,210.0,2191
+Metro,2 bedroom house,2001-03-31,220.0,2622
+Metro,2 bedroom house,2001-06-30,210.0,2158
+Metro,2 bedroom house,2001-09-30,220.0,2266
+Metro,2 bedroom house,2001-12-31,220.0,2187
+Metro,2 bedroom house,2002-03-31,230.0,2484
+Metro,2 bedroom house,2002-06-30,220.0,2160
+Metro,2 bedroom house,2002-09-30,220.0,2289
+Metro,2 bedroom house,2002-12-31,225.0,2157
+Metro,2 bedroom house,2003-03-31,230.0,2593
+Metro,2 bedroom house,2003-06-30,220.0,2149
+Metro,2 bedroom house,2003-09-30,225.0,2253
+Metro,2 bedroom house,2003-12-31,230.0,2128
+Metro,2 bedroom house,2004-03-31,235.0,2499
+Metro,2 bedroom house,2004-06-30,230.0,1750
+Metro,2 bedroom house,2004-09-30,230.0,2033
+Metro,2 bedroom house,2004-12-31,238.0,1949
+Metro,2 bedroom house,2005-03-31,240.0,2162
+Metro,2 bedroom house,2005-06-30,240.0,1938
+Metro,2 bedroom house,2005-09-30,235.0,2146
+Metro,2 bedroom house,2005-12-31,245.0,1864
+Metro,2 bedroom house,2006-03-31,250.0,2155
+Metro,2 bedroom house,2006-06-30,250.0,2002
+Metro,2 bedroom house,2006-09-30,250.0,2226
+Metro,2 bedroom house,2006-12-31,260.0,2011
+Metro,2 bedroom house,2007-03-31,275.0,2287
+Metro,2 bedroom house,2007-06-30,280.0,1902
+Metro,2 bedroom house,2007-09-30,280.0,1991
+Metro,2 bedroom house,2007-12-31,295.0,1812
+Metro,2 bedroom house,2008-03-31,310.0,2028
+Metro,2 bedroom house,2008-06-30,320.0,1905
+Metro,2 bedroom house,2008-09-30,330.0,2043
+Metro,2 bedroom house,2008-12-31,330.0,1990
+Metro,2 bedroom house,2009-03-31,335.0,1991
+Metro,2 bedroom house,2009-06-30,330.0,1841
+Metro,2 bedroom house,2009-09-30,330.0,1985
+Metro,2 bedroom house,2009-12-31,335.0,1998
+Metro,2 bedroom house,2010-03-31,350.0,2257
+Metro,2 bedroom house,2010-06-30,350.0,1903
+Metro,2 bedroom house,2010-09-30,350.0,2164
+Metro,2 bedroom house,2010-12-31,360.0,2121
+Metro,2 bedroom house,2011-03-31,360.0,2326
+Metro,2 bedroom house,2011-06-30,355.0,2065
+Metro,2 bedroom house,2011-09-30,360.0,2234
+Metro,2 bedroom house,2011-12-31,360.0,2070
+Metro,2 bedroom house,2012-03-31,370.0,2189
+Metro,2 bedroom house,2012-06-30,360.0,2095
+Metro,2 bedroom house,2012-09-30,360.0,2258
+Metro,2 bedroom house,2012-12-31,380.0,2205
+Metro,2 bedroom house,2013-03-31,380.0,2242
+Metro,2 bedroom house,2013-06-30,370.0,2117
+Metro,2 bedroom house,2013-09-30,380.0,2365
+Metro,2 bedroom house,2013-12-31,380.0,2144
+Metro,2 bedroom house,2014-03-31,380.0,2355
+Metro,2 bedroom house,2014-06-30,380.0,1993
+Metro,2 bedroom house,2014-09-30,390.0,2229
+Metro,2 bedroom house,2014-12-31,390.0,1929
+Metro,2 bedroom house,2015-03-31,400.0,2243
+Metro,2 bedroom house,2015-06-30,395.0,1919
+Metro,2 bedroom house,2015-09-30,395.0,2162
+Metro,2 bedroom house,2015-12-31,400.0,2241
+Metro,2 bedroom house,2016-03-31,410.0,2337
+Metro,2 bedroom house,2016-06-30,400.0,2128
+Metro,2 bedroom house,2016-09-30,410.0,2534
+Metro,2 bedroom house,2016-12-31,400.0,2003
+Metro,2 bedroom house,2017-03-31,430.0,2275
+Metro,2 bedroom house,2017-06-30,410.0,1926
+Metro,2 bedroom house,2017-09-30,420.0,2100
+Metro,2 bedroom house,2017-12-31,420.0,1957
+Metro,2 bedroom house,2018-03-31,450.0,2134
+Metro,2 bedroom house,2018-06-30,430.0,1895
+Metro,2 bedroom house,2018-09-30,430.0,2064
+Metro,2 bedroom house,2018-12-31,445.0,2091
+Metro,2 bedroom house,2019-03-31,440.0,2429
+Metro,2 bedroom house,2019-06-30,430.0,2058
+Metro,2 bedroom house,2019-09-30,440.0,1961
+Metro,2 bedroom house,2019-12-31,450.0,1964
+Metro,2 bedroom house,2020-03-31,450.0,1860
+Metro,2 bedroom house,2020-06-30,420.0,2013
+Metro,2 bedroom house,2020-09-30,445.0,1752
+Metro,2 bedroom house,2020-12-31,470.0,1941
+Metro,2 bedroom house,2021-03-31,460.0,2210
+Metro,2 bedroom house,2021-06-30,440.0,1687
+Metro,2 bedroom house,2021-09-30,450.0,1861
+Metro,2 bedroom house,2021-12-31,445.0,2080
+Metro,2 bedroom house,2022-03-31,470.0,2148
+Metro,2 bedroom house,2022-06-30,450.0,2086
+Metro,2 bedroom house,2022-09-30,475.0,1995
+Metro,2 bedroom house,2022-12-31,500.0,1584
+Metro,2 bedroom house,2023-03-31,490.0,2040
+Metro,2 bedroom house,2023-06-30,500.0,1853
+Metro,2 bedroom house,2023-09-30,520.0,1783
+Metro,2 bedroom house,2023-12-31,531.0,1703
+Metro,2 bedroom house,2024-03-31,575.0,1281
+Metro,2 bedroom house,2024-06-30,550.0,1684
+Metro,2 bedroom house,2024-09-30,574.0,1490
+Metro,2 bedroom house,2024-12-31,560.0,1747
+Metro,2 bedroom house,2025-03-31,550.0,2102
+Metro,2 bedroom house,2025-06-30,550.0,1883
+Metro,2 bedroom house,2025-09-30,570.0,1808
+Metro,2 bedroom house,2025-12-31,580.0,1698
+Metro,2 bedroom house,2026-03-31,610.0,1294
+Metro,2 bedroom house,2026-06-30,650.0,1193
+Metro,3 bedroom flat,1999-06-30,210.0,1687
+Metro,3 bedroom flat,1999-09-30,220.0,1771
+Metro,3 bedroom flat,1999-12-31,220.0,1834
+Metro,3 bedroom flat,2000-03-31,225.0,2213
+Metro,3 bedroom flat,2000-06-30,220.0,1766
+Metro,3 bedroom flat,2000-09-30,220.0,2014
+Metro,3 bedroom flat,2000-12-31,225.0,1919
+Metro,3 bedroom flat,2001-03-31,240.0,2454
+Metro,3 bedroom flat,2001-06-30,230.0,1872
+Metro,3 bedroom flat,2001-09-30,230.0,2026
+Metro,3 bedroom flat,2001-12-31,240.0,1988
+Metro,3 bedroom flat,2002-03-31,250.0,2480
+Metro,3 bedroom flat,2002-06-30,240.0,1905
+Metro,3 bedroom flat,2002-09-30,240.0,2197
+Metro,3 bedroom flat,2002-12-31,245.0,2131
+Metro,3 bedroom flat,2003-03-31,250.0,2866
+Metro,3 bedroom flat,2003-06-30,240.0,2082
+Metro,3 bedroom flat,2003-09-30,245.0,2382
+Metro,3 bedroom flat,2003-12-31,250.0,2244
+Metro,3 bedroom flat,2004-03-31,260.0,2943
+Metro,3 bedroom flat,2004-06-30,240.0,2018
+Metro,3 bedroom flat,2004-09-30,250.0,2368
+Metro,3 bedroom flat,2004-12-31,250.0,2402
+Metro,3 bedroom flat,2005-03-31,260.0,2875
+Metro,3 bedroom flat,2005-06-30,250.0,2381
+Metro,3 bedroom flat,2005-09-30,250.0,2579
+Metro,3 bedroom flat,2005-12-31,260.0,2229
+Metro,3 bedroom flat,2006-03-31,275.0,2583
+Metro,3 bedroom flat,2006-06-30,260.0,2047
+Metro,3 bedroom flat,2006-09-30,270.0,2306
+Metro,3 bedroom flat,2006-12-31,270.0,2073
+Metro,3 bedroom flat,2007-03-31,295.0,2785
+Metro,3 bedroom flat,2007-06-30,295.0,2156
+Metro,3 bedroom flat,2007-09-30,300.0,2174
+Metro,3 bedroom flat,2007-12-31,310.0,2105
+Metro,3 bedroom flat,2008-03-31,320.0,2573
+Metro,3 bedroom flat,2008-06-30,340.0,2247
+Metro,3 bedroom flat,2008-09-30,340.0,2224
+Metro,3 bedroom flat,2008-12-31,340.0,2266
+Metro,3 bedroom flat,2009-03-31,350.0,2483
+Metro,3 bedroom flat,2009-06-30,345.0,2218
+Metro,3 bedroom flat,2009-09-30,350.0,2557
+Metro,3 bedroom flat,2009-12-31,360.0,2447
+Metro,3 bedroom flat,2010-03-31,370.0,2704
+Metro,3 bedroom flat,2010-06-30,360.0,2468
+Metro,3 bedroom flat,2010-09-30,369.0,2677
+Metro,3 bedroom flat,2010-12-31,375.0,2636
+Metro,3 bedroom flat,2011-03-31,390.0,2926
+Metro,3 bedroom flat,2011-06-30,370.0,2400
+Metro,3 bedroom flat,2011-09-30,380.0,3093
+Metro,3 bedroom flat,2011-12-31,380.0,2918
+Metro,3 bedroom flat,2012-03-31,390.0,3511
+Metro,3 bedroom flat,2012-06-30,380.0,3053
+Metro,3 bedroom flat,2012-09-30,380.0,3099
+Metro,3 bedroom flat,2012-12-31,380.0,2954
+Metro,3 bedroom flat,2013-03-31,398.0,3849
+Metro,3 bedroom flat,2013-06-30,380.0,3129
+Metro,3 bedroom flat,2013-09-30,380.0,3227
+Metro,3 bedroom flat,2013-12-31,395.0,3162
+Metro,3 bedroom flat,2014-03-31,410.0,4093
+Metro,3 bedroom flat,2014-06-30,380.0,3524
+Metro,3 bedroom flat,2014-09-30,400.0,3334
+Metro,3 bedroom flat,2014-12-31,400.0,3385
+Metro,3 bedroom flat,2015-03-31,420.0,3918
+Metro,3 bedroom flat,2015-06-30,400.0,3223
+Metro,3 bedroom flat,2015-09-30,415.0,3713
+Metro,3 bedroom flat,2015-12-31,415.0,3173
+Metro,3 bedroom flat,2016-03-31,440.0,3710
+Metro,3 bedroom flat,2016-06-30,420.0,2978
+Metro,3 bedroom flat,2016-09-30,439.0,3959
+Metro,3 bedroom flat,2016-12-31,430.0,3354
+Metro,3 bedroom flat,2017-03-31,450.0,3832
+Metro,3 bedroom flat,2017-06-30,440.0,3165
+Metro,3 bedroom flat,2017-09-30,450.0,3500
+Metro,3 bedroom flat,2017-12-31,450.0,3388
+Metro,3 bedroom flat,2018-03-31,480.0,3943
+Metro,3 bedroom flat,2018-06-30,450.0,3419
+Metro,3 bedroom flat,2018-09-30,460.0,3503
+Metro,3 bedroom flat,2018-12-31,460.0,3254
+Metro,3 bedroom flat,2019-03-31,490.0,3911
+Metro,3 bedroom flat,2019-06-30,480.0,2987
+Metro,3 bedroom flat,2019-09-30,470.0,3341
+Metro,3 bedroom flat,2019-12-31,475.0,3334
+Metro,3 bedroom flat,2020-03-31,495.0,4238
+Metro,3 bedroom flat,2020-06-30,465.0,2846
+Metro,3 bedroom flat,2020-09-30,490.0,2716
+Metro,3 bedroom flat,2020-12-31,480.0,3809
+Metro,3 bedroom flat,2021-03-31,495.0,4744
+Metro,3 bedroom flat,2021-06-30,480.0,4060
+Metro,3 bedroom flat,2021-09-30,480.0,3681
+Metro,3 bedroom flat,2021-12-31,500.0,3361
+Metro,3 bedroom flat,2022-03-31,500.0,4626
+Metro,3 bedroom flat,2022-06-30,500.0,3727
+Metro,3 bedroom flat,2022-09-30,520.0,4073
+Metro,3 bedroom flat,2022-12-31,525.0,3781
+Metro,3 bedroom flat,2023-03-31,575.0,3916
+Metro,3 bedroom flat,2023-06-30,580.0,2976
+Metro,3 bedroom flat,2023-09-30,600.0,3206
+Metro,3 bedroom flat,2023-12-31,620.0,2911
+Metro,3 bedroom flat,2024-03-31,650.0,3887
+Metro,3 bedroom flat,2024-06-30,650.0,2996
+Metro,3 bedroom flat,2024-09-30,650.0,3430
+Metro,3 bedroom flat,2024-12-31,650.0,3077
+Metro,3 bedroom flat,2025-03-31,695.0,3526
+Metro,3 bedroom flat,2025-06-30,660.0,3038
+Metro,3 bedroom flat,2025-09-30,690.0,3261
+Metro,3 bedroom flat,2025-12-31,680.0,3048
+Metro,3 bedroom flat,2026-03-31,700.0,3750
+Metro,3 bedroom flat,2026-06-30,680.0,3235
+Metro,3 bedroom house,1999-06-30,180.0,6419
+Metro,3 bedroom house,1999-09-30,180.0,6787
+Metro,3 bedroom house,1999-12-31,185.0,6688
+Metro,3 bedroom house,2000-03-31,190.0,7657
+Metro,3 bedroom house,2000-06-30,185.0,6795
+Metro,3 bedroom house,2000-09-30,190.0,7274
+Metro,3 bedroom house,2000-12-31,190.0,6715
+Metro,3 bedroom house,2001-03-31,200.0,7424
+Metro,3 bedroom house,2001-06-30,195.0,6573
+Metro,3 bedroom house,2001-09-30,200.0,7091
+Metro,3 bedroom house,2001-12-31,200.0,7016
+Metro,3 bedroom house,2002-03-31,210.0,7738
+Metro,3 bedroom house,2002-06-30,200.0,6917
+Metro,3 bedroom house,2002-09-30,200.0,7400
+Metro,3 bedroom house,2002-12-31,210.0,7185
+Metro,3 bedroom house,2003-03-31,210.0,8304
+Metro,3 bedroom house,2003-06-30,210.0,7362
+Metro,3 bedroom house,2003-09-30,210.0,8056
+Metro,3 bedroom house,2003-12-31,210.0,7762
+Metro,3 bedroom house,2004-03-31,220.0,8741
+Metro,3 bedroom house,2004-06-30,220.0,6417
+Metro,3 bedroom house,2004-09-30,220.0,7720
+Metro,3 bedroom house,2004-12-31,220.0,7346
+Metro,3 bedroom house,2005-03-31,225.0,7910
+Metro,3 bedroom house,2005-06-30,220.0,7234
+Metro,3 bedroom house,2005-09-30,225.0,7554
+Metro,3 bedroom house,2005-12-31,230.0,6746
+Metro,3 bedroom house,2006-03-31,230.0,7412
+Metro,3 bedroom house,2006-06-30,230.0,6621
+Metro,3 bedroom house,2006-09-30,240.0,6927
+Metro,3 bedroom house,2006-12-31,240.0,6478
+Metro,3 bedroom house,2007-03-31,250.0,7660
+Metro,3 bedroom house,2007-06-30,250.0,6587
+Metro,3 bedroom house,2007-09-30,260.0,7134
+Metro,3 bedroom house,2007-12-31,270.0,6829
+Metro,3 bedroom house,2008-03-31,280.0,7894
+Metro,3 bedroom house,2008-06-30,290.0,7401
+Metro,3 bedroom house,2008-09-30,300.0,7425
+Metro,3 bedroom house,2008-12-31,300.0,7359
+Metro,3 bedroom house,2009-03-31,310.0,7708
+Metro,3 bedroom house,2009-06-30,300.0,7302
+Metro,3 bedroom house,2009-09-30,310.0,7927
+Metro,3 bedroom house,2009-12-31,320.0,7897
+Metro,3 bedroom house,2010-03-31,330.0,8569
+Metro,3 bedroom house,2010-06-30,330.0,8224
+Metro,3 bedroom house,2010-09-30,330.0,8823
+Metro,3 bedroom house,2010-12-31,330.0,8635
+Metro,3 bedroom house,2011-03-31,340.0,9217
+Metro,3 bedroom house,2011-06-30,340.0,8519
+Metro,3 bedroom house,2011-09-30,339.0,9448
+Metro,3 bedroom house,2011-12-31,340.0,8883
+Metro,3 bedroom house,2012-03-31,340.0,9818
+Metro,3 bedroom house,2012-06-30,335.0,8671
+Metro,3 bedroom house,2012-09-30,340.0,9730
+Metro,3 bedroom house,2012-12-31,340.0,9378
+Metro,3 bedroom house,2013-03-31,349.0,9678
+Metro,3 bedroom house,2013-06-30,340.0,9138
+Metro,3 bedroom house,2013-09-30,345.0,9511
+Metro,3 bedroom house,2013-12-31,350.0,9049
+Metro,3 bedroom house,2014-03-31,350.0,9401
+Metro,3 bedroom house,2014-06-30,350.0,8668
+Metro,3 bedroom house,2014-09-30,350.0,9509
+Metro,3 bedroom house,2014-12-31,360.0,9522
+Metro,3 bedroom house,2015-03-31,360.0,9817
+Metro,3 bedroom house,2015-06-30,360.0,9367
+Metro,3 bedroom house,2015-09-30,360.0,9712
+Metro,3 bedroom house,2015-12-31,370.0,10007
+Metro,3 bedroom house,2016-03-31,380.0,10478
+Metro,3 bedroom house,2016-06-30,370.0,9825
+Metro,3 bedroom house,2016-09-30,375.0,10608
+Metro,3 bedroom house,2016-12-31,380.0,9566
+Metro,3 bedroom house,2017-03-31,390.0,10692
+Metro,3 bedroom house,2017-06-30,380.0,9541
+Metro,3 bedroom house,2017-09-30,385.0,10357
+Metro,3 bedroom house,2017-12-31,395.0,9967
+Metro,3 bedroom house,2018-03-31,400.0,10740
+Metro,3 bedroom house,2018-06-30,395.0,9395
+Metro,3 bedroom house,2018-09-30,400.0,10032
+Metro,3 bedroom house,2018-12-31,400.0,9716
+Metro,3 bedroom house,2019-03-31,400.0,10287
+Metro,3 bedroom house,2019-06-30,400.0,9373
+Metro,3 bedroom house,2019-09-30,400.0,10161
+Metro,3 bedroom house,2019-12-31,400.0,9602
+Metro,3 bedroom house,2020-03-31,410.0,10140
+Metro,3 bedroom house,2020-06-30,400.0,8895
+Metro,3 bedroom house,2020-09-30,400.0,7913
+Metro,3 bedroom house,2020-12-31,400.0,8914
+Metro,3 bedroom house,2021-03-31,410.0,9858
+Metro,3 bedroom house,2021-06-30,410.0,8695
+Metro,3 bedroom house,2021-09-30,410.0,8899
+Metro,3 bedroom house,2021-12-31,420.0,9921
+Metro,3 bedroom house,2022-03-31,430.0,10097
+Metro,3 bedroom house,2022-06-30,430.0,9578
+Metro,3 bedroom house,2022-09-30,445.0,9433
+Metro,3 bedroom house,2022-12-31,450.0,8820
+Metro,3 bedroom house,2023-03-31,465.0,9151
+Metro,3 bedroom house,2023-06-30,480.0,8378
+Metro,3 bedroom house,2023-09-30,500.0,8563
+Metro,3 bedroom house,2023-12-31,515.0,7779
+Metro,3 bedroom house,2024-03-31,530.0,7595
+Metro,3 bedroom house,2024-06-30,550.0,8109
+Metro,3 bedroom house,2024-09-30,550.0,8134
+Metro,3 bedroom house,2024-12-31,550.0,8608
+Metro,3 bedroom house,2025-03-31,550.0,8991
+Metro,3 bedroom house,2025-06-30,550.0,8705
+Metro,3 bedroom house,2025-09-30,550.0,9224
+Metro,3 bedroom house,2025-12-31,560.0,8548
+Metro,3 bedroom house,2026-03-31,560.0,8161
+Metro,3 bedroom house,2026-06-30,560.0,7487
+Metro,4 bedroom house,1999-06-30,240.0,1347
+Metro,4 bedroom house,1999-09-30,240.0,1425
+Metro,4 bedroom house,1999-12-31,250.0,1436
+Metro,4 bedroom house,2000-03-31,260.0,1719
+Metro,4 bedroom house,2000-06-30,250.0,1347
+Metro,4 bedroom house,2000-09-30,250.0,1576
+Metro,4 bedroom house,2000-12-31,250.0,1461
+Metro,4 bedroom house,2001-03-31,270.0,1676
+Metro,4 bedroom house,2001-06-30,255.0,1367
+Metro,4 bedroom house,2001-09-30,255.0,1452
+Metro,4 bedroom house,2001-12-31,260.0,1496
+Metro,4 bedroom house,2002-03-31,280.0,1770
+Metro,4 bedroom house,2002-06-30,260.0,1480
+Metro,4 bedroom house,2002-09-30,260.0,1670
+Metro,4 bedroom house,2002-12-31,265.0,1660
+Metro,4 bedroom house,2003-03-31,270.0,1851
+Metro,4 bedroom house,2003-06-30,260.0,1541
+Metro,4 bedroom house,2003-09-30,261.0,1804
+Metro,4 bedroom house,2003-12-31,270.0,1843
+Metro,4 bedroom house,2004-03-31,280.0,2003
+Metro,4 bedroom house,2004-06-30,270.0,1468
+Metro,4 bedroom house,2004-09-30,270.0,1784
+Metro,4 bedroom house,2004-12-31,280.0,1892
+Metro,4 bedroom house,2005-03-31,280.0,1990
+Metro,4 bedroom house,2005-06-30,277.0,1757
+Metro,4 bedroom house,2005-09-30,280.0,1903
+Metro,4 bedroom house,2005-12-31,290.0,1672
+Metro,4 bedroom house,2006-03-31,290.0,1805
+Metro,4 bedroom house,2006-06-30,295.0,1547
+Metro,4 bedroom house,2006-09-30,300.0,1721
+Metro,4 bedroom house,2006-12-31,300.0,1632
+Metro,4 bedroom house,2007-03-31,320.0,2106
+Metro,4 bedroom house,2007-06-30,310.0,1734
+Metro,4 bedroom house,2007-09-30,320.0,1944
+Metro,4 bedroom house,2007-12-31,340.0,2056
+Metro,4 bedroom house,2008-03-31,350.0,2378
+Metro,4 bedroom house,2008-06-30,350.0,2290
+Metro,4 bedroom house,2008-09-30,360.0,2390
+Metro,4 bedroom house,2008-12-31,370.0,2492
+Metro,4 bedroom house,2009-03-31,370.0,2670
+Metro,4 bedroom house,2009-06-30,355.0,2665
+Metro,4 bedroom house,2009-09-30,360.0,2782
+Metro,4 bedroom house,2009-12-31,370.0,2790
+Metro,4 bedroom house,2010-03-31,380.0,3067
+Metro,4 bedroom house,2010-06-30,375.0,2904
+Metro,4 bedroom house,2010-09-30,380.0,3201
+Metro,4 bedroom house,2010-12-31,385.0,3239
+Metro,4 bedroom house,2011-03-31,386.0,3384
+Metro,4 bedroom house,2011-06-30,380.0,3155
+Metro,4 bedroom house,2011-09-30,380.0,3815
+Metro,4 bedroom house,2011-12-31,380.0,3747
+Metro,4 bedroom house,2012-03-31,380.0,4275
+Metro,4 bedroom house,2012-06-30,380.0,3803
+Metro,4 bedroom house,2012-09-30,380.0,4088
+Metro,4 bedroom house,2012-12-31,390.0,3776
+Metro,4 bedroom house,2013-03-31,395.0,3994
+Metro,4 bedroom house,2013-06-30,390.0,3904
+Metro,4 bedroom house,2013-09-30,395.0,3926
+Metro,4 bedroom house,2013-12-31,400.0,3706
+Metro,4 bedroom house,2014-03-31,400.0,3958
+Metro,4 bedroom house,2014-06-30,400.0,3495
+Metro,4 bedroom house,2014-09-30,400.0,4089
+Metro,4 bedroom house,2014-12-31,410.0,4084
+Metro,4 bedroom house,2015-03-31,420.0,4175
+Metro,4 bedroom house,2015-06-30,410.0,3922
+Metro,4 bedroom house,2015-09-30,415.0,4393
+Metro,4 bedroom house,2015-12-31,420.0,4484
+Metro,4 bedroom house,2016-03-31,440.0,4629
+Metro,4 bedroom house,2016-06-30,425.0,4218
+Metro,4 bedroom house,2016-09-30,425.0,4957
+Metro,4 bedroom house,2016-12-31,430.0,4873
+Metro,4 bedroom house,2017-03-31,445.0,5473
+Metro,4 bedroom house,2017-06-30,430.0,4857
+Metro,4 bedroom house,2017-09-30,435.0,5468
+Metro,4 bedroom house,2017-12-31,440.0,5300
+Metro,4 bedroom house,2018-03-31,450.0,5709
+Metro,4 bedroom house,2018-06-30,440.0,5268
+Metro,4 bedroom house,2018-09-30,440.0,5863
+Metro,4 bedroom house,2018-12-31,450.0,5562
+Metro,4 bedroom house,2019-03-31,450.0,6258
+Metro,4 bedroom house,2019-06-30,440.0,5889
+Metro,4 bedroom house,2019-09-30,430.0,6574
+Metro,4 bedroom house,2019-12-31,440.0,6162
+Metro,4 bedroom house,2020-03-31,450.0,6533
+Metro,4 bedroom house,2020-06-30,430.0,5801
+Metro,4 bedroom house,2020-09-30,435.0,5450
+Metro,4 bedroom house,2020-12-31,440.0,5909
+Metro,4 bedroom house,2021-03-31,450.0,6617
+Metro,4 bedroom house,2021-06-30,450.0,5803
+Metro,4 bedroom house,2021-09-30,450.0,5960
+Metro,4 bedroom house,2021-12-31,450.0,6526
+Metro,4 bedroom house,2022-03-31,470.0,6613
+Metro,4 bedroom house,2022-06-30,480.0,6167
+Metro,4 bedroom house,2022-09-30,490.0,6518
+Metro,4 bedroom house,2022-12-31,500.0,6440
+Metro,4 bedroom house,2023-03-31,510.0,6692
+Metro,4 bedroom house,2023-06-30,525.0,6295
+Metro,4 bedroom house,2023-09-30,550.0,6625
+Metro,4 bedroom house,2023-12-31,560.0,6299
+Metro,4 bedroom house,2024-03-31,580.0,6483
+Metro,4 bedroom house,2024-06-30,580.0,6733
+Metro,4 bedroom house,2024-09-30,600.0,7266
+Metro,4 bedroom house,2024-12-31,600.0,7610
+Metro,4 bedroom house,2025-03-31,600.0,7823
+Metro,4 bedroom house,2025-06-30,590.0,7768
+Metro,4 bedroom house,2025-09-30,590.0,8367
+Metro,4 bedroom house,2025-12-31,590.0,7934
+Metro,4 bedroom house,2026-03-31,590.0,7672
+Metro,4 bedroom house,2026-06-30,600.0,7334
+Metro,All properties,1999-06-30,170.0,23150
+Metro,All properties,1999-09-30,175.0,24430
+Metro,All properties,1999-12-31,180.0,24092
+Metro,All properties,2000-03-31,180.0,28933
+Metro,All properties,2000-06-30,180.0,24088
+Metro,All properties,2000-09-30,185.0,26340
+Metro,All properties,2000-12-31,185.0,24140
+Metro,All properties,2001-03-31,195.0,29185
+Metro,All properties,2001-06-30,190.0,23882
+Metro,All properties,2001-09-30,195.0,25523
+Metro,All properties,2001-12-31,200.0,24663
+Metro,All properties,2002-03-31,201.0,29691
+Metro,All properties,2002-06-30,200.0,24474
+Metro,All properties,2002-09-30,200.0,26679
+Metro,All properties,2002-12-31,205.0,25201
+Metro,All properties,2003-03-31,210.0,31900
+Metro,All properties,2003-06-30,210.0,25441
+Metro,All properties,2003-09-30,210.0,27895
+Metro,All properties,2003-12-31,210.0,26307
+Metro,All properties,2004-03-31,220.0,32957
+Metro,All properties,2004-06-30,215.0,22924
+Metro,All properties,2004-09-30,220.0,27638
+Metro,All properties,2004-12-31,220.0,26140
+Metro,All properties,2005-03-31,230.0,31248
+Metro,All properties,2005-06-30,225.0,26386
+Metro,All properties,2005-09-30,225.0,28449
+Metro,All properties,2005-12-31,230.0,24545
+Metro,All properties,2006-03-31,240.0,29427
+Metro,All properties,2006-06-30,240.0,24034
+Metro,All properties,2006-09-30,240.0,26062
+Metro,All properties,2006-12-31,250.0,23768
+Metro,All properties,2007-03-31,260.0,29705
+Metro,All properties,2007-06-30,260.0,24143
+Metro,All properties,2007-09-30,270.0,25212
+Metro,All properties,2007-12-31,280.0,23786
+Metro,All properties,2008-03-31,290.0,29167
+Metro,All properties,2008-06-30,300.0,25773
+Metro,All properties,2008-09-30,300.0,26397
+Metro,All properties,2008-12-31,310.0,25844
+Metro,All properties,2009-03-31,320.0,28830
+Metro,All properties,2009-06-30,315.0,25948
+Metro,All properties,2009-09-30,320.0,28873
+Metro,All properties,2009-12-31,320.0,27698
+Metro,All properties,2010-03-31,340.0,31897
+Metro,All properties,2010-06-30,330.0,28256
+Metro,All properties,2010-09-30,340.0,30992
+Metro,All properties,2010-12-31,340.0,30327
+Metro,All properties,2011-03-31,350.0,34572
+Metro,All properties,2011-06-30,350.0,29403
+Metro,All properties,2011-09-30,350.0,34213
+Metro,All properties,2011-12-31,350.0,31941
+Metro,All properties,2012-03-31,350.0,38474
+Metro,All properties,2012-06-30,350.0,32646
+Metro,All properties,2012-09-30,350.0,35964
+Metro,All properties,2012-12-31,350.0,34330
+Metro,All properties,2013-03-31,360.0,40506
+Metro,All properties,2013-06-30,350.0,35287
+Metro,All properties,2013-09-30,350.0,37639
+Metro,All properties,2013-12-31,360.0,35541
+Metro,All properties,2014-03-31,370.0,41910
+Metro,All properties,2014-06-30,360.0,35031
+Metro,All properties,2014-09-30,365.0,39084
+Metro,All properties,2014-12-31,370.0,37408
+Metro,All properties,2015-03-31,375.0,43337
+Metro,All properties,2015-06-30,370.0,36743
+Metro,All properties,2015-09-30,375.0,40802
+Metro,All properties,2015-12-31,380.0,39166
+Metro,All properties,2016-03-31,390.0,45337
+Metro,All properties,2016-06-30,380.0,38110
+Metro,All properties,2016-09-30,390.0,44463
+Metro,All properties,2016-12-31,390.0,39826
+Metro,All properties,2017-03-31,400.0,47382
+Metro,All properties,2017-06-30,400.0,38910
+Metro,All properties,2017-09-30,400.0,42707
+Metro,All properties,2017-12-31,400.0,40257
+Metro,All properties,2018-03-31,420.0,47079
+Metro,All properties,2018-06-30,410.0,39028
+Metro,All properties,2018-09-30,415.0,42795
+Metro,All properties,2018-12-31,420.0,39728
+Metro,All properties,2019-03-31,425.0,47181
+Metro,All properties,2019-06-30,420.0,38624
+Metro,All properties,2019-09-30,420.0,43327
+Metro,All properties,2019-12-31,420.0,41056
+Metro,All properties,2020-03-31,430.0,48468
+Metro,All properties,2020-06-30,400.0,37998
+Metro,All properties,2020-09-30,400.0,37406
+Metro,All properties,2020-12-31,400.0,45382
+Metro,All properties,2021-03-31,400.0,55157
+Metro,All properties,2021-06-30,390.0,47110
+Metro,All properties,2021-09-30,400.0,43471
+Metro,All properties,2021-12-31,400.0,46145
+Metro,All properties,2022-03-31,420.0,53373
+Metro,All properties,2022-06-30,430.0,44677
+Metro,All properties,2022-09-30,450.0,46729
+Metro,All properties,2022-12-31,450.0,41956
+Metro,All properties,2023-03-31,485.0,45797
+Metro,All properties,2023-06-30,500.0,38397
+Metro,All properties,2023-09-30,520.0,41099
+Metro,All properties,2023-12-31,530.0,37196
+Metro,All properties,2024-03-31,550.0,42334
+Metro,All properties,2024-06-30,550.0,38001
+Metro,All properties,2024-09-30,560.0,41656
+Metro,All properties,2024-12-31,550.0,39854
+Metro,All properties,2025-03-31,580.0,47057
+Metro,All properties,2025-06-30,560.0,39215
+Metro,All properties,2025-09-30,575.0,43236
+Metro,All properties,2025-12-31,575.0,39575
+Metro,All properties,2026-03-31,600.0,44695
+Metro,All properties,2026-06-30,585.0,35649
+Non-Metro,1 bedroom flat,1999-06-30,80.0,759
+Non-Metro,1 bedroom flat,1999-09-30,80.0,685
+Non-Metro,1 bedroom flat,1999-12-31,80.0,726
+Non-Metro,1 bedroom flat,2000-03-31,80.0,922
+Non-Metro,1 bedroom flat,2000-06-30,80.0,706
+Non-Metro,1 bedroom flat,2000-09-30,85.0,731
+Non-Metro,1 bedroom flat,2000-12-31,85.0,749
+Non-Metro,1 bedroom flat,2001-03-31,85.0,899
+Non-Metro,1 bedroom flat,2001-06-30,85.0,699
+Non-Metro,1 bedroom flat,2001-09-30,85.0,745
+Non-Metro,1 bedroom flat,2001-12-31,85.0,682
+Non-Metro,1 bedroom flat,2002-03-31,85.0,779
+Non-Metro,1 bedroom flat,2002-06-30,90.0,681
+Non-Metro,1 bedroom flat,2002-09-30,90.0,678
+Non-Metro,1 bedroom flat,2002-12-31,90.0,715
+Non-Metro,1 bedroom flat,2003-03-31,90.0,781
+Non-Metro,1 bedroom flat,2003-06-30,95.0,694
+Non-Metro,1 bedroom flat,2003-09-30,95.0,682
+Non-Metro,1 bedroom flat,2003-12-31,95.0,581
+Non-Metro,1 bedroom flat,2004-03-31,95.0,798
+Non-Metro,1 bedroom flat,2004-06-30,95.0,604
+Non-Metro,1 bedroom flat,2004-09-30,97.0,659
+Non-Metro,1 bedroom flat,2004-12-31,100.0,613
+Non-Metro,1 bedroom flat,2005-03-31,100.0,747
+Non-Metro,1 bedroom flat,2005-06-30,100.0,591
+Non-Metro,1 bedroom flat,2005-09-30,100.0,655
+Non-Metro,1 bedroom flat,2005-12-31,100.0,628
+Non-Metro,1 bedroom flat,2006-03-31,105.0,745
+Non-Metro,1 bedroom flat,2006-06-30,110.0,609
+Non-Metro,1 bedroom flat,2006-09-30,110.0,596
+Non-Metro,1 bedroom flat,2006-12-31,110.0,547
+Non-Metro,1 bedroom flat,2007-03-31,110.0,714
+Non-Metro,1 bedroom flat,2007-06-30,115.0,572
+Non-Metro,1 bedroom flat,2007-09-30,115.0,554
+Non-Metro,1 bedroom flat,2007-12-31,115.0,578
+Non-Metro,1 bedroom flat,2008-03-31,120.0,714
+Non-Metro,1 bedroom flat,2008-06-30,120.0,595
+Non-Metro,1 bedroom flat,2008-09-30,120.0,629
+Non-Metro,1 bedroom flat,2008-12-31,125.0,602
+Non-Metro,1 bedroom flat,2009-03-31,125.0,680
+Non-Metro,1 bedroom flat,2009-06-30,130.0,669
+Non-Metro,1 bedroom flat,2009-09-30,130.0,712
+Non-Metro,1 bedroom flat,2009-12-31,130.0,652
+Non-Metro,1 bedroom flat,2010-03-31,133.0,670
+Non-Metro,1 bedroom flat,2010-06-30,135.0,571
+Non-Metro,1 bedroom flat,2010-09-30,140.0,638
+Non-Metro,1 bedroom flat,2010-12-31,135.0,582
+Non-Metro,1 bedroom flat,2011-03-31,142.0,698
+Non-Metro,1 bedroom flat,2011-06-30,150.0,618
+Non-Metro,1 bedroom flat,2011-09-30,150.0,667
+Non-Metro,1 bedroom flat,2011-12-31,150.0,549
+Non-Metro,1 bedroom flat,2012-03-31,150.0,721
+Non-Metro,1 bedroom flat,2012-06-30,150.0,645
+Non-Metro,1 bedroom flat,2012-09-30,155.0,612
+Non-Metro,1 bedroom flat,2012-12-31,155.0,600
+Non-Metro,1 bedroom flat,2013-03-31,160.0,679
+Non-Metro,1 bedroom flat,2013-06-30,160.0,678
+Non-Metro,1 bedroom flat,2013-09-30,160.0,616
+Non-Metro,1 bedroom flat,2013-12-31,160.0,657
+Non-Metro,1 bedroom flat,2014-03-31,165.0,669
+Non-Metro,1 bedroom flat,2014-06-30,165.0,634
+Non-Metro,1 bedroom flat,2014-09-30,165.0,656
+Non-Metro,1 bedroom flat,2014-12-31,170.0,613
+Non-Metro,1 bedroom flat,2015-03-31,175.0,703
+Non-Metro,1 bedroom flat,2015-06-30,170.0,571
+Non-Metro,1 bedroom flat,2015-09-30,180.0,709
+Non-Metro,1 bedroom flat,2015-12-31,175.0,599
+Non-Metro,1 bedroom flat,2016-03-31,175.0,693
+Non-Metro,1 bedroom flat,2016-06-30,175.0,609
+Non-Metro,1 bedroom flat,2016-09-30,180.0,643
+Non-Metro,1 bedroom flat,2016-12-31,180.0,606
+Non-Metro,1 bedroom flat,2017-03-31,180.0,643
+Non-Metro,1 bedroom flat,2017-06-30,180.0,630
+Non-Metro,1 bedroom flat,2017-09-30,180.0,611
+Non-Metro,1 bedroom flat,2017-12-31,180.0,653
+Non-Metro,1 bedroom flat,2018-03-31,185.0,740
+Non-Metro,1 bedroom flat,2018-06-30,180.0,547
+Non-Metro,1 bedroom flat,2018-09-30,180.0,612
+Non-Metro,1 bedroom flat,2018-12-31,190.0,570
+Non-Metro,1 bedroom flat,2019-03-31,195.0,570
+Non-Metro,1 bedroom flat,2019-06-30,195.0,501
+Non-Metro,1 bedroom flat,2019-09-30,195.0,635
+Non-Metro,1 bedroom flat,2019-12-31,195.0,666
+Non-Metro,1 bedroom flat,2020-03-31,200.0,593
+Non-Metro,1 bedroom flat,2020-06-30,205.0,551
+Non-Metro,1 bedroom flat,2020-09-30,210.0,525
+Non-Metro,1 bedroom flat,2020-12-31,215.0,538
+Non-Metro,1 bedroom flat,2021-03-31,220.0,537
+Non-Metro,1 bedroom flat,2021-06-30,220.0,504
+Non-Metro,1 bedroom flat,2021-09-30,225.0,526
+Non-Metro,1 bedroom flat,2021-12-31,230.0,513
+Non-Metro,1 bedroom flat,2022-03-31,240.0,485
+Non-Metro,1 bedroom flat,2022-06-30,250.0,484
+Non-Metro,1 bedroom flat,2022-09-30,250.0,516
+Non-Metro,1 bedroom flat,2022-12-31,260.0,477
+Non-Metro,1 bedroom flat,2023-03-31,260.0,561
+Non-Metro,1 bedroom flat,2023-06-30,260.0,459
+Non-Metro,1 bedroom flat,2023-09-30,275.0,506
+Non-Metro,1 bedroom flat,2023-12-31,275.0,500
+Non-Metro,1 bedroom flat,2024-03-31,280.0,577
+Non-Metro,1 bedroom flat,2024-06-30,280.0,556
+Non-Metro,1 bedroom flat,2024-09-30,280.0,568
+Non-Metro,1 bedroom flat,2024-12-31,290.0,520
+Non-Metro,1 bedroom flat,2025-03-31,300.0,528
+Non-Metro,1 bedroom flat,2025-06-30,300.0,576
+Non-Metro,1 bedroom flat,2025-09-30,303.0,528
+Non-Metro,1 bedroom flat,2025-12-31,310.0,474
+Non-Metro,1 bedroom flat,2026-03-31,310.0,594
+Non-Metro,1 bedroom flat,2026-06-30,315.0,492
+Non-Metro,2 bedroom flat,1999-06-30,120.0,2155
+Non-Metro,2 bedroom flat,1999-09-30,120.0,2104
+Non-Metro,2 bedroom flat,1999-12-31,120.0,2192
+Non-Metro,2 bedroom flat,2000-03-31,120.0,2769
+Non-Metro,2 bedroom flat,2000-06-30,120.0,2063
+Non-Metro,2 bedroom flat,2000-09-30,125.0,2216
+Non-Metro,2 bedroom flat,2000-12-31,125.0,2112
+Non-Metro,2 bedroom flat,2001-03-31,125.0,2467
+Non-Metro,2 bedroom flat,2001-06-30,125.0,2014
+Non-Metro,2 bedroom flat,2001-09-30,125.0,2084
+Non-Metro,2 bedroom flat,2001-12-31,125.0,2047
+Non-Metro,2 bedroom flat,2002-03-31,130.0,2358
+Non-Metro,2 bedroom flat,2002-06-30,130.0,1940
+Non-Metro,2 bedroom flat,2002-09-30,135.0,1998
+Non-Metro,2 bedroom flat,2002-12-31,135.0,1855
+Non-Metro,2 bedroom flat,2003-03-31,135.0,2282
+Non-Metro,2 bedroom flat,2003-06-30,140.0,1907
+Non-Metro,2 bedroom flat,2003-09-30,140.0,2002
+Non-Metro,2 bedroom flat,2003-12-31,140.0,1941
+Non-Metro,2 bedroom flat,2004-03-31,145.0,2229
+Non-Metro,2 bedroom flat,2004-06-30,145.0,1729
+Non-Metro,2 bedroom flat,2004-09-30,145.0,1988
+Non-Metro,2 bedroom flat,2004-12-31,150.0,2001
+Non-Metro,2 bedroom flat,2005-03-31,150.0,2175
+Non-Metro,2 bedroom flat,2005-06-30,150.0,1865
+Non-Metro,2 bedroom flat,2005-09-30,150.0,1950
+Non-Metro,2 bedroom flat,2005-12-31,155.0,1786
+Non-Metro,2 bedroom flat,2006-03-31,155.0,2167
+Non-Metro,2 bedroom flat,2006-06-30,155.0,1795
+Non-Metro,2 bedroom flat,2006-09-30,160.0,1834
+Non-Metro,2 bedroom flat,2006-12-31,160.0,1760
+Non-Metro,2 bedroom flat,2007-03-31,160.0,2202
+Non-Metro,2 bedroom flat,2007-06-30,160.0,1775
+Non-Metro,2 bedroom flat,2007-09-30,165.0,1747
+Non-Metro,2 bedroom flat,2007-12-31,170.0,1748
+Non-Metro,2 bedroom flat,2008-03-31,170.0,2263
+Non-Metro,2 bedroom flat,2008-06-30,170.0,1913
+Non-Metro,2 bedroom flat,2008-09-30,175.0,1829
+Non-Metro,2 bedroom flat,2008-12-31,175.0,1869
+Non-Metro,2 bedroom flat,2009-03-31,180.0,2061
+Non-Metro,2 bedroom flat,2009-06-30,180.0,1789
+Non-Metro,2 bedroom flat,2009-09-30,180.0,1816
+Non-Metro,2 bedroom flat,2009-12-31,185.0,1728
+Non-Metro,2 bedroom flat,2010-03-31,190.0,2074
+Non-Metro,2 bedroom flat,2010-06-30,195.0,1677
+Non-Metro,2 bedroom flat,2010-09-30,195.0,1761
+Non-Metro,2 bedroom flat,2010-12-31,200.0,1878
+Non-Metro,2 bedroom flat,2011-03-31,200.0,1995
+Non-Metro,2 bedroom flat,2011-06-30,210.0,1798
+Non-Metro,2 bedroom flat,2011-09-30,210.0,1892
+Non-Metro,2 bedroom flat,2011-12-31,210.0,1777
+Non-Metro,2 bedroom flat,2012-03-31,220.0,2213
+Non-Metro,2 bedroom flat,2012-06-30,210.0,1870
+Non-Metro,2 bedroom flat,2012-09-30,210.0,1894
+Non-Metro,2 bedroom flat,2012-12-31,210.0,1864
+Non-Metro,2 bedroom flat,2013-03-31,220.0,2148
+Non-Metro,2 bedroom flat,2013-06-30,220.0,1899
+Non-Metro,2 bedroom flat,2013-09-30,220.0,1941
+Non-Metro,2 bedroom flat,2013-12-31,221.0,1912
+Non-Metro,2 bedroom flat,2014-03-31,225.0,2235
+Non-Metro,2 bedroom flat,2014-06-30,230.0,2001
+Non-Metro,2 bedroom flat,2014-09-30,225.0,1933
+Non-Metro,2 bedroom flat,2014-12-31,230.0,1943
+Non-Metro,2 bedroom flat,2015-03-31,230.0,2037
+Non-Metro,2 bedroom flat,2015-06-30,230.0,1967
+Non-Metro,2 bedroom flat,2015-09-30,230.0,2020
+Non-Metro,2 bedroom flat,2015-12-31,230.0,1949
+Non-Metro,2 bedroom flat,2016-03-31,240.0,2107
+Non-Metro,2 bedroom flat,2016-06-30,235.0,1866
+Non-Metro,2 bedroom flat,2016-09-30,235.0,2035
+Non-Metro,2 bedroom flat,2016-12-31,240.0,1756
+Non-Metro,2 bedroom flat,2017-03-31,240.0,2107
+Non-Metro,2 bedroom flat,2017-06-30,240.0,1901
+Non-Metro,2 bedroom flat,2017-09-30,240.0,1885
+Non-Metro,2 bedroom flat,2017-12-31,245.0,1779
+Non-Metro,2 bedroom flat,2018-03-31,250.0,2009
+Non-Metro,2 bedroom flat,2018-06-30,250.0,1753
+Non-Metro,2 bedroom flat,2018-09-30,250.0,1734
+Non-Metro,2 bedroom flat,2018-12-31,250.0,1544
+Non-Metro,2 bedroom flat,2019-03-31,260.0,1672
+Non-Metro,2 bedroom flat,2019-06-30,255.0,1524
+Non-Metro,2 bedroom flat,2019-09-30,260.0,1631
+Non-Metro,2 bedroom flat,2019-12-31,260.0,1497
+Non-Metro,2 bedroom flat,2020-03-31,270.0,1876
+Non-Metro,2 bedroom flat,2020-06-30,270.0,1412
+Non-Metro,2 bedroom flat,2020-09-30,270.0,1506
+Non-Metro,2 bedroom flat,2020-12-31,280.0,1399
+Non-Metro,2 bedroom flat,2021-03-31,290.0,1541
+Non-Metro,2 bedroom flat,2021-06-30,290.0,1368
+Non-Metro,2 bedroom flat,2021-09-30,300.0,1374
+Non-Metro,2 bedroom flat,2021-12-31,300.0,1306
+Non-Metro,2 bedroom flat,2022-03-31,320.0,1436
+Non-Metro,2 bedroom flat,2022-06-30,320.0,1359
+Non-Metro,2 bedroom flat,2022-09-30,320.0,1504
+Non-Metro,2 bedroom flat,2022-12-31,335.0,1369
+Non-Metro,2 bedroom flat,2023-03-31,340.0,1428
+Non-Metro,2 bedroom flat,2023-06-30,340.0,1318
+Non-Metro,2 bedroom flat,2023-09-30,350.0,1368
+Non-Metro,2 bedroom flat,2023-12-31,350.0,1318
+Non-Metro,2 bedroom flat,2024-03-31,360.0,1457
+Non-Metro,2 bedroom flat,2024-06-30,360.0,1256
+Non-Metro,2 bedroom flat,2024-09-30,370.0,1353
+Non-Metro,2 bedroom flat,2024-12-31,370.0,1284
+Non-Metro,2 bedroom flat,2025-03-31,380.0,1374
+Non-Metro,2 bedroom flat,2025-06-30,380.0,1258
+Non-Metro,2 bedroom flat,2025-09-30,390.0,1229
+Non-Metro,2 bedroom flat,2025-12-31,395.0,1120
+Non-Metro,2 bedroom flat,2026-03-31,400.0,1352
+Non-Metro,2 bedroom flat,2026-06-30,400.0,1178
+Non-Metro,2 bedroom house,1999-06-30,120.0,851
+Non-Metro,2 bedroom house,1999-09-30,120.0,869
+Non-Metro,2 bedroom house,1999-12-31,120.0,869
+Non-Metro,2 bedroom house,2000-03-31,120.0,1036
+Non-Metro,2 bedroom house,2000-06-30,125.0,895
+Non-Metro,2 bedroom house,2000-09-30,125.0,895
+Non-Metro,2 bedroom house,2000-12-31,125.0,829
+Non-Metro,2 bedroom house,2001-03-31,125.0,942
+Non-Metro,2 bedroom house,2001-06-30,130.0,804
+Non-Metro,2 bedroom house,2001-09-30,130.0,881
+Non-Metro,2 bedroom house,2001-12-31,130.0,853
+Non-Metro,2 bedroom house,2002-03-31,135.0,950
+Non-Metro,2 bedroom house,2002-06-30,135.0,924
+Non-Metro,2 bedroom house,2002-09-30,140.0,895
+Non-Metro,2 bedroom house,2002-12-31,140.0,856
+Non-Metro,2 bedroom house,2003-03-31,145.0,988
+Non-Metro,2 bedroom house,2003-06-30,145.0,888
+Non-Metro,2 bedroom house,2003-09-30,150.0,938
+Non-Metro,2 bedroom house,2003-12-31,150.0,990
+Non-Metro,2 bedroom house,2004-03-31,150.0,1024
+Non-Metro,2 bedroom house,2004-06-30,150.0,812
+Non-Metro,2 bedroom house,2004-09-30,155.0,968
+Non-Metro,2 bedroom house,2004-12-31,160.0,915
+Non-Metro,2 bedroom house,2005-03-31,160.0,1073
+Non-Metro,2 bedroom house,2005-06-30,160.0,953
+Non-Metro,2 bedroom house,2005-09-30,160.0,997
+Non-Metro,2 bedroom house,2005-12-31,160.0,895
+Non-Metro,2 bedroom house,2006-03-31,170.0,1202
+Non-Metro,2 bedroom house,2006-06-30,170.0,963
+Non-Metro,2 bedroom house,2006-09-30,170.0,1082
+Non-Metro,2 bedroom house,2006-12-31,175.0,1031
+Non-Metro,2 bedroom house,2007-03-31,180.0,1207
+Non-Metro,2 bedroom house,2007-06-30,180.0,1139
+Non-Metro,2 bedroom house,2007-09-30,175.0,1056
+Non-Metro,2 bedroom house,2007-12-31,180.0,920
+Non-Metro,2 bedroom house,2008-03-31,185.0,1163
+Non-Metro,2 bedroom house,2008-06-30,180.0,1105
+Non-Metro,2 bedroom house,2008-09-30,185.0,1026
+Non-Metro,2 bedroom house,2008-12-31,190.0,1028
+Non-Metro,2 bedroom house,2009-03-31,192.0,1114
+Non-Metro,2 bedroom house,2009-06-30,190.0,1055
+Non-Metro,2 bedroom house,2009-09-30,195.0,1035
+Non-Metro,2 bedroom house,2009-12-31,200.0,993
+Non-Metro,2 bedroom house,2010-03-31,204.0,1120
+Non-Metro,2 bedroom house,2010-06-30,210.0,1020
+Non-Metro,2 bedroom house,2010-09-30,210.0,989
+Non-Metro,2 bedroom house,2010-12-31,210.0,1089
+Non-Metro,2 bedroom house,2011-03-31,220.0,1185
+Non-Metro,2 bedroom house,2011-06-30,220.0,990
+Non-Metro,2 bedroom house,2011-09-30,230.0,1073
+Non-Metro,2 bedroom house,2011-12-31,225.0,1045
+Non-Metro,2 bedroom house,2012-03-31,230.0,1070
+Non-Metro,2 bedroom house,2012-06-30,230.0,1030
+Non-Metro,2 bedroom house,2012-09-30,230.0,1118
+Non-Metro,2 bedroom house,2012-12-31,230.0,1061
+Non-Metro,2 bedroom house,2013-03-31,240.0,1112
+Non-Metro,2 bedroom house,2013-06-30,235.0,1117
+Non-Metro,2 bedroom house,2013-09-30,232.0,1293
+Non-Metro,2 bedroom house,2013-12-31,235.0,1115
+Non-Metro,2 bedroom house,2014-03-31,245.0,1208
+Non-Metro,2 bedroom house,2014-06-30,240.0,1109
+Non-Metro,2 bedroom house,2014-09-30,245.0,1083
+Non-Metro,2 bedroom house,2014-12-31,248.0,926
+Non-Metro,2 bedroom house,2015-03-31,250.0,1189
+Non-Metro,2 bedroom house,2015-06-30,240.0,1014
+Non-Metro,2 bedroom house,2015-09-30,245.0,1054
+Non-Metro,2 bedroom house,2015-12-31,245.0,1104
+Non-Metro,2 bedroom house,2016-03-31,250.0,1148
+Non-Metro,2 bedroom house,2016-06-30,250.0,1166
+Non-Metro,2 bedroom house,2016-09-30,250.0,1134
+Non-Metro,2 bedroom house,2016-12-31,250.0,981
+Non-Metro,2 bedroom house,2017-03-31,250.0,1135
+Non-Metro,2 bedroom house,2017-06-30,250.0,1059
+Non-Metro,2 bedroom house,2017-09-30,250.0,1001
+Non-Metro,2 bedroom house,2017-12-31,260.0,913
+Non-Metro,2 bedroom house,2018-03-31,260.0,1011
+Non-Metro,2 bedroom house,2018-06-30,260.0,844
+Non-Metro,2 bedroom house,2018-09-30,260.0,873
+Non-Metro,2 bedroom house,2018-12-31,270.0,874
+Non-Metro,2 bedroom house,2019-03-31,270.0,1033
+Non-Metro,2 bedroom house,2019-06-30,280.0,954
+Non-Metro,2 bedroom house,2019-09-30,280.0,860
+Non-Metro,2 bedroom house,2019-12-31,280.0,828
+Non-Metro,2 bedroom house,2020-03-31,290.0,845
+Non-Metro,2 bedroom house,2020-06-30,280.0,901
+Non-Metro,2 bedroom house,2020-09-30,290.0,871
+Non-Metro,2 bedroom house,2020-12-31,300.0,711
+Non-Metro,2 bedroom house,2021-03-31,300.0,771
+Non-Metro,2 bedroom house,2021-06-30,310.0,659
+Non-Metro,2 bedroom house,2021-09-30,320.0,676
+Non-Metro,2 bedroom house,2021-12-31,330.0,814
+Non-Metro,2 bedroom house,2022-03-31,335.0,737
+Non-Metro,2 bedroom house,2022-06-30,343.0,836
+Non-Metro,2 bedroom house,2022-09-30,350.0,713
+Non-Metro,2 bedroom house,2022-12-31,350.0,563
+Non-Metro,2 bedroom house,2023-03-31,350.0,761
+Non-Metro,2 bedroom house,2023-06-30,350.0,803
+Non-Metro,2 bedroom house,2023-09-30,360.0,746
+Non-Metro,2 bedroom house,2023-12-31,370.0,683
+Non-Metro,2 bedroom house,2024-03-31,380.0,650
+Non-Metro,2 bedroom house,2024-06-30,380.0,746
+Non-Metro,2 bedroom house,2024-09-30,390.0,618
+Non-Metro,2 bedroom house,2024-12-31,390.0,732
+Non-Metro,2 bedroom house,2025-03-31,400.0,805
+Non-Metro,2 bedroom house,2025-06-30,400.0,732
+Non-Metro,2 bedroom house,2025-09-30,400.0,771
+Non-Metro,2 bedroom house,2025-12-31,400.0,709
+Non-Metro,2 bedroom house,2026-03-31,420.0,605
+Non-Metro,2 bedroom house,2026-06-30,420.0,564
+Non-Metro,3 bedroom flat,1999-06-30,145.0,196
+Non-Metro,3 bedroom flat,1999-09-30,145.0,193
+Non-Metro,3 bedroom flat,1999-12-31,150.0,226
+Non-Metro,3 bedroom flat,2000-03-31,150.0,271
+Non-Metro,3 bedroom flat,2000-06-30,150.0,211
+Non-Metro,3 bedroom flat,2000-09-30,150.0,239
+Non-Metro,3 bedroom flat,2000-12-31,155.0,229
+Non-Metro,3 bedroom flat,2001-03-31,160.0,253
+Non-Metro,3 bedroom flat,2001-06-30,160.0,186
+Non-Metro,3 bedroom flat,2001-09-30,160.0,223
+Non-Metro,3 bedroom flat,2001-12-31,165.0,219
+Non-Metro,3 bedroom flat,2002-03-31,165.0,242
+Non-Metro,3 bedroom flat,2002-06-30,170.0,191
+Non-Metro,3 bedroom flat,2002-09-30,170.0,211
+Non-Metro,3 bedroom flat,2002-12-31,175.0,231
+Non-Metro,3 bedroom flat,2003-03-31,180.0,281
+Non-Metro,3 bedroom flat,2003-06-30,175.0,217
+Non-Metro,3 bedroom flat,2003-09-30,180.0,244
+Non-Metro,3 bedroom flat,2003-12-31,180.0,257
+Non-Metro,3 bedroom flat,2004-03-31,185.0,277
+Non-Metro,3 bedroom flat,2004-06-30,190.0,209
+Non-Metro,3 bedroom flat,2004-09-30,195.0,273
+Non-Metro,3 bedroom flat,2004-12-31,200.0,269
+Non-Metro,3 bedroom flat,2005-03-31,200.0,309
+Non-Metro,3 bedroom flat,2005-06-30,200.0,265
+Non-Metro,3 bedroom flat,2005-09-30,200.0,306
+Non-Metro,3 bedroom flat,2005-12-31,210.0,272
+Non-Metro,3 bedroom flat,2006-03-31,210.0,345
+Non-Metro,3 bedroom flat,2006-06-30,215.0,258
+Non-Metro,3 bedroom flat,2006-09-30,220.0,361
+Non-Metro,3 bedroom flat,2006-12-31,220.0,304
+Non-Metro,3 bedroom flat,2007-03-31,220.0,371
+Non-Metro,3 bedroom flat,2007-06-30,220.0,299
+Non-Metro,3 bedroom flat,2007-09-30,230.0,331
+Non-Metro,3 bedroom flat,2007-12-31,230.0,320
+Non-Metro,3 bedroom flat,2008-03-31,230.0,421
+Non-Metro,3 bedroom flat,2008-06-30,235.0,359
+Non-Metro,3 bedroom flat,2008-09-30,240.0,362
+Non-Metro,3 bedroom flat,2008-12-31,243.0,378
+Non-Metro,3 bedroom flat,2009-03-31,250.0,407
+Non-Metro,3 bedroom flat,2009-06-30,240.0,363
+Non-Metro,3 bedroom flat,2009-09-30,250.0,344
+Non-Metro,3 bedroom flat,2009-12-31,250.0,354
+Non-Metro,3 bedroom flat,2010-03-31,260.0,446
+Non-Metro,3 bedroom flat,2010-06-30,260.0,359
+Non-Metro,3 bedroom flat,2010-09-30,260.0,394
+Non-Metro,3 bedroom flat,2010-12-31,270.0,360
+Non-Metro,3 bedroom flat,2011-03-31,280.0,506
+Non-Metro,3 bedroom flat,2011-06-30,280.0,355
+Non-Metro,3 bedroom flat,2011-09-30,278.0,448
+Non-Metro,3 bedroom flat,2011-12-31,280.0,467
+Non-Metro,3 bedroom flat,2012-03-31,280.0,513
+Non-Metro,3 bedroom flat,2012-06-30,285.0,460
+Non-Metro,3 bedroom flat,2012-09-30,290.0,500
+Non-Metro,3 bedroom flat,2012-12-31,285.0,447
+Non-Metro,3 bedroom flat,2013-03-31,290.0,649
+Non-Metro,3 bedroom flat,2013-06-30,290.0,457
+Non-Metro,3 bedroom flat,2013-09-30,290.0,455
+Non-Metro,3 bedroom flat,2013-12-31,290.0,517
+Non-Metro,3 bedroom flat,2014-03-31,290.0,643
+Non-Metro,3 bedroom flat,2014-06-30,300.0,626
+Non-Metro,3 bedroom flat,2014-09-30,290.0,537
+Non-Metro,3 bedroom flat,2014-12-31,290.0,556
+Non-Metro,3 bedroom flat,2015-03-31,300.0,577
+Non-Metro,3 bedroom flat,2015-06-30,295.0,562
+Non-Metro,3 bedroom flat,2015-09-30,300.0,655
+Non-Metro,3 bedroom flat,2015-12-31,300.0,496
+Non-Metro,3 bedroom flat,2016-03-31,300.0,563
+Non-Metro,3 bedroom flat,2016-06-30,300.0,460
+Non-Metro,3 bedroom flat,2016-09-30,300.0,591
+Non-Metro,3 bedroom flat,2016-12-31,310.0,567
+Non-Metro,3 bedroom flat,2017-03-31,302.0,614
+Non-Metro,3 bedroom flat,2017-06-30,310.0,490
+Non-Metro,3 bedroom flat,2017-09-30,300.0,559
+Non-Metro,3 bedroom flat,2017-12-31,310.0,518
+Non-Metro,3 bedroom flat,2018-03-31,320.0,594
+Non-Metro,3 bedroom flat,2018-06-30,320.0,591
+Non-Metro,3 bedroom flat,2018-09-30,320.0,491
+Non-Metro,3 bedroom flat,2018-12-31,340.0,548
+Non-Metro,3 bedroom flat,2019-03-31,330.0,600
+Non-Metro,3 bedroom flat,2019-06-30,330.0,439
+Non-Metro,3 bedroom flat,2019-09-30,340.0,468
+Non-Metro,3 bedroom flat,2019-12-31,340.0,476
+Non-Metro,3 bedroom flat,2020-03-31,350.0,579
+Non-Metro,3 bedroom flat,2020-06-30,340.0,425
+Non-Metro,3 bedroom flat,2020-09-30,350.0,450
+Non-Metro,3 bedroom flat,2020-12-31,350.0,558
+Non-Metro,3 bedroom flat,2021-03-31,360.0,485
+Non-Metro,3 bedroom flat,2021-06-30,375.0,447
+Non-Metro,3 bedroom flat,2021-09-30,380.0,454
+Non-Metro,3 bedroom flat,2021-12-31,395.0,377
+Non-Metro,3 bedroom flat,2022-03-31,390.0,513
+Non-Metro,3 bedroom flat,2022-06-30,395.0,365
+Non-Metro,3 bedroom flat,2022-09-30,400.0,505
+Non-Metro,3 bedroom flat,2022-12-31,410.0,529
+Non-Metro,3 bedroom flat,2023-03-31,420.0,562
+Non-Metro,3 bedroom flat,2023-06-30,425.0,448
+Non-Metro,3 bedroom flat,2023-09-30,428.0,434
+Non-Metro,3 bedroom flat,2023-12-31,430.0,448
+Non-Metro,3 bedroom flat,2024-03-31,450.0,565
+Non-Metro,3 bedroom flat,2024-06-30,450.0,396
+Non-Metro,3 bedroom flat,2024-09-30,458.0,482
+Non-Metro,3 bedroom flat,2024-12-31,450.0,387
+Non-Metro,3 bedroom flat,2025-03-31,460.0,423
+Non-Metro,3 bedroom flat,2025-06-30,460.0,387
+Non-Metro,3 bedroom flat,2025-09-30,470.0,377
+Non-Metro,3 bedroom flat,2025-12-31,470.0,378
+Non-Metro,3 bedroom flat,2026-03-31,498.0,438
+Non-Metro,3 bedroom flat,2026-06-30,500.0,454
+Non-Metro,3 bedroom house,1999-06-30,140.0,3614
+Non-Metro,3 bedroom house,1999-09-30,140.0,3592
+Non-Metro,3 bedroom house,1999-12-31,140.0,3539
+Non-Metro,3 bedroom house,2000-03-31,140.0,4172
+Non-Metro,3 bedroom house,2000-06-30,145.0,3467
+Non-Metro,3 bedroom house,2000-09-30,145.0,3773
+Non-Metro,3 bedroom house,2000-12-31,145.0,3220
+Non-Metro,3 bedroom house,2001-03-31,150.0,3810
+Non-Metro,3 bedroom house,2001-06-30,150.0,3105
+Non-Metro,3 bedroom house,2001-09-30,150.0,3282
+Non-Metro,3 bedroom house,2001-12-31,155.0,3269
+Non-Metro,3 bedroom house,2002-03-31,160.0,3674
+Non-Metro,3 bedroom house,2002-06-30,160.0,3345
+Non-Metro,3 bedroom house,2002-09-30,160.0,3546
+Non-Metro,3 bedroom house,2002-12-31,165.0,3418
+Non-Metro,3 bedroom house,2003-03-31,170.0,4097
+Non-Metro,3 bedroom house,2003-06-30,170.0,3611
+Non-Metro,3 bedroom house,2003-09-30,170.0,3744
+Non-Metro,3 bedroom house,2003-12-31,180.0,3918
+Non-Metro,3 bedroom house,2004-03-31,180.0,4214
+Non-Metro,3 bedroom house,2004-06-30,180.0,3258
+Non-Metro,3 bedroom house,2004-09-30,180.0,3808
+Non-Metro,3 bedroom house,2004-12-31,185.0,3761
+Non-Metro,3 bedroom house,2005-03-31,190.0,4208
+Non-Metro,3 bedroom house,2005-06-30,185.0,3866
+Non-Metro,3 bedroom house,2005-09-30,185.0,4029
+Non-Metro,3 bedroom house,2005-12-31,190.0,3672
+Non-Metro,3 bedroom house,2006-03-31,190.0,4206
+Non-Metro,3 bedroom house,2006-06-30,190.0,3605
+Non-Metro,3 bedroom house,2006-09-30,195.0,3888
+Non-Metro,3 bedroom house,2006-12-31,200.0,3597
+Non-Metro,3 bedroom house,2007-03-31,200.0,4341
+Non-Metro,3 bedroom house,2007-06-30,200.0,3718
+Non-Metro,3 bedroom house,2007-09-30,205.0,4059
+Non-Metro,3 bedroom house,2007-12-31,210.0,3879
+Non-Metro,3 bedroom house,2008-03-31,220.0,4555
+Non-Metro,3 bedroom house,2008-06-30,220.0,4257
+Non-Metro,3 bedroom house,2008-09-30,220.0,4147
+Non-Metro,3 bedroom house,2008-12-31,225.0,4027
+Non-Metro,3 bedroom house,2009-03-31,230.0,4486
+Non-Metro,3 bedroom house,2009-06-30,230.0,4045
+Non-Metro,3 bedroom house,2009-09-30,230.0,4168
+Non-Metro,3 bedroom house,2009-12-31,240.0,4131
+Non-Metro,3 bedroom house,2010-03-31,240.0,4406
+Non-Metro,3 bedroom house,2010-06-30,245.0,4290
+Non-Metro,3 bedroom house,2010-09-30,250.0,4451
+Non-Metro,3 bedroom house,2010-12-31,250.0,4283
+Non-Metro,3 bedroom house,2011-03-31,260.0,4698
+Non-Metro,3 bedroom house,2011-06-30,260.0,4278
+Non-Metro,3 bedroom house,2011-09-30,260.0,4702
+Non-Metro,3 bedroom house,2011-12-31,270.0,4376
+Non-Metro,3 bedroom house,2012-03-31,270.0,4945
+Non-Metro,3 bedroom house,2012-06-30,270.0,4594
+Non-Metro,3 bedroom house,2012-09-30,270.0,4667
+Non-Metro,3 bedroom house,2012-12-31,270.0,4599
+Non-Metro,3 bedroom house,2013-03-31,275.0,5024
+Non-Metro,3 bedroom house,2013-06-30,270.0,4746
+Non-Metro,3 bedroom house,2013-09-30,275.0,4890
+Non-Metro,3 bedroom house,2013-12-31,280.0,4594
+Non-Metro,3 bedroom house,2014-03-31,280.0,5009
+Non-Metro,3 bedroom house,2014-06-30,280.0,4448
+Non-Metro,3 bedroom house,2014-09-30,280.0,4765
+Non-Metro,3 bedroom house,2014-12-31,280.0,4943
+Non-Metro,3 bedroom house,2015-03-31,285.0,5132
+Non-Metro,3 bedroom house,2015-06-30,280.0,4902
+Non-Metro,3 bedroom house,2015-09-30,280.0,4893
+Non-Metro,3 bedroom house,2015-12-31,285.0,5005
+Non-Metro,3 bedroom house,2016-03-31,290.0,5309
+Non-Metro,3 bedroom house,2016-06-30,290.0,4926
+Non-Metro,3 bedroom house,2016-09-30,290.0,5197
+Non-Metro,3 bedroom house,2016-12-31,295.0,4855
+Non-Metro,3 bedroom house,2017-03-31,300.0,5330
+Non-Metro,3 bedroom house,2017-06-30,300.0,4777
+Non-Metro,3 bedroom house,2017-09-30,300.0,4795
+Non-Metro,3 bedroom house,2017-12-31,300.0,4639
+Non-Metro,3 bedroom house,2018-03-31,310.0,4933
+Non-Metro,3 bedroom house,2018-06-30,310.0,4526
+Non-Metro,3 bedroom house,2018-09-30,310.0,4597
+Non-Metro,3 bedroom house,2018-12-31,320.0,4194
+Non-Metro,3 bedroom house,2019-03-31,320.0,4457
+Non-Metro,3 bedroom house,2019-06-30,330.0,4312
+Non-Metro,3 bedroom house,2019-09-30,330.0,4458
+Non-Metro,3 bedroom house,2019-12-31,330.0,4400
+Non-Metro,3 bedroom house,2020-03-31,340.0,4631
+Non-Metro,3 bedroom house,2020-06-30,330.0,4203
+Non-Metro,3 bedroom house,2020-09-30,340.0,4179
+Non-Metro,3 bedroom house,2020-12-31,350.0,3730
+Non-Metro,3 bedroom house,2021-03-31,359.0,3903
+Non-Metro,3 bedroom house,2021-06-30,363.0,3761
+Non-Metro,3 bedroom house,2021-09-30,375.0,3870
+Non-Metro,3 bedroom house,2021-12-31,380.0,3988
+Non-Metro,3 bedroom house,2022-03-31,390.0,3787
+Non-Metro,3 bedroom house,2022-06-30,400.0,3785
+Non-Metro,3 bedroom house,2022-09-30,400.0,3930
+Non-Metro,3 bedroom house,2022-12-31,400.0,3655
+Non-Metro,3 bedroom house,2023-03-31,420.0,3908
+Non-Metro,3 bedroom house,2023-06-30,420.0,3795
+Non-Metro,3 bedroom house,2023-09-30,430.0,3904
+Non-Metro,3 bedroom house,2023-12-31,430.0,3473
+Non-Metro,3 bedroom house,2024-03-31,440.0,3607
+Non-Metro,3 bedroom house,2024-06-30,450.0,3758
+Non-Metro,3 bedroom house,2024-09-30,450.0,3820
+Non-Metro,3 bedroom house,2024-12-31,450.0,3849
+Non-Metro,3 bedroom house,2025-03-31,460.0,3842
+Non-Metro,3 bedroom house,2025-06-30,470.0,3835
+Non-Metro,3 bedroom house,2025-09-30,480.0,4020
+Non-Metro,3 bedroom house,2025-12-31,480.0,3937
+Non-Metro,3 bedroom house,2026-03-31,490.0,3756
+Non-Metro,3 bedroom house,2026-06-30,490.0,3641
+Non-Metro,4 bedroom house,1999-06-30,160.0,633
+Non-Metro,4 bedroom house,1999-09-30,160.0,633
+Non-Metro,4 bedroom house,1999-12-31,165.0,638
+Non-Metro,4 bedroom house,2000-03-31,170.0,794
+Non-Metro,4 bedroom house,2000-06-30,165.0,571
+Non-Metro,4 bedroom house,2000-09-30,175.0,575
+Non-Metro,4 bedroom house,2000-12-31,175.0,605
+Non-Metro,4 bedroom house,2001-03-31,175.0,681
+Non-Metro,4 bedroom house,2001-06-30,180.0,541
+Non-Metro,4 bedroom house,2001-09-30,185.0,589
+Non-Metro,4 bedroom house,2001-12-31,185.0,536
+Non-Metro,4 bedroom house,2002-03-31,190.0,673
+Non-Metro,4 bedroom house,2002-06-30,200.0,572
+Non-Metro,4 bedroom house,2002-09-30,200.0,549
+Non-Metro,4 bedroom house,2002-12-31,200.0,630
+Non-Metro,4 bedroom house,2003-03-31,200.0,775
+Non-Metro,4 bedroom house,2003-06-30,200.0,604
+Non-Metro,4 bedroom house,2003-09-30,219.0,680
+Non-Metro,4 bedroom house,2003-12-31,220.0,718
+Non-Metro,4 bedroom house,2004-03-31,230.0,842
+Non-Metro,4 bedroom house,2004-06-30,225.0,587
+Non-Metro,4 bedroom house,2004-09-30,230.0,702
+Non-Metro,4 bedroom house,2004-12-31,230.0,741
+Non-Metro,4 bedroom house,2005-03-31,240.0,879
+Non-Metro,4 bedroom house,2005-06-30,230.0,786
+Non-Metro,4 bedroom house,2005-09-30,235.0,786
+Non-Metro,4 bedroom house,2005-12-31,250.0,747
+Non-Metro,4 bedroom house,2006-03-31,250.0,912
+Non-Metro,4 bedroom house,2006-06-30,240.0,719
+Non-Metro,4 bedroom house,2006-09-30,250.0,721
+Non-Metro,4 bedroom house,2006-12-31,250.0,736
+Non-Metro,4 bedroom house,2007-03-31,260.0,974
+Non-Metro,4 bedroom house,2007-06-30,260.0,775
+Non-Metro,4 bedroom house,2007-09-30,260.0,808
+Non-Metro,4 bedroom house,2007-12-31,270.0,850
+Non-Metro,4 bedroom house,2008-03-31,270.0,1113
+Non-Metro,4 bedroom house,2008-06-30,275.0,1029
+Non-Metro,4 bedroom house,2008-09-30,280.0,931
+Non-Metro,4 bedroom house,2008-12-31,283.0,930
+Non-Metro,4 bedroom house,2009-03-31,290.0,1084
+Non-Metro,4 bedroom house,2009-06-30,290.0,1007
+Non-Metro,4 bedroom house,2009-09-30,295.0,968
+Non-Metro,4 bedroom house,2009-12-31,310.0,1041
+Non-Metro,4 bedroom house,2010-03-31,310.0,1114
+Non-Metro,4 bedroom house,2010-06-30,320.0,1030
+Non-Metro,4 bedroom house,2010-09-30,320.0,1085
+Non-Metro,4 bedroom house,2010-12-31,330.0,1068
+Non-Metro,4 bedroom house,2011-03-31,340.0,1202
+Non-Metro,4 bedroom house,2011-06-30,335.0,1120
+Non-Metro,4 bedroom house,2011-09-30,340.0,1250
+Non-Metro,4 bedroom house,2011-12-31,350.0,1241
+Non-Metro,4 bedroom house,2012-03-31,350.0,1487
+Non-Metro,4 bedroom house,2012-06-30,340.0,1253
+Non-Metro,4 bedroom house,2012-09-30,340.0,1387
+Non-Metro,4 bedroom house,2012-12-31,340.0,1459
+Non-Metro,4 bedroom house,2013-03-31,340.0,1575
+Non-Metro,4 bedroom house,2013-06-30,340.0,1424
+Non-Metro,4 bedroom house,2013-09-30,340.0,1510
+Non-Metro,4 bedroom house,2013-12-31,350.0,1461
+Non-Metro,4 bedroom house,2014-03-31,350.0,1688
+Non-Metro,4 bedroom house,2014-06-30,350.0,1399
+Non-Metro,4 bedroom house,2014-09-30,350.0,1609
+Non-Metro,4 bedroom house,2014-12-31,350.0,1620
+Non-Metro,4 bedroom house,2015-03-31,350.0,1719
+Non-Metro,4 bedroom house,2015-06-30,350.0,1578
+Non-Metro,4 bedroom house,2015-09-30,350.0,1725
+Non-Metro,4 bedroom house,2015-12-31,360.0,1718
+Non-Metro,4 bedroom house,2016-03-31,360.0,1809
+Non-Metro,4 bedroom house,2016-06-30,360.0,1673
+Non-Metro,4 bedroom house,2016-09-30,360.0,1712
+Non-Metro,4 bedroom house,2016-12-31,370.0,1715
+Non-Metro,4 bedroom house,2017-03-31,370.0,1947
+Non-Metro,4 bedroom house,2017-06-30,370.0,1737
+Non-Metro,4 bedroom house,2017-09-30,380.0,1833
+Non-Metro,4 bedroom house,2017-12-31,380.0,1755
+Non-Metro,4 bedroom house,2018-03-31,385.0,1935
+Non-Metro,4 bedroom house,2018-06-30,390.0,1617
+Non-Metro,4 bedroom house,2018-09-30,395.0,1776
+Non-Metro,4 bedroom house,2018-12-31,400.0,1759
+Non-Metro,4 bedroom house,2019-03-31,400.0,1955
+Non-Metro,4 bedroom house,2019-06-30,400.0,1814
+Non-Metro,4 bedroom house,2019-09-30,400.0,2049
+Non-Metro,4 bedroom house,2019-12-31,405.0,2096
+Non-Metro,4 bedroom house,2020-03-31,410.0,2258
+Non-Metro,4 bedroom house,2020-06-30,400.0,2074
+Non-Metro,4 bedroom house,2020-09-30,410.0,2132
+Non-Metro,4 bedroom house,2020-12-31,425.0,1961
+Non-Metro,4 bedroom house,2021-03-31,440.0,2050
+Non-Metro,4 bedroom house,2021-06-30,440.0,1962
+Non-Metro,4 bedroom house,2021-09-30,450.0,2037
+Non-Metro,4 bedroom house,2021-12-31,450.0,1987
+Non-Metro,4 bedroom house,2022-03-31,470.0,1952
+Non-Metro,4 bedroom house,2022-06-30,470.0,1964
+Non-Metro,4 bedroom house,2022-09-30,475.0,2234
+Non-Metro,4 bedroom house,2022-12-31,480.0,2158
+Non-Metro,4 bedroom house,2023-03-31,500.0,2332
+Non-Metro,4 bedroom house,2023-06-30,500.0,2289
+Non-Metro,4 bedroom house,2023-09-30,500.0,2525
+Non-Metro,4 bedroom house,2023-12-31,500.0,2573
+Non-Metro,4 bedroom house,2024-03-31,520.0,2642
+Non-Metro,4 bedroom house,2024-06-30,520.0,2639
+Non-Metro,4 bedroom house,2024-09-30,525.0,2770
+Non-Metro,4 bedroom house,2024-12-31,530.0,2668
+Non-Metro,4 bedroom house,2025-03-31,550.0,2713
+Non-Metro,4 bedroom house,2025-06-30,550.0,2613
+Non-Metro,4 bedroom house,2025-09-30,550.0,2825
+Non-Metro,4 bedroom house,2025-12-31,550.0,2789
+Non-Metro,4 bedroom house,2026-03-31,560.0,2652
+Non-Metro,4 bedroom house,2026-06-30,560.0,2636
+Non-Metro,All properties,1999-06-30,125.0,8208
+Non-Metro,All properties,1999-09-30,130.0,8076
+Non-Metro,All properties,1999-12-31,130.0,8190
+Non-Metro,All properties,2000-03-31,130.0,9964
+Non-Metro,All properties,2000-06-30,130.0,7913
+Non-Metro,All properties,2000-09-30,130.0,8429
+Non-Metro,All properties,2000-12-31,135.0,7744
+Non-Metro,All properties,2001-03-31,135.0,9052
+Non-Metro,All properties,2001-06-30,135.0,7349
+Non-Metro,All properties,2001-09-30,140.0,7804
+Non-Metro,All properties,2001-12-31,140.0,7606
+Non-Metro,All properties,2002-03-31,140.0,8676
+Non-Metro,All properties,2002-06-30,145.0,7653
+Non-Metro,All properties,2002-09-30,150.0,7877
+Non-Metro,All properties,2002-12-31,150.0,7705
+Non-Metro,All properties,2003-03-31,150.0,9204
+Non-Metro,All properties,2003-06-30,155.0,7921
+Non-Metro,All properties,2003-09-30,160.0,8290
+Non-Metro,All properties,2003-12-31,160.0,8405
+Non-Metro,All properties,2004-03-31,160.0,9384
+Non-Metro,All properties,2004-06-30,165.0,7199
+Non-Metro,All properties,2004-09-30,165.0,8398
+Non-Metro,All properties,2004-12-31,170.0,8300
+Non-Metro,All properties,2005-03-31,170.0,9391
+Non-Metro,All properties,2005-06-30,170.0,8326
+Non-Metro,All properties,2005-09-30,170.0,8723
+Non-Metro,All properties,2005-12-31,180.0,8000
+Non-Metro,All properties,2006-03-31,180.0,9577
+Non-Metro,All properties,2006-06-30,180.0,7949
+Non-Metro,All properties,2006-09-30,180.0,8482
+Non-Metro,All properties,2006-12-31,185.0,7975
+Non-Metro,All properties,2007-03-31,185.0,9809
+Non-Metro,All properties,2007-06-30,190.0,8278
+Non-Metro,All properties,2007-09-30,190.0,8555
+Non-Metro,All properties,2007-12-31,195.0,8295
+Non-Metro,All properties,2008-03-31,200.0,10229
+Non-Metro,All properties,2008-06-30,200.0,9258
+Non-Metro,All properties,2008-09-30,200.0,8924
+Non-Metro,All properties,2008-12-31,210.0,8834
+Non-Metro,All properties,2009-03-31,210.0,9832
+Non-Metro,All properties,2009-06-30,210.0,8928
+Non-Metro,All properties,2009-09-30,220.0,9043
+Non-Metro,All properties,2009-12-31,225.0,8899
+Non-Metro,All properties,2010-03-31,230.0,9830
+Non-Metro,All properties,2010-06-30,230.0,8947
+Non-Metro,All properties,2010-09-30,235.0,9318
+Non-Metro,All properties,2010-12-31,240.0,9260
+Non-Metro,All properties,2011-03-31,250.0,10284
+Non-Metro,All properties,2011-06-30,250.0,9159
+Non-Metro,All properties,2011-09-30,250.0,10032
+Non-Metro,All properties,2011-12-31,260.0,9455
+Non-Metro,All properties,2012-03-31,260.0,10949
+Non-Metro,All properties,2012-06-30,255.0,9852
+Non-Metro,All properties,2012-09-30,255.0,10178
+Non-Metro,All properties,2012-12-31,260.0,10030
+Non-Metro,All properties,2013-03-31,260.0,11187
+Non-Metro,All properties,2013-06-30,260.0,10321
+Non-Metro,All properties,2013-09-30,260.0,10705
+Non-Metro,All properties,2013-12-31,265.0,10256
+Non-Metro,All properties,2014-03-31,270.0,11452
+Non-Metro,All properties,2014-06-30,270.0,10217
+Non-Metro,All properties,2014-09-30,270.0,10583
+Non-Metro,All properties,2014-12-31,270.0,10601
+Non-Metro,All properties,2015-03-31,275.0,11357
+Non-Metro,All properties,2015-06-30,270.0,10594
+Non-Metro,All properties,2015-09-30,270.0,11056
+Non-Metro,All properties,2015-12-31,280.0,10871
+Non-Metro,All properties,2016-03-31,280.0,11629
+Non-Metro,All properties,2016-06-30,280.0,10700
+Non-Metro,All properties,2016-09-30,280.0,11312
+Non-Metro,All properties,2016-12-31,285.0,10480
+Non-Metro,All properties,2017-03-31,290.0,11776
+Non-Metro,All properties,2017-06-30,285.0,10594
+Non-Metro,All properties,2017-09-30,290.0,10684
+Non-Metro,All properties,2017-12-31,290.0,10257
+Non-Metro,All properties,2018-03-31,300.0,11222
+Non-Metro,All properties,2018-06-30,300.0,9878
+Non-Metro,All properties,2018-09-30,300.0,10083
+Non-Metro,All properties,2018-12-31,310.0,9489
+Non-Metro,All properties,2019-03-31,320.0,10287
+Non-Metro,All properties,2019-06-30,320.0,9544
+Non-Metro,All properties,2019-09-30,320.0,10101
+Non-Metro,All properties,2019-12-31,330.0,9963
+Non-Metro,All properties,2020-03-31,335.0,10782
+Non-Metro,All properties,2020-06-30,330.0,9566
+Non-Metro,All properties,2020-09-30,340.0,9663
+Non-Metro,All properties,2020-12-31,350.0,8897
+Non-Metro,All properties,2021-03-31,350.0,9287
+Non-Metro,All properties,2021-06-30,360.0,8701
+Non-Metro,All properties,2021-09-30,370.0,8937
+Non-Metro,All properties,2021-12-31,380.0,8985
+Non-Metro,All properties,2022-03-31,385.0,8910
+Non-Metro,All properties,2022-06-30,390.0,8793
+Non-Metro,All properties,2022-09-30,400.0,9402
+Non-Metro,All properties,2022-12-31,400.0,8751
+Non-Metro,All properties,2023-03-31,410.0,9552
+Non-Metro,All properties,2023-06-30,420.0,9112
+Non-Metro,All properties,2023-09-30,425.0,9483
+Non-Metro,All properties,2023-12-31,430.0,8995
+Non-Metro,All properties,2024-03-31,440.0,9498
+Non-Metro,All properties,2024-06-30,450.0,9351
+Non-Metro,All properties,2024-09-30,450.0,9611
+Non-Metro,All properties,2024-12-31,450.0,9440
+Non-Metro,All properties,2025-03-31,460.0,9685
+Non-Metro,All properties,2025-06-30,460.0,9401
+Non-Metro,All properties,2025-09-30,470.0,9750
+Non-Metro,All properties,2025-12-31,480.0,9407
+Non-Metro,All properties,2026-03-31,480.0,9397
+Non-Metro,All properties,2026-06-30,490.0,8965
+Victoria,1 bedroom flat,1999-06-30,120.0,4377
+Victoria,1 bedroom flat,1999-09-30,125.0,4587
+Victoria,1 bedroom flat,1999-12-31,130.0,4473
+Victoria,1 bedroom flat,2000-03-31,130.0,5468
+Victoria,1 bedroom flat,2000-06-30,130.0,4613
+Victoria,1 bedroom flat,2000-09-30,135.0,5020
+Victoria,1 bedroom flat,2000-12-31,135.0,4499
+Victoria,1 bedroom flat,2001-03-31,140.0,5774
+Victoria,1 bedroom flat,2001-06-30,140.0,4571
+Victoria,1 bedroom flat,2001-09-30,150.0,4893
+Victoria,1 bedroom flat,2001-12-31,150.0,4526
+Victoria,1 bedroom flat,2002-03-31,155.0,5779
+Victoria,1 bedroom flat,2002-06-30,150.0,4682
+Victoria,1 bedroom flat,2002-09-30,155.0,5100
+Victoria,1 bedroom flat,2002-12-31,150.0,4563
+Victoria,1 bedroom flat,2003-03-31,160.0,6235
+Victoria,1 bedroom flat,2003-06-30,160.0,4832
+Victoria,1 bedroom flat,2003-09-30,165.0,5205
+Victoria,1 bedroom flat,2003-12-31,165.0,4643
+Victoria,1 bedroom flat,2004-03-31,170.0,6631
+Victoria,1 bedroom flat,2004-06-30,165.0,4420
+Victoria,1 bedroom flat,2004-09-30,170.0,5493
+Victoria,1 bedroom flat,2004-12-31,170.0,4830
+Victoria,1 bedroom flat,2005-03-31,180.0,6566
+Victoria,1 bedroom flat,2005-06-30,175.0,5228
+Victoria,1 bedroom flat,2005-09-30,180.0,5787
+Victoria,1 bedroom flat,2005-12-31,180.0,4686
+Victoria,1 bedroom flat,2006-03-31,190.0,6423
+Victoria,1 bedroom flat,2006-06-30,190.0,4895
+Victoria,1 bedroom flat,2006-09-30,190.0,5289
+Victoria,1 bedroom flat,2006-12-31,200.0,4682
+Victoria,1 bedroom flat,2007-03-31,200.0,6241
+Victoria,1 bedroom flat,2007-06-30,215.0,4912
+Victoria,1 bedroom flat,2007-09-30,215.0,4953
+Victoria,1 bedroom flat,2007-12-31,220.0,4370
+Victoria,1 bedroom flat,2008-03-31,235.0,5936
+Victoria,1 bedroom flat,2008-06-30,250.0,5022
+Victoria,1 bedroom flat,2008-09-30,250.0,5088
+Victoria,1 bedroom flat,2008-12-31,250.0,4769
+Victoria,1 bedroom flat,2009-03-31,255.0,6031
+Victoria,1 bedroom flat,2009-06-30,260.0,5193
+Victoria,1 bedroom flat,2009-09-30,265.0,5927
+Victoria,1 bedroom flat,2009-12-31,265.0,5200
+Victoria,1 bedroom flat,2010-03-31,275.0,6423
+Victoria,1 bedroom flat,2010-06-30,278.0,5087
+Victoria,1 bedroom flat,2010-09-30,280.0,5667
+Victoria,1 bedroom flat,2010-12-31,280.0,5390
+Victoria,1 bedroom flat,2011-03-31,280.0,6917
+Victoria,1 bedroom flat,2011-06-30,285.0,5397
+Victoria,1 bedroom flat,2011-09-30,295.0,6277
+Victoria,1 bedroom flat,2011-12-31,292.0,5524
+Victoria,1 bedroom flat,2012-03-31,300.0,7337
+Victoria,1 bedroom flat,2012-06-30,295.0,5804
+Victoria,1 bedroom flat,2012-09-30,290.0,6447
+Victoria,1 bedroom flat,2012-12-31,295.0,6038
+Victoria,1 bedroom flat,2013-03-31,300.0,8045
+Victoria,1 bedroom flat,2013-06-30,300.0,6765
+Victoria,1 bedroom flat,2013-09-30,300.0,7438
+Victoria,1 bedroom flat,2013-12-31,300.0,6961
+Victoria,1 bedroom flat,2014-03-31,310.0,8317
+Victoria,1 bedroom flat,2014-06-30,309.0,6789
+Victoria,1 bedroom flat,2014-09-30,315.0,8125
+Victoria,1 bedroom flat,2014-12-31,310.0,6851
+Victoria,1 bedroom flat,2015-03-31,315.0,9449
+Victoria,1 bedroom flat,2015-06-30,320.0,6650
+Victoria,1 bedroom flat,2015-09-30,320.0,8681
+Victoria,1 bedroom flat,2015-12-31,320.0,7497
+Victoria,1 bedroom flat,2016-03-31,330.0,9129
+Victoria,1 bedroom flat,2016-06-30,330.0,7484
+Victoria,1 bedroom flat,2016-09-30,330.0,8826
+Victoria,1 bedroom flat,2016-12-31,330.0,7654
+Victoria,1 bedroom flat,2017-03-31,350.0,9828
+Victoria,1 bedroom flat,2017-06-30,350.0,7632
+Victoria,1 bedroom flat,2017-09-30,350.0,8426
+Victoria,1 bedroom flat,2017-12-31,355.0,7687
+Victoria,1 bedroom flat,2018-03-31,360.0,9521
+Victoria,1 bedroom flat,2018-06-30,360.0,7395
+Victoria,1 bedroom flat,2018-09-30,360.0,8526
+Victoria,1 bedroom flat,2018-12-31,360.0,7527
+Victoria,1 bedroom flat,2019-03-31,375.0,9104
+Victoria,1 bedroom flat,2019-06-30,370.0,7013
+Victoria,1 bedroom flat,2019-09-30,370.0,8661
+Victoria,1 bedroom flat,2019-12-31,365.0,7838
+Victoria,1 bedroom flat,2020-03-31,380.0,9822
+Victoria,1 bedroom flat,2020-06-30,350.0,7597
+Victoria,1 bedroom flat,2020-09-30,340.0,7975
+Victoria,1 bedroom flat,2020-12-31,320.0,9667
+Victoria,1 bedroom flat,2021-03-31,320.0,12051
+Victoria,1 bedroom flat,2021-06-30,310.0,10491
+Victoria,1 bedroom flat,2021-09-30,310.0,9194
+Victoria,1 bedroom flat,2021-12-31,320.0,9557
+Victoria,1 bedroom flat,2022-03-31,330.0,11526
+Victoria,1 bedroom flat,2022-06-30,350.0,9031
+Victoria,1 bedroom flat,2022-09-30,360.0,9542
+Victoria,1 bedroom flat,2022-12-31,380.0,8191
+Victoria,1 bedroom flat,2023-03-31,410.0,9563
+Victoria,1 bedroom flat,2023-06-30,420.0,7517
+Victoria,1 bedroom flat,2023-09-30,440.0,8671
+Victoria,1 bedroom flat,2023-12-31,450.0,7447
+Victoria,1 bedroom flat,2024-03-31,479.0,9288
+Victoria,1 bedroom flat,2024-06-30,450.0,7865
+Victoria,1 bedroom flat,2024-09-30,470.0,8920
+Victoria,1 bedroom flat,2024-12-31,460.0,7671
+Victoria,1 bedroom flat,2025-03-31,500.0,9836
+Victoria,1 bedroom flat,2025-06-30,480.0,7500
+Victoria,1 bedroom flat,2025-09-30,495.0,8540
+Victoria,1 bedroom flat,2025-12-31,490.0,7528
+Victoria,1 bedroom flat,2026-03-31,530.0,9705
+Victoria,1 bedroom flat,2026-06-30,500.0,6785
+Victoria,2 bedroom flat,1999-06-30,150.0,10059
+Victoria,2 bedroom flat,1999-09-30,152.0,10269
+Victoria,2 bedroom flat,1999-12-31,152.0,10340
+Victoria,2 bedroom flat,2000-03-31,160.0,12790
+Victoria,2 bedroom flat,2000-06-30,160.0,10084
+Victoria,2 bedroom flat,2000-09-30,160.0,10966
+Victoria,2 bedroom flat,2000-12-31,165.0,10216
+Victoria,2 bedroom flat,2001-03-31,170.0,12601
+Victoria,2 bedroom flat,2001-06-30,170.0,10054
+Victoria,2 bedroom flat,2001-09-30,170.0,10624
+Victoria,2 bedroom flat,2001-12-31,175.0,10179
+Victoria,2 bedroom flat,2002-03-31,180.0,12577
+Victoria,2 bedroom flat,2002-06-30,180.0,9951
+Victoria,2 bedroom flat,2002-09-30,180.0,10699
+Victoria,2 bedroom flat,2002-12-31,180.0,10075
+Victoria,2 bedroom flat,2003-03-31,190.0,13114
+Victoria,2 bedroom flat,2003-06-30,185.0,10076
+Victoria,2 bedroom flat,2003-09-30,185.0,10879
+Victoria,2 bedroom flat,2003-12-31,190.0,10209
+Victoria,2 bedroom flat,2004-03-31,200.0,13167
+Victoria,2 bedroom flat,2004-06-30,190.0,9184
+Victoria,2 bedroom flat,2004-09-30,195.0,10887
+Victoria,2 bedroom flat,2004-12-31,195.0,10335
+Victoria,2 bedroom flat,2005-03-31,210.0,12667
+Victoria,2 bedroom flat,2005-06-30,200.0,10304
+Victoria,2 bedroom flat,2005-09-30,205.0,11085
+Victoria,2 bedroom flat,2005-12-31,210.0,9762
+Victoria,2 bedroom flat,2006-03-31,220.0,11961
+Victoria,2 bedroom flat,2006-06-30,220.0,9326
+Victoria,2 bedroom flat,2006-09-30,220.0,10023
+Victoria,2 bedroom flat,2006-12-31,225.0,9199
+Victoria,2 bedroom flat,2007-03-31,240.0,11542
+Victoria,2 bedroom flat,2007-06-30,240.0,9199
+Victoria,2 bedroom flat,2007-09-30,250.0,9317
+Victoria,2 bedroom flat,2007-12-31,255.0,8940
+Victoria,2 bedroom flat,2008-03-31,270.0,11335
+Victoria,2 bedroom flat,2008-06-30,280.0,9416
+Victoria,2 bedroom flat,2008-09-30,280.0,9685
+Victoria,2 bedroom flat,2008-12-31,280.0,9439
+Victoria,2 bedroom flat,2009-03-31,300.0,10688
+Victoria,2 bedroom flat,2009-06-30,295.0,9187
+Victoria,2 bedroom flat,2009-09-30,300.0,10223
+Victoria,2 bedroom flat,2009-12-31,300.0,9746
+Victoria,2 bedroom flat,2010-03-31,320.0,11621
+Victoria,2 bedroom flat,2010-06-30,320.0,9918
+Victoria,2 bedroom flat,2010-09-30,320.0,10859
+Victoria,2 bedroom flat,2010-12-31,320.0,10766
+Victoria,2 bedroom flat,2011-03-31,340.0,12495
+Victoria,2 bedroom flat,2011-06-30,330.0,10283
+Victoria,2 bedroom flat,2011-09-30,330.0,11905
+Victoria,2 bedroom flat,2011-12-31,330.0,11125
+Victoria,2 bedroom flat,2012-03-31,345.0,14278
+Victoria,2 bedroom flat,2012-06-30,340.0,11735
+Victoria,2 bedroom flat,2012-09-30,340.0,12848
+Victoria,2 bedroom flat,2012-12-31,340.0,12443
+Victoria,2 bedroom flat,2013-03-31,350.0,15525
+Victoria,2 bedroom flat,2013-06-30,340.0,12811
+Victoria,2 bedroom flat,2013-09-30,350.0,13729
+Victoria,2 bedroom flat,2013-12-31,350.0,13088
+Victoria,2 bedroom flat,2014-03-31,360.0,16690
+Victoria,2 bedroom flat,2014-06-30,350.0,13197
+Victoria,2 bedroom flat,2014-09-30,352.0,14387
+Victoria,2 bedroom flat,2014-12-31,350.0,14193
+Victoria,2 bedroom flat,2015-03-31,370.0,16475
+Victoria,2 bedroom flat,2015-06-30,360.0,14200
+Victoria,2 bedroom flat,2015-09-30,365.0,14870
+Victoria,2 bedroom flat,2015-12-31,360.0,14312
+Victoria,2 bedroom flat,2016-03-31,390.0,17854
+Victoria,2 bedroom flat,2016-06-30,370.0,13952
+Victoria,2 bedroom flat,2016-09-30,380.0,16257
+Victoria,2 bedroom flat,2016-12-31,380.0,14738
+Victoria,2 bedroom flat,2017-03-31,400.0,18031
+Victoria,2 bedroom flat,2017-06-30,390.0,14320
+Victoria,2 bedroom flat,2017-09-30,400.0,15352
+Victoria,2 bedroom flat,2017-12-31,400.0,14390
+Victoria,2 bedroom flat,2018-03-31,420.0,17781
+Victoria,2 bedroom flat,2018-06-30,400.0,13956
+Victoria,2 bedroom flat,2018-09-30,420.0,15153
+Victoria,2 bedroom flat,2018-12-31,415.0,13692
+Victoria,2 bedroom flat,2019-03-31,435.0,17434
+Victoria,2 bedroom flat,2019-06-30,420.0,13329
+Victoria,2 bedroom flat,2019-09-30,420.0,14895
+Victoria,2 bedroom flat,2019-12-31,420.0,14319
+Victoria,2 bedroom flat,2020-03-31,440.0,18344
+Victoria,2 bedroom flat,2020-06-30,400.0,12809
+Victoria,2 bedroom flat,2020-09-30,400.0,13631
+Victoria,2 bedroom flat,2020-12-31,400.0,17079
+Victoria,2 bedroom flat,2021-03-31,400.0,21755
+Victoria,2 bedroom flat,2021-06-30,385.0,18246
+Victoria,2 bedroom flat,2021-09-30,390.0,15776
+Victoria,2 bedroom flat,2021-12-31,395.0,16519
+Victoria,2 bedroom flat,2022-03-31,420.0,20283
+Victoria,2 bedroom flat,2022-06-30,425.0,15931
+Victoria,2 bedroom flat,2022-09-30,440.0,17188
+Victoria,2 bedroom flat,2022-12-31,450.0,14986
+Victoria,2 bedroom flat,2023-03-31,500.0,16424
+Victoria,2 bedroom flat,2023-06-30,500.0,13155
+Victoria,2 bedroom flat,2023-09-30,530.0,14125
+Victoria,2 bedroom flat,2023-12-31,530.0,12875
+Victoria,2 bedroom flat,2024-03-31,575.0,15834
+Victoria,2 bedroom flat,2024-06-30,550.0,12426
+Victoria,2 bedroom flat,2024-09-30,570.0,14337
+Victoria,2 bedroom flat,2024-12-31,550.0,12945
+Victoria,2 bedroom flat,2025-03-31,600.0,16681
+Victoria,2 bedroom flat,2025-06-30,575.0,12155
+Victoria,2 bedroom flat,2025-09-30,595.0,13793
+Victoria,2 bedroom flat,2025-12-31,590.0,12413
+Victoria,2 bedroom flat,2026-03-31,649.0,16059
+Victoria,2 bedroom flat,2026-06-30,600.0,11285
+Victoria,2 bedroom house,1999-06-30,165.0,3026
+Victoria,2 bedroom house,1999-09-30,170.0,3249
+Victoria,2 bedroom house,1999-12-31,175.0,3108
+Victoria,2 bedroom house,2000-03-31,175.0,3813
+Victoria,2 bedroom house,2000-06-30,175.0,3147
+Victoria,2 bedroom house,2000-09-30,180.0,3332
+Victoria,2 bedroom house,2000-12-31,180.0,3020
+Victoria,2 bedroom house,2001-03-31,185.0,3564
+Victoria,2 bedroom house,2001-06-30,180.0,2962
+Victoria,2 bedroom house,2001-09-30,185.0,3147
+Victoria,2 bedroom house,2001-12-31,185.0,3040
+Victoria,2 bedroom house,2002-03-31,190.0,3434
+Victoria,2 bedroom house,2002-06-30,190.0,3084
+Victoria,2 bedroom house,2002-09-30,190.0,3184
+Victoria,2 bedroom house,2002-12-31,190.0,3013
+Victoria,2 bedroom house,2003-03-31,200.0,3581
+Victoria,2 bedroom house,2003-06-30,190.0,3037
+Victoria,2 bedroom house,2003-09-30,195.0,3191
+Victoria,2 bedroom house,2003-12-31,199.0,3118
+Victoria,2 bedroom house,2004-03-31,200.0,3523
+Victoria,2 bedroom house,2004-06-30,200.0,2562
+Victoria,2 bedroom house,2004-09-30,200.0,3001
+Victoria,2 bedroom house,2004-12-31,200.0,2864
+Victoria,2 bedroom house,2005-03-31,205.0,3235
+Victoria,2 bedroom house,2005-06-30,200.0,2891
+Victoria,2 bedroom house,2005-09-30,200.0,3143
+Victoria,2 bedroom house,2005-12-31,210.0,2759
+Victoria,2 bedroom house,2006-03-31,215.0,3357
+Victoria,2 bedroom house,2006-06-30,220.0,2965
+Victoria,2 bedroom house,2006-09-30,220.0,3308
+Victoria,2 bedroom house,2006-12-31,221.0,3042
+Victoria,2 bedroom house,2007-03-31,230.0,3494
+Victoria,2 bedroom house,2007-06-30,230.0,3041
+Victoria,2 bedroom house,2007-09-30,240.0,3047
+Victoria,2 bedroom house,2007-12-31,250.0,2732
+Victoria,2 bedroom house,2008-03-31,250.0,3191
+Victoria,2 bedroom house,2008-06-30,260.0,3010
+Victoria,2 bedroom house,2008-09-30,270.0,3069
+Victoria,2 bedroom house,2008-12-31,280.0,3018
+Victoria,2 bedroom house,2009-03-31,280.0,3105
+Victoria,2 bedroom house,2009-06-30,270.0,2896
+Victoria,2 bedroom house,2009-09-30,280.0,3020
+Victoria,2 bedroom house,2009-12-31,290.0,2991
+Victoria,2 bedroom house,2010-03-31,300.0,3377
+Victoria,2 bedroom house,2010-06-30,300.0,2923
+Victoria,2 bedroom house,2010-09-30,300.0,3153
+Victoria,2 bedroom house,2010-12-31,300.0,3210
+Victoria,2 bedroom house,2011-03-31,305.0,3511
+Victoria,2 bedroom house,2011-06-30,310.0,3055
+Victoria,2 bedroom house,2011-09-30,310.0,3307
+Victoria,2 bedroom house,2011-12-31,309.0,3115
+Victoria,2 bedroom house,2012-03-31,320.0,3259
+Victoria,2 bedroom house,2012-06-30,310.0,3125
+Victoria,2 bedroom house,2012-09-30,310.0,3376
+Victoria,2 bedroom house,2012-12-31,320.0,3266
+Victoria,2 bedroom house,2013-03-31,320.0,3354
+Victoria,2 bedroom house,2013-06-30,310.0,3234
+Victoria,2 bedroom house,2013-09-30,311.0,3658
+Victoria,2 bedroom house,2013-12-31,320.0,3259
+Victoria,2 bedroom house,2014-03-31,325.0,3563
+Victoria,2 bedroom house,2014-06-30,320.0,3102
+Victoria,2 bedroom house,2014-09-30,330.0,3312
+Victoria,2 bedroom house,2014-12-31,335.0,2855
+Victoria,2 bedroom house,2015-03-31,330.0,3432
+Victoria,2 bedroom house,2015-06-30,330.0,2933
+Victoria,2 bedroom house,2015-09-30,330.0,3216
+Victoria,2 bedroom house,2015-12-31,335.0,3345
+Victoria,2 bedroom house,2016-03-31,340.0,3485
+Victoria,2 bedroom house,2016-06-30,330.0,3294
+Victoria,2 bedroom house,2016-09-30,350.0,3668
+Victoria,2 bedroom house,2016-12-31,340.0,2984
+Victoria,2 bedroom house,2017-03-31,350.0,3410
+Victoria,2 bedroom house,2017-06-30,340.0,2985
+Victoria,2 bedroom house,2017-09-30,360.0,3101
+Victoria,2 bedroom house,2017-12-31,360.0,2870
+Victoria,2 bedroom house,2018-03-31,370.0,3145
+Victoria,2 bedroom house,2018-06-30,360.0,2739
+Victoria,2 bedroom house,2018-09-30,370.0,2937
+Victoria,2 bedroom house,2018-12-31,375.0,2965
+Victoria,2 bedroom house,2019-03-31,380.0,3462
+Victoria,2 bedroom house,2019-06-30,365.0,3012
+Victoria,2 bedroom house,2019-09-30,375.0,2821
+Victoria,2 bedroom house,2019-12-31,380.0,2792
+Victoria,2 bedroom house,2020-03-31,380.0,2705
+Victoria,2 bedroom house,2020-06-30,370.0,2914
+Victoria,2 bedroom house,2020-09-30,380.0,2623
+Victoria,2 bedroom house,2020-12-31,400.0,2652
+Victoria,2 bedroom house,2021-03-31,400.0,2981
+Victoria,2 bedroom house,2021-06-30,390.0,2346
+Victoria,2 bedroom house,2021-09-30,400.0,2537
+Victoria,2 bedroom house,2021-12-31,400.0,2894
+Victoria,2 bedroom house,2022-03-31,420.0,2885
+Victoria,2 bedroom house,2022-06-30,410.0,2922
+Victoria,2 bedroom house,2022-09-30,430.0,2708
+Victoria,2 bedroom house,2022-12-31,450.0,2147
+Victoria,2 bedroom house,2023-03-31,440.0,2801
+Victoria,2 bedroom house,2023-06-30,440.0,2656
+Victoria,2 bedroom house,2023-09-30,450.0,2529
+Victoria,2 bedroom house,2023-12-31,480.0,2386
+Victoria,2 bedroom house,2024-03-31,490.0,1931
+Victoria,2 bedroom house,2024-06-30,495.0,2430
+Victoria,2 bedroom house,2024-09-30,500.0,2108
+Victoria,2 bedroom house,2024-12-31,500.0,2479
+Victoria,2 bedroom house,2025-03-31,500.0,2907
+Victoria,2 bedroom house,2025-06-30,500.0,2615
+Victoria,2 bedroom house,2025-09-30,510.0,2579
+Victoria,2 bedroom house,2025-12-31,520.0,2407
+Victoria,2 bedroom house,2026-03-31,525.0,1899
+Victoria,2 bedroom house,2026-06-30,541.0,1757
+Victoria,3 bedroom flat,1999-06-30,200.0,1883
+Victoria,3 bedroom flat,1999-09-30,210.0,1964
+Victoria,3 bedroom flat,1999-12-31,210.0,2060
+Victoria,3 bedroom flat,2000-03-31,215.0,2484
+Victoria,3 bedroom flat,2000-06-30,210.0,1977
+Victoria,3 bedroom flat,2000-09-30,210.0,2253
+Victoria,3 bedroom flat,2000-12-31,215.0,2148
+Victoria,3 bedroom flat,2001-03-31,230.0,2707
+Victoria,3 bedroom flat,2001-06-30,220.0,2058
+Victoria,3 bedroom flat,2001-09-30,220.0,2249
+Victoria,3 bedroom flat,2001-12-31,230.0,2207
+Victoria,3 bedroom flat,2002-03-31,240.0,2722
+Victoria,3 bedroom flat,2002-06-30,230.0,2096
+Victoria,3 bedroom flat,2002-09-30,230.0,2408
+Victoria,3 bedroom flat,2002-12-31,240.0,2362
+Victoria,3 bedroom flat,2003-03-31,249.0,3147
+Victoria,3 bedroom flat,2003-06-30,235.0,2299
+Victoria,3 bedroom flat,2003-09-30,235.0,2626
+Victoria,3 bedroom flat,2003-12-31,240.0,2501
+Victoria,3 bedroom flat,2004-03-31,250.0,3220
+Victoria,3 bedroom flat,2004-06-30,235.0,2227
+Victoria,3 bedroom flat,2004-09-30,240.0,2641
+Victoria,3 bedroom flat,2004-12-31,240.0,2671
+Victoria,3 bedroom flat,2005-03-31,255.0,3184
+Victoria,3 bedroom flat,2005-06-30,240.0,2646
+Victoria,3 bedroom flat,2005-09-30,250.0,2885
+Victoria,3 bedroom flat,2005-12-31,250.0,2501
+Victoria,3 bedroom flat,2006-03-31,260.0,2928
+Victoria,3 bedroom flat,2006-06-30,250.0,2305
+Victoria,3 bedroom flat,2006-09-30,260.0,2667
+Victoria,3 bedroom flat,2006-12-31,260.0,2377
+Victoria,3 bedroom flat,2007-03-31,280.0,3156
+Victoria,3 bedroom flat,2007-06-30,280.0,2455
+Victoria,3 bedroom flat,2007-09-30,290.0,2505
+Victoria,3 bedroom flat,2007-12-31,295.0,2425
+Victoria,3 bedroom flat,2008-03-31,300.0,2994
+Victoria,3 bedroom flat,2008-06-30,320.0,2606
+Victoria,3 bedroom flat,2008-09-30,320.0,2586
+Victoria,3 bedroom flat,2008-12-31,320.0,2644
+Victoria,3 bedroom flat,2009-03-31,340.0,2890
+Victoria,3 bedroom flat,2009-06-30,325.0,2581
+Victoria,3 bedroom flat,2009-09-30,340.0,2901
+Victoria,3 bedroom flat,2009-12-31,350.0,2801
+Victoria,3 bedroom flat,2010-03-31,350.0,3150
+Victoria,3 bedroom flat,2010-06-30,350.0,2827
+Victoria,3 bedroom flat,2010-09-30,350.0,3071
+Victoria,3 bedroom flat,2010-12-31,360.0,2996
+Victoria,3 bedroom flat,2011-03-31,370.0,3432
+Victoria,3 bedroom flat,2011-06-30,360.0,2755
+Victoria,3 bedroom flat,2011-09-30,360.0,3541
+Victoria,3 bedroom flat,2011-12-31,360.0,3385
+Victoria,3 bedroom flat,2012-03-31,370.0,4024
+Victoria,3 bedroom flat,2012-06-30,360.0,3513
+Victoria,3 bedroom flat,2012-09-30,360.0,3599
+Victoria,3 bedroom flat,2012-12-31,370.0,3401
+Victoria,3 bedroom flat,2013-03-31,375.0,4498
+Victoria,3 bedroom flat,2013-06-30,360.0,3586
+Victoria,3 bedroom flat,2013-09-30,365.0,3682
+Victoria,3 bedroom flat,2013-12-31,380.0,3679
+Victoria,3 bedroom flat,2014-03-31,385.0,4736
+Victoria,3 bedroom flat,2014-06-30,361.0,4150
+Victoria,3 bedroom flat,2014-09-30,385.0,3871
+Victoria,3 bedroom flat,2014-12-31,390.0,3941
+Victoria,3 bedroom flat,2015-03-31,395.0,4495
+Victoria,3 bedroom flat,2015-06-30,380.0,3785
+Victoria,3 bedroom flat,2015-09-30,390.0,4368
+Victoria,3 bedroom flat,2015-12-31,395.0,3669
+Victoria,3 bedroom flat,2016-03-31,420.0,4273
+Victoria,3 bedroom flat,2016-06-30,400.0,3438
+Victoria,3 bedroom flat,2016-09-30,415.0,4550
+Victoria,3 bedroom flat,2016-12-31,400.0,3921
+Victoria,3 bedroom flat,2017-03-31,430.0,4446
+Victoria,3 bedroom flat,2017-06-30,420.0,3655
+Victoria,3 bedroom flat,2017-09-30,420.0,4059
+Victoria,3 bedroom flat,2017-12-31,430.0,3906
+Victoria,3 bedroom flat,2018-03-31,450.0,4537
+Victoria,3 bedroom flat,2018-06-30,430.0,4010
+Victoria,3 bedroom flat,2018-09-30,445.0,3994
+Victoria,3 bedroom flat,2018-12-31,440.0,3802
+Victoria,3 bedroom flat,2019-03-31,460.0,4511
+Victoria,3 bedroom flat,2019-06-30,450.0,3426
+Victoria,3 bedroom flat,2019-09-30,450.0,3809
+Victoria,3 bedroom flat,2019-12-31,450.0,3810
+Victoria,3 bedroom flat,2020-03-31,470.0,4817
+Victoria,3 bedroom flat,2020-06-30,450.0,3271
+Victoria,3 bedroom flat,2020-09-30,460.0,3166
+Victoria,3 bedroom flat,2020-12-31,455.0,4367
+Victoria,3 bedroom flat,2021-03-31,480.0,5229
+Victoria,3 bedroom flat,2021-06-30,460.0,4507
+Victoria,3 bedroom flat,2021-09-30,465.0,4135
+Victoria,3 bedroom flat,2021-12-31,490.0,3738
+Victoria,3 bedroom flat,2022-03-31,490.0,5139
+Victoria,3 bedroom flat,2022-06-30,490.0,4092
+Victoria,3 bedroom flat,2022-09-30,500.0,4578
+Victoria,3 bedroom flat,2022-12-31,500.0,4310
+Victoria,3 bedroom flat,2023-03-31,550.0,4478
+Victoria,3 bedroom flat,2023-06-30,550.0,3424
+Victoria,3 bedroom flat,2023-09-30,580.0,3640
+Victoria,3 bedroom flat,2023-12-31,590.0,3359
+Victoria,3 bedroom flat,2024-03-31,630.0,4452
+Victoria,3 bedroom flat,2024-06-30,610.0,3392
+Victoria,3 bedroom flat,2024-09-30,630.0,3912
+Victoria,3 bedroom flat,2024-12-31,636.0,3464
+Victoria,3 bedroom flat,2025-03-31,650.0,3949
+Victoria,3 bedroom flat,2025-06-30,650.0,3425
+Victoria,3 bedroom flat,2025-09-30,660.0,3638
+Victoria,3 bedroom flat,2025-12-31,650.0,3426
+Victoria,3 bedroom flat,2026-03-31,675.0,4188
+Victoria,3 bedroom flat,2026-06-30,650.0,3689
+Victoria,3 bedroom house,1999-06-30,165.0,10033
+Victoria,3 bedroom house,1999-09-30,165.0,10379
+Victoria,3 bedroom house,1999-12-31,170.0,10227
+Victoria,3 bedroom house,2000-03-31,170.0,11829
+Victoria,3 bedroom house,2000-06-30,170.0,10262
+Victoria,3 bedroom house,2000-09-30,175.0,11047
+Victoria,3 bedroom house,2000-12-31,180.0,9935
+Victoria,3 bedroom house,2001-03-31,180.0,11234
+Victoria,3 bedroom house,2001-06-30,180.0,9678
+Victoria,3 bedroom house,2001-09-30,180.0,10373
+Victoria,3 bedroom house,2001-12-31,185.0,10285
+Victoria,3 bedroom house,2002-03-31,190.0,11412
+Victoria,3 bedroom house,2002-06-30,190.0,10262
+Victoria,3 bedroom house,2002-09-30,190.0,10946
+Victoria,3 bedroom house,2002-12-31,195.0,10603
+Victoria,3 bedroom house,2003-03-31,200.0,12401
+Victoria,3 bedroom house,2003-06-30,195.0,10973
+Victoria,3 bedroom house,2003-09-30,200.0,11800
+Victoria,3 bedroom house,2003-12-31,200.0,11680
+Victoria,3 bedroom house,2004-03-31,205.0,12955
+Victoria,3 bedroom house,2004-06-30,200.0,9675
+Victoria,3 bedroom house,2004-09-30,200.0,11528
+Victoria,3 bedroom house,2004-12-31,205.0,11107
+Victoria,3 bedroom house,2005-03-31,210.0,12118
+Victoria,3 bedroom house,2005-06-30,210.0,11100
+Victoria,3 bedroom house,2005-09-30,210.0,11583
+Victoria,3 bedroom house,2005-12-31,215.0,10418
+Victoria,3 bedroom house,2006-03-31,220.0,11617
+Victoria,3 bedroom house,2006-06-30,220.0,10226
+Victoria,3 bedroom house,2006-09-30,220.0,10815
+Victoria,3 bedroom house,2006-12-31,230.0,10075
+Victoria,3 bedroom house,2007-03-31,230.0,12001
+Victoria,3 bedroom house,2007-06-30,235.0,10305
+Victoria,3 bedroom house,2007-09-30,240.0,11193
+Victoria,3 bedroom house,2007-12-31,250.0,10708
+Victoria,3 bedroom house,2008-03-31,260.0,12449
+Victoria,3 bedroom house,2008-06-30,260.0,11657
+Victoria,3 bedroom house,2008-09-30,270.0,11572
+Victoria,3 bedroom house,2008-12-31,280.0,11385
+Victoria,3 bedroom house,2009-03-31,280.0,12193
+Victoria,3 bedroom house,2009-06-30,280.0,11347
+Victoria,3 bedroom house,2009-09-30,285.0,12095
+Victoria,3 bedroom house,2009-12-31,290.0,12028
+Victoria,3 bedroom house,2010-03-31,300.0,12975
+Victoria,3 bedroom house,2010-06-30,300.0,12514
+Victoria,3 bedroom house,2010-09-30,300.0,13274
+Victoria,3 bedroom house,2010-12-31,310.0,12918
+Victoria,3 bedroom house,2011-03-31,320.0,13915
+Victoria,3 bedroom house,2011-06-30,320.0,12797
+Victoria,3 bedroom house,2011-09-30,315.0,14150
+Victoria,3 bedroom house,2011-12-31,320.0,13259
+Victoria,3 bedroom house,2012-03-31,320.0,14763
+Victoria,3 bedroom house,2012-06-30,315.0,13265
+Victoria,3 bedroom house,2012-09-30,320.0,14397
+Victoria,3 bedroom house,2012-12-31,320.0,13977
+Victoria,3 bedroom house,2013-03-31,320.0,14702
+Victoria,3 bedroom house,2013-06-30,320.0,13884
+Victoria,3 bedroom house,2013-09-30,320.0,14401
+Victoria,3 bedroom house,2013-12-31,325.0,13643
+Victoria,3 bedroom house,2014-03-31,330.0,14410
+Victoria,3 bedroom house,2014-06-30,330.0,13116
+Victoria,3 bedroom house,2014-09-30,330.0,14274
+Victoria,3 bedroom house,2014-12-31,330.0,14465
+Victoria,3 bedroom house,2015-03-31,340.0,14949
+Victoria,3 bedroom house,2015-06-30,340.0,14268
+Victoria,3 bedroom house,2015-09-30,340.0,14603
+Victoria,3 bedroom house,2015-12-31,350.0,15012
+Victoria,3 bedroom house,2016-03-31,350.0,15787
+Victoria,3 bedroom house,2016-06-30,350.0,14751
+Victoria,3 bedroom house,2016-09-30,350.0,15805
+Victoria,3 bedroom house,2016-12-31,350.0,14421
+Victoria,3 bedroom house,2017-03-31,360.0,16022
+Victoria,3 bedroom house,2017-06-30,360.0,14318
+Victoria,3 bedroom house,2017-09-30,360.0,15152
+Victoria,3 bedroom house,2017-12-31,370.0,14606
+Victoria,3 bedroom house,2018-03-31,370.0,15673
+Victoria,3 bedroom house,2018-06-30,370.0,13921
+Victoria,3 bedroom house,2018-09-30,375.0,14629
+Victoria,3 bedroom house,2018-12-31,380.0,13910
+Victoria,3 bedroom house,2019-03-31,380.0,14744
+Victoria,3 bedroom house,2019-06-30,380.0,13685
+Victoria,3 bedroom house,2019-09-30,380.0,14619
+Victoria,3 bedroom house,2019-12-31,380.0,14001
+Victoria,3 bedroom house,2020-03-31,385.0,14771
+Victoria,3 bedroom house,2020-06-30,380.0,13098
+Victoria,3 bedroom house,2020-09-30,380.0,12092
+Victoria,3 bedroom house,2020-12-31,390.0,12644
+Victoria,3 bedroom house,2021-03-31,395.0,13761
+Victoria,3 bedroom house,2021-06-30,395.0,12456
+Victoria,3 bedroom house,2021-09-30,400.0,12768
+Victoria,3 bedroom house,2021-12-31,400.0,13909
+Victoria,3 bedroom house,2022-03-31,420.0,13884
+Victoria,3 bedroom house,2022-06-30,420.0,13362
+Victoria,3 bedroom house,2022-09-30,430.0,13363
+Victoria,3 bedroom house,2022-12-31,430.0,12474
+Victoria,3 bedroom house,2023-03-31,450.0,13059
+Victoria,3 bedroom house,2023-06-30,450.0,12173
+Victoria,3 bedroom house,2023-09-30,475.0,12467
+Victoria,3 bedroom house,2023-12-31,485.0,11249
+Victoria,3 bedroom house,2024-03-31,500.0,11202
+Victoria,3 bedroom house,2024-06-30,500.0,11867
+Victoria,3 bedroom house,2024-09-30,510.0,11954
+Victoria,3 bedroom house,2024-12-31,520.0,12457
+Victoria,3 bedroom house,2025-03-31,525.0,12833
+Victoria,3 bedroom house,2025-06-30,520.0,12540
+Victoria,3 bedroom house,2025-09-30,530.0,13243
+Victoria,3 bedroom house,2025-12-31,530.0,12485
+Victoria,3 bedroom house,2026-03-31,540.0,11917
+Victoria,3 bedroom house,2026-06-30,540.0,11128
+Victoria,4 bedroom house,1999-06-30,210.0,1980
+Victoria,4 bedroom house,1999-09-30,215.0,2058
+Victoria,4 bedroom house,1999-12-31,220.0,2074
+Victoria,4 bedroom house,2000-03-31,225.0,2513
+Victoria,4 bedroom house,2000-06-30,225.0,1918
+Victoria,4 bedroom house,2000-09-30,230.0,2151
+Victoria,4 bedroom house,2000-12-31,230.0,2066
+Victoria,4 bedroom house,2001-03-31,240.0,2357
+Victoria,4 bedroom house,2001-06-30,235.0,1908
+Victoria,4 bedroom house,2001-09-30,240.0,2041
+Victoria,4 bedroom house,2001-12-31,240.0,2032
+Victoria,4 bedroom house,2002-03-31,250.0,2443
+Victoria,4 bedroom house,2002-06-30,250.0,2052
+Victoria,4 bedroom house,2002-09-30,250.0,2219
+Victoria,4 bedroom house,2002-12-31,250.0,2290
+Victoria,4 bedroom house,2003-03-31,250.0,2626
+Victoria,4 bedroom house,2003-06-30,250.0,2145
+Victoria,4 bedroom house,2003-09-30,250.0,2484
+Victoria,4 bedroom house,2003-12-31,250.0,2561
+Victoria,4 bedroom house,2004-03-31,260.0,2845
+Victoria,4 bedroom house,2004-06-30,250.0,2055
+Victoria,4 bedroom house,2004-09-30,260.0,2486
+Victoria,4 bedroom house,2004-12-31,260.0,2633
+Victoria,4 bedroom house,2005-03-31,265.0,2869
+Victoria,4 bedroom house,2005-06-30,260.0,2543
+Victoria,4 bedroom house,2005-09-30,270.0,2689
+Victoria,4 bedroom house,2005-12-31,275.0,2419
+Victoria,4 bedroom house,2006-03-31,275.0,2717
+Victoria,4 bedroom house,2006-06-30,275.0,2266
+Victoria,4 bedroom house,2006-09-30,280.0,2442
+Victoria,4 bedroom house,2006-12-31,280.0,2368
+Victoria,4 bedroom house,2007-03-31,295.0,3080
+Victoria,4 bedroom house,2007-06-30,295.0,2509
+Victoria,4 bedroom house,2007-09-30,300.0,2752
+Victoria,4 bedroom house,2007-12-31,320.0,2906
+Victoria,4 bedroom house,2008-03-31,320.0,3491
+Victoria,4 bedroom house,2008-06-30,330.0,3319
+Victoria,4 bedroom house,2008-09-30,340.0,3321
+Victoria,4 bedroom house,2008-12-31,345.0,3422
+Victoria,4 bedroom house,2009-03-31,350.0,3754
+Victoria,4 bedroom house,2009-06-30,340.0,3672
+Victoria,4 bedroom house,2009-09-30,350.0,3750
+Victoria,4 bedroom house,2009-12-31,350.0,3831
+Victoria,4 bedroom house,2010-03-31,360.0,4181
+Victoria,4 bedroom house,2010-06-30,360.0,3934
+Victoria,4 bedroom house,2010-09-30,370.0,4286
+Victoria,4 bedroom house,2010-12-31,370.0,4307
+Victoria,4 bedroom house,2011-03-31,370.0,4586
+Victoria,4 bedroom house,2011-06-30,370.0,4275
+Victoria,4 bedroom house,2011-09-30,370.0,5065
+Victoria,4 bedroom house,2011-12-31,370.0,4988
+Victoria,4 bedroom house,2012-03-31,370.0,5762
+Victoria,4 bedroom house,2012-06-30,370.0,5056
+Victoria,4 bedroom house,2012-09-30,370.0,5475
+Victoria,4 bedroom house,2012-12-31,375.0,5235
+Victoria,4 bedroom house,2013-03-31,380.0,5569
+Victoria,4 bedroom house,2013-06-30,370.0,5328
+Victoria,4 bedroom house,2013-09-30,380.0,5436
+Victoria,4 bedroom house,2013-12-31,380.0,5167
+Victoria,4 bedroom house,2014-03-31,390.0,5646
+Victoria,4 bedroom house,2014-06-30,380.0,4894
+Victoria,4 bedroom house,2014-09-30,380.0,5698
+Victoria,4 bedroom house,2014-12-31,395.0,5704
+Victoria,4 bedroom house,2015-03-31,395.0,5894
+Victoria,4 bedroom house,2015-06-30,390.0,5500
+Victoria,4 bedroom house,2015-09-30,395.0,6118
+Victoria,4 bedroom house,2015-12-31,400.0,6202
+Victoria,4 bedroom house,2016-03-31,400.0,6438
+Victoria,4 bedroom house,2016-06-30,400.0,5891
+Victoria,4 bedroom house,2016-09-30,400.0,6669
+Victoria,4 bedroom house,2016-12-31,410.0,6588
+Victoria,4 bedroom house,2017-03-31,420.0,7420
+Victoria,4 bedroom house,2017-06-30,415.0,6594
+Victoria,4 bedroom house,2017-09-30,420.0,7301
+Victoria,4 bedroom house,2017-12-31,420.0,7055
+Victoria,4 bedroom house,2018-03-31,430.0,7644
+Victoria,4 bedroom house,2018-06-30,430.0,6885
+Victoria,4 bedroom house,2018-09-30,430.0,7639
+Victoria,4 bedroom house,2018-12-31,430.0,7321
+Victoria,4 bedroom house,2019-03-31,440.0,8213
+Victoria,4 bedroom house,2019-06-30,430.0,7703
+Victoria,4 bedroom house,2019-09-30,430.0,8623
+Victoria,4 bedroom house,2019-12-31,430.0,8258
+Victoria,4 bedroom house,2020-03-31,435.0,8791
+Victoria,4 bedroom house,2020-06-30,420.0,7875
+Victoria,4 bedroom house,2020-09-30,425.0,7582
+Victoria,4 bedroom house,2020-12-31,430.0,7870
+Victoria,4 bedroom house,2021-03-31,450.0,8667
+Victoria,4 bedroom house,2021-06-30,450.0,7765
+Victoria,4 bedroom house,2021-09-30,450.0,7997
+Victoria,4 bedroom house,2021-12-31,450.0,8513
+Victoria,4 bedroom house,2022-03-31,470.0,8565
+Victoria,4 bedroom house,2022-06-30,475.0,8131
+Victoria,4 bedroom house,2022-09-30,480.0,8752
+Victoria,4 bedroom house,2022-12-31,490.0,8598
+Victoria,4 bedroom house,2023-03-31,500.0,9024
+Victoria,4 bedroom house,2023-06-30,520.0,8584
+Victoria,4 bedroom house,2023-09-30,540.0,9150
+Victoria,4 bedroom house,2023-12-31,550.0,8872
+Victoria,4 bedroom house,2024-03-31,560.0,9125
+Victoria,4 bedroom house,2024-06-30,560.0,9372
+Victoria,4 bedroom house,2024-09-30,580.0,10036
+Victoria,4 bedroom house,2024-12-31,580.0,10278
+Victoria,4 bedroom house,2025-03-31,580.0,10536
+Victoria,4 bedroom house,2025-06-30,580.0,10381
+Victoria,4 bedroom house,2025-09-30,580.0,11192
+Victoria,4 bedroom house,2025-12-31,580.0,10723
+Victoria,4 bedroom house,2026-03-31,580.0,10324
+Victoria,4 bedroom house,2026-06-30,580.0,9970
+Victoria,All properties,1999-06-30,160.0,31358
+Victoria,All properties,1999-09-30,160.0,32506
+Victoria,All properties,1999-12-31,165.0,32282
+Victoria,All properties,2000-03-31,165.0,38897
+Victoria,All properties,2000-06-30,170.0,32001
+Victoria,All properties,2000-09-30,170.0,34769
+Victoria,All properties,2000-12-31,175.0,31884
+Victoria,All properties,2001-03-31,180.0,38237
+Victoria,All properties,2001-06-30,180.0,31231
+Victoria,All properties,2001-09-30,180.0,33327
+Victoria,All properties,2001-12-31,180.0,32269
+Victoria,All properties,2002-03-31,190.0,38367
+Victoria,All properties,2002-06-30,185.0,32127
+Victoria,All properties,2002-09-30,190.0,34556
+Victoria,All properties,2002-12-31,190.0,32906
+Victoria,All properties,2003-03-31,200.0,41104
+Victoria,All properties,2003-06-30,191.0,33362
+Victoria,All properties,2003-09-30,195.0,36185
+Victoria,All properties,2003-12-31,200.0,34712
+Victoria,All properties,2004-03-31,205.0,42341
+Victoria,All properties,2004-06-30,200.0,30123
+Victoria,All properties,2004-09-30,200.0,36036
+Victoria,All properties,2004-12-31,205.0,34440
+Victoria,All properties,2005-03-31,210.0,40639
+Victoria,All properties,2005-06-30,210.0,34712
+Victoria,All properties,2005-09-30,210.0,37172
+Victoria,All properties,2005-12-31,220.0,32545
+Victoria,All properties,2006-03-31,220.0,39004
+Victoria,All properties,2006-06-30,220.0,31983
+Victoria,All properties,2006-09-30,225.0,34544
+Victoria,All properties,2006-12-31,230.0,31743
+Victoria,All properties,2007-03-31,240.0,39514
+Victoria,All properties,2007-06-30,240.0,32421
+Victoria,All properties,2007-09-30,250.0,33767
+Victoria,All properties,2007-12-31,255.0,32081
+Victoria,All properties,2008-03-31,265.0,39396
+Victoria,All properties,2008-06-30,275.0,35031
+Victoria,All properties,2008-09-30,280.0,35321
+Victoria,All properties,2008-12-31,285.0,34678
+Victoria,All properties,2009-03-31,290.0,38662
+Victoria,All properties,2009-06-30,290.0,34876
+Victoria,All properties,2009-09-30,300.0,37916
+Victoria,All properties,2009-12-31,300.0,36597
+Victoria,All properties,2010-03-31,310.0,41727
+Victoria,All properties,2010-06-30,310.0,37203
+Victoria,All properties,2010-09-30,320.0,40310
+Victoria,All properties,2010-12-31,320.0,39587
+Victoria,All properties,2011-03-31,330.0,44856
+Victoria,All properties,2011-06-30,320.0,38562
+Victoria,All properties,2011-09-30,330.0,44245
+Victoria,All properties,2011-12-31,330.0,41396
+Victoria,All properties,2012-03-31,330.0,49423
+Victoria,All properties,2012-06-30,330.0,42498
+Victoria,All properties,2012-09-30,330.0,46142
+Victoria,All properties,2012-12-31,330.0,44360
+Victoria,All properties,2013-03-31,340.0,51693
+Victoria,All properties,2013-06-30,330.0,45608
+Victoria,All properties,2013-09-30,335.0,48344
+Victoria,All properties,2013-12-31,340.0,45797
+Victoria,All properties,2014-03-31,350.0,53362
+Victoria,All properties,2014-06-30,340.0,45248
+Victoria,All properties,2014-09-30,350.0,49667
+Victoria,All properties,2014-12-31,350.0,48009
+Victoria,All properties,2015-03-31,350.0,54694
+Victoria,All properties,2015-06-30,350.0,47337
+Victoria,All properties,2015-09-30,350.0,51858
+Victoria,All properties,2015-12-31,355.0,50037
+Victoria,All properties,2016-03-31,370.0,56966
+Victoria,All properties,2016-06-30,360.0,48810
+Victoria,All properties,2016-09-30,365.0,55775
+Victoria,All properties,2016-12-31,370.0,50306
+Victoria,All properties,2017-03-31,380.0,59158
+Victoria,All properties,2017-06-30,380.0,49504
+Victoria,All properties,2017-09-30,380.0,53391
+Victoria,All properties,2017-12-31,390.0,50514
+Victoria,All properties,2018-03-31,400.0,58301
+Victoria,All properties,2018-06-30,390.0,48906
+Victoria,All properties,2018-09-30,400.0,52878
+Victoria,All properties,2018-12-31,400.0,49217
+Victoria,All properties,2019-03-31,410.0,57468
+Victoria,All properties,2019-06-30,400.0,48168
+Victoria,All properties,2019-09-30,400.0,53428
+Victoria,All properties,2019-12-31,400.0,51019
+Victoria,All properties,2020-03-31,410.0,59250
+Victoria,All properties,2020-06-30,390.0,47564
+Victoria,All properties,2020-09-30,390.0,47069
+Victoria,All properties,2020-12-31,390.0,54279
+Victoria,All properties,2021-03-31,390.0,64444
+Victoria,All properties,2021-06-30,390.0,55811
+Victoria,All properties,2021-09-30,390.0,52408
+Victoria,All properties,2021-12-31,400.0,55130
+Victoria,All properties,2022-03-31,410.0,62283
+Victoria,All properties,2022-06-30,420.0,53470
+Victoria,All properties,2022-09-30,435.0,56131
+Victoria,All properties,2022-12-31,450.0,50707
+Victoria,All properties,2023-03-31,470.0,55349
+Victoria,All properties,2023-06-30,480.0,47509
+Victoria,All properties,2023-09-30,500.0,50582
+Victoria,All properties,2023-12-31,500.0,46191
+Victoria,All properties,2024-03-31,535.0,51832
+Victoria,All properties,2024-06-30,530.0,47352
+Victoria,All properties,2024-09-30,540.0,51267
+Victoria,All properties,2024-12-31,540.0,49294
+Victoria,All properties,2025-03-31,550.0,56742
+Victoria,All properties,2025-06-30,550.0,48616
+Victoria,All properties,2025-09-30,550.0,52986
+Victoria,All properties,2025-12-31,550.0,48982
+Victoria,All properties,2026-03-31,575.0,54092
+Victoria,All properties,2026-06-30,560.0,44614

@@ -1,0 +1,856 @@
+region,suburb_group,dwelling_type,rent_jun_2021,rent_jun_2026,bonds_2021,bonds_2026,growth_pct,metro_regional,growth_rank
+Southern Melbourne,Caulfield,1 bedroom flat,305.0,580.0,611,627,90.2,Melbourne,1
+Inner Melbourne,Docklands,1 bedroom flat,340.0,621.0,1572,1355,82.6,Melbourne,2
+Inner Melbourne,CBD-St Kilda Rd,1 bedroom flat,320.0,580.0,7187,5828,81.3,Melbourne,3
+Inner Melbourne,Southbank,1 bedroom flat,335.0,600.0,2262,1803,79.1,Melbourne,4
+Inner Melbourne,Carlton-Parkville,1 bedroom flat,300.0,530.0,1273,942,76.7,Melbourne,5
+Bendigo,Flora Hill-Bendigo East,1 bedroom flat,200.0,350.0,35,50,75.0,Regional,6
+Inner Melbourne,South Melbourne,1 bedroom flat,350.0,585.0,459,509,67.1,Melbourne,7
+Inner Eastern Melbourne,Clayton,1 bedroom flat,300.0,500.0,398,419,66.7,Melbourne,8
+Inner Melbourne,North Melbourne-West Melbourne,1 bedroom flat,325.0,540.0,1404,1193,66.2,Melbourne,9
+Inner Melbourne,South Yarra,1 bedroom flat,335.0,540.0,1956,1575,61.2,Melbourne,10
+Outer Western Melbourne,Newport-Spotswood,1 bedroom flat,280.0,450.0,75,119,60.7,Melbourne,11
+Other Regional Centres,Warrnambool,1 bedroom flat,240.0,385.0,55,45,60.4,Regional,12
+Inner Eastern Melbourne,Vermont-Forest Hill-Burwood East,1 bedroom flat,348.0,550.0,50,42,58.0,Melbourne,13
+North Western Melbourne,Brunswick,1 bedroom flat,330.0,520.0,570,598,57.6,Melbourne,14
+Southern Melbourne,Malvern East,1 bedroom flat,320.0,500.0,301,194,56.3,Melbourne,15
+Ballarat,Wendouree-Alfredton,1 bedroom flat,185.0,288.0,65,48,55.7,Regional,16
+Other Regional Centres,Shepparton,1 bedroom flat,200.0,310.0,88,121,55.0,Regional,17
+Inner Eastern Melbourne,Box Hill,1 bedroom flat,330.0,507.0,502,498,53.6,Melbourne,18
+Geelong,North Geelong,1 bedroom flat,225.0,345.0,50,48,53.3,Regional,19
+Southern Melbourne,Malvern,1 bedroom flat,325.0,498.0,123,122,53.2,Melbourne,20
+Inner Eastern Melbourne,East Hawthorn,1 bedroom flat,340.0,520.0,343,214,52.9,Melbourne,21
+Inner Melbourne,Collingwood-Abbotsford,1 bedroom flat,360.0,550.0,921,599,52.8,Melbourne,22
+Inner Eastern Melbourne,Glen Waverley-Mulgrave,1 bedroom flat,360.0,550.0,119,52,52.8,Melbourne,22
+South Eastern Melbourne,Noble Park,1 bedroom flat,250.0,380.0,153,140,52.0,Melbourne,24
+Mornington Peninsula,Frankston,1 bedroom flat,250.0,380.0,312,151,52.0,Melbourne,24
+North Western Melbourne,Moonee Ponds-Ascot Vale,1 bedroom flat,330.0,501.0,539,410,51.8,Melbourne,26
+Inner Melbourne,Toorak,1 bedroom flat,310.0,470.0,168,135,51.6,Melbourne,27
+Inner Eastern Melbourne,Chadstone-Oakleigh,1 bedroom flat,345.0,520.0,159,105,50.7,Melbourne,28
+Other Regional Centres,Wodonga,1 bedroom flat,200.0,300.0,57,40,50.0,Regional,29
+Outer Western Melbourne,Footscray,1 bedroom flat,300.0,450.0,593,542,50.0,Melbourne,29
+Outer Western Melbourne,St Albans-Deer Park,1 bedroom flat,250.0,375.0,43,61,50.0,Melbourne,29
+North Eastern Melbourne,Fairfield-Alphington,1 bedroom flat,300.0,450.0,239,228,50.0,Melbourne,29
+Inner Melbourne,St Kilda,1 bedroom flat,320.0,480.0,1528,1208,50.0,Melbourne,29
+Inner Melbourne,East St Kilda,1 bedroom flat,300.0,450.0,486,403,50.0,Melbourne,29
+South Eastern Melbourne,Dandenong,1 bedroom flat,270.0,403.0,219,90,49.3,Melbourne,35
+Inner Melbourne,Richmond-Burnley,1 bedroom flat,350.0,520.0,1137,900,48.6,Melbourne,36
+Other Regional Centres,Traralgon,1 bedroom flat,210.0,310.0,82,83,47.6,Regional,37
+Inner Melbourne,Fitzroy North-Clifton Hill,1 bedroom flat,340.0,500.0,284,209,47.1,Melbourne,38
+Inner Melbourne,Elwood,1 bedroom flat,320.0,470.0,464,315,46.9,Melbourne,39
+Inner Melbourne,Flemington-Kensington,1 bedroom flat,320.0,470.0,416,596,46.9,Melbourne,39
+Mornington Peninsula,Seaford-Carrum Downs,1 bedroom flat,260.0,380.0,72,53,46.2,Melbourne,41
+Southern Melbourne,Elsternwick,1 bedroom flat,308.0,450.0,280,148,46.1,Melbourne,42
+Outer Western Melbourne,Sunshine,1 bedroom flat,240.0,350.0,132,172,45.8,Melbourne,43
+Southern Melbourne,Carnegie,1 bedroom flat,295.0,430.0,402,300,45.8,Melbourne,44
+North Western Melbourne,West Brunswick,1 bedroom flat,295.0,430.0,428,320,45.8,Melbourne,44
+Inner Melbourne,Albert Park-Middle Park-West St Kilda,1 bedroom flat,330.0,480.0,284,162,45.5,Melbourne,46
+Inner Melbourne,Carlton North,1 bedroom flat,320.0,465.0,82,50,45.3,Melbourne,47
+North Western Melbourne,Essendon,1 bedroom flat,310.0,450.0,393,312,45.2,Melbourne,48
+Southern Melbourne,Murrumbeena-Hughesdale,1 bedroom flat,290.0,420.0,246,227,44.8,Melbourne,49
+Outer Western Melbourne,Keilor East-Avondale Heights,1 bedroom flat,325.0,470.0,232,145,44.6,Melbourne,50
+Other Regional Centres,Moe-Newborough,1 bedroom flat,180.0,260.0,79,64,44.4,Regional,51
+Inner Eastern Melbourne,Balwyn,1 bedroom flat,350.0,505.0,84,40,44.3,Melbourne,52
+Inner Melbourne,Prahran-Windsor,1 bedroom flat,340.0,490.0,912,733,44.1,Melbourne,53
+Inner Eastern Melbourne,Kew,1 bedroom flat,340.0,490.0,82,48,44.1,Melbourne,53
+North Western Melbourne,Broadmeadows-Roxburgh Park,1 bedroom flat,250.0,360.0,55,69,44.0,Melbourne,55
+Outer Western Melbourne,Yarraville-Seddon,1 bedroom flat,278.0,400.0,164,121,43.9,Melbourne,56
+Inner Eastern Melbourne,Hawthorn,1 bedroom flat,320.0,460.0,714,454,43.8,Melbourne,57
+Inner Melbourne,Port Melbourne,1 bedroom flat,400.0,575.0,332,233,43.8,Melbourne,57
+North Western Melbourne,Coburg-Pascoe Vale South,1 bedroom flat,300.0,430.0,141,138,43.3,Melbourne,59
+Other Regional Centres,Swan Hill,1 bedroom flat,170.0,243.0,45,36,42.9,Regional,60
+Inner Eastern Melbourne,Bulleen-Templestowe-Doncaster,1 bedroom flat,350.0,500.0,158,110,42.9,Melbourne,61
+North Eastern Melbourne,Ivanhoe-Ivanhoe East,1 bedroom flat,350.0,500.0,102,181,42.9,Melbourne,61
+Inner Eastern Melbourne,Doncaster East-Donvale,1 bedroom flat,350.0,500.0,55,33,42.9,Melbourne,61
+Southern Melbourne,Hampton-Beaumaris,1 bedroom flat,350.0,500.0,147,96,42.9,Melbourne,61
+Other Regional Centres,Mildura,1 bedroom flat,210.0,300.0,71,87,42.9,Regional,61
+South Eastern Melbourne,Springvale,1 bedroom flat,280.0,400.0,139,133,42.9,Melbourne,61
+North Western Melbourne,East Brunswick,1 bedroom flat,350.0,500.0,572,303,42.9,Melbourne,61
+Southern Melbourne,Cheltenham,1 bedroom flat,350.0,500.0,133,134,42.9,Melbourne,61
+Inner Eastern Melbourne,Camberwell-Glen Iris,1 bedroom flat,330.0,470.0,315,214,42.4,Melbourne,69
+Geelong,Geelong-Newcombe,1 bedroom flat,295.0,420.0,167,271,42.4,Regional,70
+Inner Melbourne,East Melbourne,1 bedroom flat,370.0,525.0,268,158,41.9,Melbourne,71
+North Eastern Melbourne,Reservoir,1 bedroom flat,300.0,425.0,179,139,41.7,Melbourne,72
+North Western Melbourne,Oak Park-Glenroy-Fawkner,1 bedroom flat,283.0,400.0,78,58,41.3,Melbourne,73
+Southern Melbourne,Aspendale-Chelsea-Carrum,1 bedroom flat,308.0,435.0,50,33,41.2,Melbourne,74
+Inner Eastern Melbourne,Blackburn,1 bedroom flat,340.0,480.0,148,82,41.2,Melbourne,75
+North Eastern Melbourne,Preston,1 bedroom flat,320.0,450.0,294,253,40.6,Melbourne,76
+Outer Western Melbourne,West Footscray,1 bedroom flat,260.0,365.0,176,134,40.4,Melbourne,77
+Geelong,Herne Hill-Geelong West,1 bedroom flat,250.0,350.0,134,105,40.0,Regional,78
+Inner Melbourne,Fitzroy,1 bedroom flat,380.0,530.0,293,220,39.5,Melbourne,79
+Ballarat,Ballarat,1 bedroom flat,210.0,290.0,76,90,38.1,Regional,80
+Southern Melbourne,Mentone-Parkdale-Mordialloc,1 bedroom flat,305.0,420.0,257,168,37.7,Melbourne,81
+North Eastern Melbourne,Thornbury,1 bedroom flat,300.0,413.0,357,218,37.7,Melbourne,82
+Southern Melbourne,Bentleigh,1 bedroom flat,300.0,410.0,238,152,36.7,Melbourne,83
+Inner Melbourne,Armadale,1 bedroom flat,350.0,478.0,227,146,36.6,Melbourne,84
+Inner Eastern Melbourne,Nunawading-Mitcham,1 bedroom flat,330.0,450.0,74,42,36.4,Melbourne,85
+Outer Eastern Melbourne,Croydon-Lilydale,1 bedroom flat,280.0,380.0,52,45,35.7,Melbourne,86
+Ballarat,Sebastopol-Delacombe,1 bedroom flat,225.0,305.0,51,40,35.6,Regional,87
+North Eastern Melbourne,Bundoora-Greensborough-Hurstbridge,1 bedroom flat,310.0,420.0,198,115,35.5,Melbourne,88
+Outer Western Melbourne,Altona,1 bedroom flat,280.0,378.0,96,68,35.0,Melbourne,89
+Outer Eastern Melbourne,Ringwood,1 bedroom flat,345.0,465.0,75,46,34.8,Melbourne,90
+North Eastern Melbourne,Northcote,1 bedroom flat,320.0,430.0,365,291,34.4,Melbourne,91
+Southern Melbourne,Brighton,1 bedroom flat,388.0,520.0,80,81,34.0,Melbourne,92
+Other Regional Centres,Wanagaratta,1 bedroom flat,195.0,260.0,51,43,33.3,Regional,93
+Inner Eastern Melbourne,Burwood-Ashburton,1 bedroom flat,300.0,400.0,114,77,33.3,Melbourne,93
+North Eastern Melbourne,Heidelberg-Heidelberg West,1 bedroom flat,340.0,450.0,162,115,32.4,Melbourne,95
+Geelong,Belmont-Grovedale,1 bedroom flat,268.0,350.0,122,115,30.6,Regional,96
+Outer Western Melbourne,Werribee-Hoppers Crossing,1 bedroom flat,290.0,378.0,79,76,30.3,Melbourne,97
+South Eastern Melbourne,Dandenong North-Endeavour Hills,1 bedroom flat,273.0,350.0,58,62,28.2,Melbourne,98
+Outer Eastern Melbourne,Yarra Ranges,1 bedroom flat,300.0,368.0,33,56,22.7,Melbourne,99
+Outer Western Melbourne,Williamstown,1 bedroom flat,360.0,440.0,65,41,22.2,Melbourne,100
+North Western Melbourne,Pascoe Vale-Coburg North,1 bedroom flat,270.0,280.0,52,71,3.7,Melbourne,101
+Bendigo,Bendigo,1 bedroom flat,255.0,231.0,30,49,-9.4,Regional,102
+Inner Melbourne,CBD-St Kilda Rd,2 bedroom flat,400.0,750.0,8872,6461,87.5,Melbourne,1
+Inner Melbourne,Southbank,2 bedroom flat,420.0,750.0,3496,2353,78.6,Melbourne,2
+Inner Melbourne,Docklands,2 bedroom flat,450.0,800.0,2034,1471,77.8,Melbourne,3
+Inner Melbourne,Carlton-Parkville,2 bedroom flat,400.0,700.0,1652,1195,75.0,Melbourne,4
+Inner Melbourne,North Melbourne-West Melbourne,2 bedroom flat,400.0,680.0,1570,1314,70.0,Melbourne,5
+Inner Melbourne,Flemington-Kensington,2 bedroom flat,360.0,610.0,649,893,69.4,Melbourne,6
+Inner Melbourne,South Melbourne,2 bedroom flat,450.0,750.0,559,532,66.7,Melbourne,7
+Southern Melbourne,Caulfield,2 bedroom flat,400.0,650.0,1197,1039,62.5,Melbourne,8
+Other Regional Centres,Wodonga,2 bedroom flat,260.0,420.0,239,181,61.5,Regional,9
+Other Regional Centres,Shepparton,2 bedroom flat,250.0,400.0,301,314,60.0,Regional,10
+Inner Eastern Melbourne,Clayton,2 bedroom flat,375.0,600.0,982,773,60.0,Melbourne,10
+Inner Eastern Melbourne,Box Hill,2 bedroom flat,400.0,630.0,1254,1245,57.5,Melbourne,12
+Southern Melbourne,Malvern East,2 bedroom flat,400.0,630.0,506,326,57.5,Melbourne,12
+South Eastern Melbourne,Springvale,2 bedroom flat,350.0,550.0,586,485,57.1,Melbourne,14
+North Western Melbourne,Brunswick,2 bedroom flat,410.0,643.0,870,688,56.8,Melbourne,15
+Outer Western Melbourne,Newport-Spotswood,2 bedroom flat,380.0,595.0,139,225,56.6,Melbourne,16
+Inner Eastern Melbourne,Vermont-Forest Hill-Burwood East,2 bedroom flat,385.0,600.0,209,177,55.8,Melbourne,17
+Inner Eastern Melbourne,Bulleen-Templestowe-Doncaster,2 bedroom flat,400.0,620.0,586,457,55.0,Melbourne,18
+Inner Melbourne,Collingwood-Abbotsford,2 bedroom flat,465.0,720.0,1069,663,54.8,Melbourne,19
+Inner Eastern Melbourne,Glen Waverley-Mulgrave,2 bedroom flat,420.0,650.0,387,255,54.8,Melbourne,20
+Inner Melbourne,South Yarra,2 bedroom flat,473.0,730.0,2070,1247,54.3,Melbourne,21
+Other Regional Centres,Wanagaratta,2 bedroom flat,240.0,370.0,112,108,54.2,Regional,22
+North Eastern Melbourne,Whittlesea,2 bedroom flat,300.0,460.0,64,52,53.3,Melbourne,23
+Inner Eastern Melbourne,Hawthorn,2 bedroom flat,410.0,625.0,899,605,52.4,Melbourne,24
+Inner Eastern Melbourne,East Hawthorn,2 bedroom flat,420.0,640.0,505,408,52.4,Melbourne,25
+Other Regional Centres,Morwell,2 bedroom flat,210.0,320.0,101,73,52.4,Regional,25
+Southern Melbourne,Malvern,2 bedroom flat,428.0,650.0,224,161,51.9,Melbourne,27
+Other Regional Centres,Echuca,2 bedroom flat,290.0,440.0,86,97,51.7,Regional,28
+South Eastern Melbourne,Dandenong,2 bedroom flat,310.0,470.0,738,644,51.6,Melbourne,29
+Outer Western Melbourne,Footscray,2 bedroom flat,380.0,575.0,678,768,51.3,Melbourne,30
+Inner Eastern Melbourne,Chadstone-Oakleigh,2 bedroom flat,395.0,595.0,481,302,50.6,Melbourne,31
+Bendigo,Golden Square-Kangaroo Flat,2 bedroom flat,280.0,420.0,84,42,50.0,Regional,32
+Other Regional Centres,Moe-Newborough,2 bedroom flat,220.0,330.0,87,65,50.0,Regional,32
+Inner Eastern Melbourne,Balwyn,2 bedroom flat,400.0,600.0,291,239,50.0,Melbourne,32
+Bendigo,North Bendigo,2 bedroom flat,280.0,420.0,119,91,50.0,Regional,32
+Southern Melbourne,Murrumbeena-Hughesdale,2 bedroom flat,400.0,600.0,424,255,50.0,Melbourne,32
+Inner Eastern Melbourne,Burwood-Ashburton,2 bedroom flat,400.0,600.0,260,166,50.0,Melbourne,32
+North Eastern Melbourne,Fairfield-Alphington,2 bedroom flat,400.0,600.0,260,278,50.0,Melbourne,32
+Inner Melbourne,East St Kilda,2 bedroom flat,399.0,595.0,850,632,49.1,Melbourne,39
+Inner Melbourne,Fitzroy North-Clifton Hill,2 bedroom flat,470.0,700.0,318,213,48.9,Melbourne,40
+Southern Melbourne,Cheltenham,2 bedroom flat,400.0,595.0,726,591,48.8,Melbourne,41
+Inner Eastern Melbourne,Blackburn,2 bedroom flat,390.0,580.0,235,175,48.7,Melbourne,42
+North Western Melbourne,West Brunswick,2 bedroom flat,370.0,550.0,592,371,48.6,Melbourne,43
+South Eastern Melbourne,Dandenong North-Endeavour Hills,2 bedroom flat,330.0,490.0,184,159,48.5,Melbourne,44
+Inner Eastern Melbourne,Doncaster East-Donvale,2 bedroom flat,400.0,593.0,267,160,48.2,Melbourne,45
+North Western Melbourne,East Brunswick,2 bedroom flat,440.0,650.0,648,390,47.7,Melbourne,46
+Inner Melbourne,St Kilda,2 bedroom flat,440.0,650.0,1354,1035,47.7,Melbourne,46
+South Eastern Melbourne,Noble Park,2 bedroom flat,340.0,500.0,450,359,47.1,Melbourne,48
+South Eastern Melbourne,Berwick,2 bedroom flat,340.0,500.0,71,72,47.1,Melbourne,48
+Outer Western Melbourne,Williamstown,2 bedroom flat,400.0,588.0,165,122,47.0,Melbourne,50
+Other Regional Centres,Mildura,2 bedroom flat,245.0,360.0,200,224,46.9,Regional,51
+Mornington Peninsula,Frankston,2 bedroom flat,340.0,499.0,543,395,46.8,Melbourne,52
+Outer Eastern Melbourne,Ferntree Gully,2 bedroom flat,375.0,550.0,85,65,46.7,Melbourne,53
+Inner Melbourne,Toorak,2 bedroom flat,450.0,660.0,258,219,46.7,Melbourne,53
+Inner Eastern Melbourne,Kew,2 bedroom flat,410.0,600.0,520,317,46.3,Melbourne,55
+Inner Melbourne,Richmond-Burnley,2 bedroom flat,480.0,700.0,1185,751,45.8,Melbourne,56
+Other Regional Centres,Warrnambool,2 bedroom flat,295.0,430.0,231,217,45.8,Regional,57
+Mornington Peninsula,Hastings-Flinders,2 bedroom flat,340.0,495.0,128,80,45.6,Melbourne,58
+Bendigo,Flora Hill-Bendigo East,2 bedroom flat,275.0,400.0,203,131,45.5,Regional,59
+Inner Melbourne,Elwood,2 bedroom flat,440.0,640.0,962,577,45.5,Melbourne,59
+Inner Eastern Melbourne,Camberwell-Glen Iris,2 bedroom flat,420.0,610.0,805,509,45.2,Melbourne,61
+Inner Melbourne,Armadale,2 bedroom flat,450.0,650.0,384,259,44.4,Melbourne,62
+Inner Melbourne,Prahran-Windsor,2 bedroom flat,450.0,650.0,932,623,44.4,Melbourne,62
+Inner Melbourne,Albert Park-Middle Park-West St Kilda,2 bedroom flat,450.0,650.0,243,156,44.4,Melbourne,62
+Outer Eastern Melbourne,Ringwood,2 bedroom flat,375.0,540.0,582,402,44.0,Melbourne,65
+Outer Eastern Melbourne,Rowville,2 bedroom flat,383.0,550.0,34,30,43.6,Melbourne,66
+Other Regional Centres,Benalla,2 bedroom flat,265.0,380.0,78,54,43.4,Regional,67
+Outer Eastern Melbourne,Yarra Ranges,2 bedroom flat,350.0,500.0,72,46,42.9,Melbourne,68
+Outer Western Melbourne,West Footscray,2 bedroom flat,350.0,500.0,442,365,42.9,Melbourne,68
+Southern Melbourne,Carnegie,2 bedroom flat,420.0,600.0,732,472,42.9,Melbourne,68
+Southern Melbourne,Bentleigh,2 bedroom flat,420.0,600.0,846,585,42.9,Melbourne,68
+North Eastern Melbourne,Ivanhoe-Ivanhoe East,2 bedroom flat,420.0,600.0,231,343,42.9,Melbourne,68
+North Western Melbourne,Moonee Ponds-Ascot Vale,2 bedroom flat,400.0,570.0,650,507,42.5,Melbourne,73
+Outer Eastern Melbourne,Wantirna-Scoresby,2 bedroom flat,400.0,570.0,82,76,42.5,Melbourne,73
+Inner Eastern Melbourne,Nunawading-Mitcham,2 bedroom flat,380.0,540.0,249,204,42.1,Melbourne,75
+Outer Eastern Melbourne,Boronia,2 bedroom flat,373.0,530.0,204,133,42.1,Melbourne,76
+North Western Melbourne,Essendon,2 bedroom flat,370.0,525.0,864,613,41.9,Melbourne,77
+North Eastern Melbourne,Reservoir,2 bedroom flat,360.0,510.0,833,665,41.7,Melbourne,78
+Inner Eastern Melbourne,Canterbury-Surrey Hills-Mont Albert,2 bedroom flat,420.0,595.0,344,220,41.7,Melbourne,78
+Outer Eastern Melbourne,Croydon-Lilydale,2 bedroom flat,375.0,530.0,408,307,41.3,Melbourne,80
+Southern Melbourne,Brighton East,2 bedroom flat,460.0,650.0,81,59,41.3,Melbourne,81
+Inner Eastern Melbourne,Mount Waverley,2 bedroom flat,400.0,565.0,132,106,41.3,Melbourne,82
+North Western Melbourne,Gladstone Park-Tullamarine,2 bedroom flat,340.0,480.0,114,95,41.2,Melbourne,83
+South Eastern Melbourne,Narre Warren-Hampton Park,2 bedroom flat,340.0,480.0,146,110,41.2,Melbourne,83
+Inner Melbourne,Fitzroy,2 bedroom flat,550.0,776.0,323,192,41.1,Melbourne,85
+North Eastern Melbourne,Preston,2 bedroom flat,390.0,550.0,646,507,41.0,Melbourne,86
+North Western Melbourne,Coburg-Pascoe Vale South,2 bedroom flat,390.0,550.0,393,405,41.0,Melbourne,86
+North Western Melbourne,Oak Park-Glenroy-Fawkner,2 bedroom flat,355.0,500.0,599,520,40.8,Melbourne,88
+Other Regional Centres,Portland,2 bedroom flat,270.0,380.0,72,68,40.7,Regional,89
+South Eastern Melbourne,Pakenham,2 bedroom flat,320.0,450.0,143,85,40.6,Melbourne,90
+Mornington Peninsula,Seaford-Carrum Downs,2 bedroom flat,350.0,490.0,259,196,40.0,Melbourne,91
+South Eastern Melbourne,Cranbourne,2 bedroom flat,340.0,475.0,140,108,39.7,Melbourne,92
+Inner Melbourne,Carlton North,2 bedroom flat,430.0,600.0,109,63,39.5,Melbourne,93
+Inner Melbourne,East Melbourne,2 bedroom flat,520.0,725.0,244,176,39.4,Melbourne,94
+North Eastern Melbourne,Thomastown-Lalor,2 bedroom flat,330.0,460.0,268,195,39.4,Melbourne,95
+Outer Western Melbourne,Keilor East-Avondale Heights,2 bedroom flat,395.0,550.0,391,304,39.2,Melbourne,96
+Southern Melbourne,Elsternwick,2 bedroom flat,460.0,640.0,433,261,39.1,Melbourne,97
+Outer Eastern Melbourne,Bayswater,2 bedroom flat,360.0,500.0,190,107,38.9,Melbourne,98
+North Eastern Melbourne,Bundoora-Greensborough-Hurstbridge,2 bedroom flat,360.0,500.0,562,361,38.9,Melbourne,98
+Mornington Peninsula,Dromana-Portsea,2 bedroom flat,360.0,500.0,150,150,38.9,Melbourne,98
+Other Regional Centres,Traralgon,2 bedroom flat,270.0,375.0,128,107,38.9,Regional,98
+Other Regional Centres,Swan Hill,2 bedroom flat,260.0,360.0,77,77,38.5,Regional,102
+North Western Melbourne,Broadmeadows-Roxburgh Park,2 bedroom flat,340.0,470.0,220,194,38.2,Melbourne,103
+North Eastern Melbourne,Mill Park-Epping,2 bedroom flat,340.0,470.0,270,207,38.2,Melbourne,103
+Outer Western Melbourne,Yarraville-Seddon,2 bedroom flat,380.0,525.0,332,228,38.2,Melbourne,105
+Southern Melbourne,Hampton-Beaumaris,2 bedroom flat,485.0,670.0,398,309,38.1,Melbourne,106
+Southern Melbourne,Aspendale-Chelsea-Carrum,2 bedroom flat,400.0,550.0,512,348,37.5,Melbourne,107
+North Eastern Melbourne,Heidelberg-Heidelberg West,2 bedroom flat,400.0,550.0,443,459,37.5,Melbourne,107
+North Eastern Melbourne,Thornbury,2 bedroom flat,400.0,550.0,448,262,37.5,Melbourne,107
+Geelong,Corio,2 bedroom flat,290.0,398.0,85,82,37.2,Regional,110
+Outer Western Melbourne,Altona,2 bedroom flat,350.0,480.0,670,445,37.1,Melbourne,111
+Other Regional Centres,Bairnsdale,2 bedroom flat,270.0,370.0,78,60,37.0,Regional,112
+Ballarat,Wendouree-Alfredton,2 bedroom flat,270.0,370.0,112,93,37.0,Regional,112
+North Eastern Melbourne,Northcote,2 bedroom flat,453.0,620.0,386,265,36.9,Melbourne,114
+North Western Melbourne,Pascoe Vale-Coburg North,2 bedroom flat,380.0,520.0,419,345,36.8,Melbourne,115
+Other Regional Centres,Warragul,2 bedroom flat,300.0,410.0,63,47,36.7,Regional,116
+Southern Melbourne,Mentone-Parkdale-Mordialloc,2 bedroom flat,410.0,560.0,530,377,36.6,Melbourne,117
+Other Regional Centres,Sale-Maffra,2 bedroom flat,280.0,380.0,163,132,35.7,Regional,118
+Inner Melbourne,Port Melbourne,2 bedroom flat,553.0,750.0,582,349,35.6,Melbourne,119
+Mornington Peninsula,Mt Eliza-Mornington-Mt Martha,2 bedroom flat,415.0,560.0,159,143,34.9,Melbourne,120
+Other Regional Centres,Horsham,2 bedroom flat,260.0,350.0,130,87,34.6,Regional,121
+Ballarat,Sebastopol-Delacombe,2 bedroom flat,270.0,360.0,133,101,33.3,Regional,122
+North Western Melbourne,Craigieburn,2 bedroom flat,330.0,440.0,135,127,33.3,Melbourne,122
+Southern Melbourne,Brighton,2 bedroom flat,520.0,690.0,396,268,32.7,Melbourne,124
+Geelong,North Geelong,2 bedroom flat,340.0,450.0,112,88,32.4,Regional,125
+Outer Western Melbourne,St Albans-Deer Park,2 bedroom flat,325.0,430.0,326,295,32.3,Melbourne,126
+Ballarat,Ballarat,2 bedroom flat,280.0,370.0,190,163,32.1,Regional,127
+Outer Western Melbourne,Sunshine,2 bedroom flat,320.0,418.0,265,334,30.6,Melbourne,128
+Geelong,Newtown,2 bedroom flat,345.0,450.0,100,62,30.4,Regional,129
+Outer Western Melbourne,Werribee-Hoppers Crossing,2 bedroom flat,315.0,410.0,654,465,30.2,Melbourne,130
+North Eastern Melbourne,Eltham-Research-Montmorency,2 bedroom flat,400.0,520.0,114,91,30.0,Melbourne,131
+Geelong,Belmont-Grovedale,2 bedroom flat,340.0,440.0,316,297,29.4,Regional,132
+Outer Western Melbourne,Melton,2 bedroom flat,290.0,375.0,102,87,29.3,Melbourne,133
+Geelong,Herne Hill-Geelong West,2 bedroom flat,330.0,425.0,166,109,28.8,Regional,134
+Geelong,Geelong-Newcombe,2 bedroom flat,360.0,460.0,374,341,27.8,Regional,135
+Outer Western Melbourne,Sydenham,2 bedroom flat,360.0,460.0,118,93,27.8,Melbourne,135
+Geelong,Lara,2 bedroom flat,330.0,420.0,53,30,27.3,Regional,137
+North Western Melbourne,Sunbury,2 bedroom flat,350.0,440.0,104,103,25.7,Melbourne,138
+Other Regional Centres,Ocean Grove-Barwon Heads,2 bedroom flat,400.0,500.0,48,40,25.0,Regional,139
+Bendigo,Bendigo,2 bedroom flat,290.0,340.0,89,103,17.2,Regional,140
+South Eastern Melbourne,Dandenong,2 bedroom house,360.0,575.0,55,43,59.7,Melbourne,1
+Inner Eastern Melbourne,Glen Waverley-Mulgrave,2 bedroom house,395.0,610.0,32,34,54.4,Melbourne,2
+Other Regional Centres,Moe-Newborough,2 bedroom house,240.0,370.0,47,47,54.2,Regional,3
+South Eastern Melbourne,Dandenong North-Endeavour Hills,2 bedroom house,325.0,500.0,51,32,53.8,Melbourne,4
+Other Regional Centres,Morwell,2 bedroom house,230.0,350.0,58,76,52.2,Regional,5
+Bendigo,Golden Square-Kangaroo Flat,2 bedroom house,295.0,440.0,43,38,49.2,Regional,6
+Outer Eastern Melbourne,Boronia,2 bedroom house,365.0,540.0,32,43,47.9,Melbourne,7
+South Eastern Melbourne,Cranbourne,2 bedroom house,340.0,500.0,60,97,47.1,Melbourne,8
+Inner Eastern Melbourne,Bulleen-Templestowe-Doncaster,2 bedroom house,420.0,615.0,35,30,46.4,Melbourne,9
+Inner Eastern Melbourne,Burwood-Ashburton,2 bedroom house,400.0,585.0,52,30,46.2,Melbourne,10
+Mornington Peninsula,Seaford-Carrum Downs,2 bedroom house,350.0,510.0,49,42,45.7,Melbourne,11
+South Eastern Melbourne,Berwick,2 bedroom house,350.0,510.0,52,55,45.7,Melbourne,11
+South Eastern Melbourne,Pakenham,2 bedroom house,330.0,480.0,69,63,45.5,Melbourne,13
+Other Regional Centres,Shepparton,2 bedroom house,275.0,400.0,75,64,45.5,Regional,13
+Outer Eastern Melbourne,Croydon-Lilydale,2 bedroom house,380.0,550.0,81,86,44.7,Melbourne,15
+Outer Eastern Melbourne,Ringwood,2 bedroom house,383.0,550.0,60,58,43.6,Melbourne,16
+Bendigo,North Bendigo,2 bedroom house,300.0,430.0,61,49,43.3,Regional,17
+Mornington Peninsula,Dromana-Portsea,2 bedroom house,350.0,500.0,125,116,42.9,Melbourne,18
+Other Regional Centres,Sale-Maffra,2 bedroom house,280.0,400.0,69,38,42.9,Regional,18
+Other Regional Centres,Mildura,2 bedroom house,280.0,400.0,93,105,42.9,Regional,18
+North Western Melbourne,West Brunswick,2 bedroom house,485.0,690.0,63,39,42.3,Melbourne,21
+North Eastern Melbourne,Thomastown-Lalor,2 bedroom house,345.0,490.0,38,49,42.0,Melbourne,22
+North Western Melbourne,Pascoe Vale-Coburg North,2 bedroom house,400.0,568.0,96,64,42.0,Melbourne,23
+Other Regional Centres,Wodonga,2 bedroom house,310.0,440.0,52,30,41.9,Regional,24
+Bendigo,Flora Hill-Bendigo East,2 bedroom house,310.0,440.0,63,52,41.9,Regional,24
+Outer Eastern Melbourne,Yarra Ranges,2 bedroom house,370.0,525.0,89,54,41.9,Melbourne,26
+Other Regional Centres,Warrnambool,2 bedroom house,320.0,450.0,69,63,40.6,Regional,27
+North Western Melbourne,Broadmeadows-Roxburgh Park,2 bedroom house,345.0,485.0,85,71,40.6,Melbourne,28
+North Eastern Melbourne,Reservoir,2 bedroom house,370.0,520.0,133,145,40.5,Melbourne,29
+Southern Melbourne,Aspendale-Chelsea-Carrum,2 bedroom house,420.0,590.0,61,47,40.5,Melbourne,30
+Bendigo,Bendigo,2 bedroom house,335.0,470.0,52,52,40.3,Regional,31
+Mornington Peninsula,Frankston,2 bedroom house,360.0,505.0,75,68,40.3,Melbourne,32
+North Eastern Melbourne,Heidelberg-Heidelberg West,2 bedroom house,380.0,533.0,112,66,40.3,Melbourne,33
+Inner Eastern Melbourne,Box Hill,2 bedroom house,400.0,560.0,53,40,40.0,Melbourne,34
+North Eastern Melbourne,Whittlesea,2 bedroom house,338.0,473.0,56,72,39.9,Melbourne,35
+North Eastern Melbourne,Mill Park-Epping,2 bedroom house,350.0,488.0,75,100,39.4,Melbourne,36
+Geelong,Corio,2 bedroom house,280.0,390.0,110,116,39.3,Regional,37
+Outer Western Melbourne,West Footscray,2 bedroom house,395.0,550.0,109,83,39.2,Melbourne,38
+Inner Eastern Melbourne,Camberwell-Glen Iris,2 bedroom house,500.0,695.0,51,46,39.0,Melbourne,39
+North Western Melbourne,Oak Park-Glenroy-Fawkner,2 bedroom house,360.0,500.0,147,99,38.9,Melbourne,40
+North Western Melbourne,East Brunswick,2 bedroom house,535.0,740.0,77,51,38.3,Melbourne,41
+Southern Melbourne,Cheltenham,2 bedroom house,470.0,650.0,64,62,38.3,Melbourne,42
+Inner Melbourne,South Melbourne,2 bedroom house,550.0,760.0,81,66,38.2,Melbourne,43
+Inner Melbourne,Carlton North,2 bedroom house,580.0,800.0,134,91,37.9,Melbourne,44
+Geelong,Geelong-Newcombe,2 bedroom house,350.0,480.0,118,112,37.1,Regional,45
+Southern Melbourne,Bentleigh,2 bedroom house,475.0,650.0,73,50,36.8,Melbourne,46
+North Eastern Melbourne,Bundoora-Greensborough-Hurstbridge,2 bedroom house,380.0,520.0,85,87,36.8,Melbourne,46
+Other Regional Centres,Traralgon,2 bedroom house,300.0,410.0,57,60,36.7,Regional,48
+Southern Melbourne,Caulfield,2 bedroom house,500.0,680.0,60,50,36.0,Melbourne,49
+Inner Melbourne,East St Kilda,2 bedroom house,570.0,775.0,63,37,36.0,Melbourne,50
+Outer Western Melbourne,Footscray,2 bedroom house,443.0,600.0,132,104,35.4,Melbourne,51
+Inner Eastern Melbourne,Nunawading-Mitcham,2 bedroom house,410.0,555.0,50,30,35.4,Melbourne,52
+Inner Melbourne,Albert Park-Middle Park-West St Kilda,2 bedroom house,625.0,845.0,89,79,35.2,Melbourne,53
+Outer Western Melbourne,Keilor East-Avondale Heights,2 bedroom house,393.0,530.0,34,33,34.9,Melbourne,54
+Inner Melbourne,North Melbourne-West Melbourne,2 bedroom house,505.0,680.0,86,74,34.7,Melbourne,55
+Ballarat,Sebastopol-Delacombe,2 bedroom house,275.0,370.0,71,50,34.5,Regional,56
+North Eastern Melbourne,Preston,2 bedroom house,450.0,605.0,117,84,34.4,Melbourne,57
+Outer Western Melbourne,St Albans-Deer Park,2 bedroom house,320.0,430.0,67,41,34.4,Melbourne,58
+Ballarat,Wendouree-Alfredton,2 bedroom house,283.0,380.0,78,68,34.3,Regional,59
+Inner Melbourne,Carlton-Parkville,2 bedroom house,560.0,750.0,70,44,33.9,Melbourne,60
+Outer Western Melbourne,Altona,2 bedroom house,360.0,480.0,156,146,33.3,Melbourne,61
+Outer Western Melbourne,Newport-Spotswood,2 bedroom house,450.0,600.0,87,55,33.3,Melbourne,61
+Inner Eastern Melbourne,Kew,2 bedroom house,520.0,693.0,37,30,33.3,Melbourne,63
+Inner Melbourne,Prahran-Windsor,2 bedroom house,600.0,798.0,230,158,33.0,Melbourne,64
+Inner Eastern Melbourne,Hawthorn,2 bedroom house,573.0,760.0,46,32,32.6,Melbourne,65
+Ballarat,Ballarat,2 bedroom house,290.0,383.0,216,144,32.1,Regional,66
+North Western Melbourne,Essendon,2 bedroom house,418.0,550.0,90,50,31.6,Melbourne,67
+Inner Melbourne,Collingwood-Abbotsford,2 bedroom house,590.0,775.0,163,73,31.4,Melbourne,68
+Outer Western Melbourne,Yarraville-Seddon,2 bedroom house,495.0,650.0,217,169,31.3,Melbourne,69
+North Western Melbourne,Moonee Ponds-Ascot Vale,2 bedroom house,495.0,650.0,132,104,31.3,Melbourne,69
+Outer Western Melbourne,Werribee-Hoppers Crossing,2 bedroom house,320.0,420.0,136,191,31.3,Melbourne,71
+Inner Melbourne,Fitzroy,2 bedroom house,610.0,800.0,83,36,31.1,Melbourne,72
+Inner Melbourne,Richmond-Burnley,2 bedroom house,600.0,783.0,393,178,30.5,Melbourne,73
+Inner Melbourne,St Kilda,2 bedroom house,575.0,750.0,43,30,30.4,Melbourne,74
+North Western Melbourne,Coburg-Pascoe Vale South,2 bedroom house,460.0,600.0,162,109,30.4,Melbourne,74
+Inner Melbourne,Fitzroy North-Clifton Hill,2 bedroom house,598.0,780.0,204,138,30.4,Melbourne,74
+Other Regional Centres,Benalla,2 bedroom house,300.0,390.0,38,33,30.0,Regional,77
+Inner Melbourne,Flemington-Kensington,2 bedroom house,500.0,650.0,229,146,30.0,Melbourne,77
+Inner Melbourne,Port Melbourne,2 bedroom house,585.0,760.0,86,83,29.9,Melbourne,79
+North Western Melbourne,Craigieburn,2 bedroom house,348.0,450.0,74,103,29.3,Melbourne,80
+North Eastern Melbourne,Northcote,2 bedroom house,580.0,750.0,152,112,29.3,Melbourne,80
+Inner Melbourne,South Yarra,2 bedroom house,620.0,800.0,109,103,29.0,Melbourne,82
+Outer Western Melbourne,Sunshine,2 bedroom house,350.0,450.0,95,76,28.6,Melbourne,83
+North Western Melbourne,Brunswick,2 bedroom house,540.0,690.0,225,148,27.8,Melbourne,84
+Geelong,Herne Hill-Geelong West,2 bedroom house,375.0,478.0,85,62,27.5,Regional,85
+Geelong,Belmont-Grovedale,2 bedroom house,370.0,470.0,93,63,27.0,Regional,86
+Geelong,North Geelong,2 bedroom house,350.0,440.0,58,52,25.7,Regional,87
+North Eastern Melbourne,Thornbury,2 bedroom house,550.0,650.0,103,63,18.2,Melbourne,88
+Outer Western Melbourne,Sydenham,2 bedroom house,378.0,440.0,38,56,16.4,Melbourne,89
+Inner Melbourne,South Melbourne,3 bedroom flat,598.0,1150.0,84,105,92.3,Melbourne,1
+Inner Eastern Melbourne,East Hawthorn,3 bedroom flat,560.0,1025.0,55,59,83.0,Melbourne,2
+Inner Melbourne,Southbank,3 bedroom flat,600.0,1050.0,515,347,75.0,Melbourne,3
+Inner Melbourne,Flemington-Kensington,3 bedroom flat,550.0,918.0,37,90,66.9,Melbourne,4
+Inner Melbourne,East St Kilda,3 bedroom flat,515.0,850.0,157,135,65.0,Melbourne,5
+Bendigo,North Bendigo,3 bedroom flat,320.0,520.0,42,46,62.5,Regional,6
+Inner Melbourne,Docklands,3 bedroom flat,740.0,1200.0,239,164,62.2,Melbourne,7
+Other Regional Centres,Warrnambool,3 bedroom flat,370.0,600.0,35,41,62.2,Regional,7
+Southern Melbourne,Malvern,3 bedroom flat,680.0,1100.0,56,44,61.8,Melbourne,9
+Inner Melbourne,CBD-St Kilda Rd,3 bedroom flat,620.0,1000.0,934,795,61.3,Melbourne,10
+Inner Melbourne,Armadale,3 bedroom flat,700.0,1100.0,63,52,57.1,Melbourne,11
+Inner Melbourne,North Melbourne-West Melbourne,3 bedroom flat,575.0,900.0,164,148,56.5,Melbourne,12
+South Eastern Melbourne,Springvale,3 bedroom flat,430.0,673.0,249,216,56.5,Melbourne,13
+South Eastern Melbourne,Noble Park,3 bedroom flat,383.0,598.0,176,166,56.1,Melbourne,14
+Inner Eastern Melbourne,Box Hill,3 bedroom flat,483.0,750.0,238,247,55.3,Melbourne,15
+Southern Melbourne,Brighton,3 bedroom flat,800.0,1230.0,128,103,53.8,Melbourne,16
+Inner Eastern Melbourne,Clayton,3 bedroom flat,450.0,678.0,426,272,50.7,Melbourne,17
+Inner Eastern Melbourne,Vermont-Forest Hill-Burwood East,3 bedroom flat,453.0,680.0,82,80,50.1,Melbourne,18
+South Eastern Melbourne,Pakenham,3 bedroom flat,340.0,510.0,122,114,50.0,Melbourne,19
+Inner Melbourne,Prahran-Windsor,3 bedroom flat,700.0,1050.0,90,88,50.0,Melbourne,19
+North Western Melbourne,Brunswick,3 bedroom flat,600.0,900.0,96,92,50.0,Melbourne,19
+North Eastern Melbourne,Reservoir,3 bedroom flat,420.0,628.0,263,204,49.5,Melbourne,22
+South Eastern Melbourne,Dandenong North-Endeavour Hills,3 bedroom flat,370.0,550.0,98,107,48.6,Melbourne,23
+Outer Western Melbourne,Sunshine,3 bedroom flat,370.0,550.0,168,132,48.6,Melbourne,23
+Other Regional Centres,Mildura,3 bedroom flat,330.0,490.0,60,61,48.5,Regional,25
+Inner Melbourne,St Kilda,3 bedroom flat,623.0,925.0,106,133,48.5,Melbourne,26
+Outer Eastern Melbourne,Bayswater,3 bedroom flat,435.0,645.0,100,79,48.3,Melbourne,27
+Southern Melbourne,Malvern East,3 bedroom flat,575.0,850.0,108,65,47.8,Melbourne,28
+Southern Melbourne,Caulfield,3 bedroom flat,575.0,850.0,266,221,47.8,Melbourne,28
+Outer Western Melbourne,West Footscray,3 bedroom flat,440.0,650.0,119,110,47.7,Melbourne,30
+Outer Eastern Melbourne,Boronia,3 bedroom flat,420.0,620.0,104,86,47.6,Melbourne,31
+Inner Eastern Melbourne,Glen Waverley-Mulgrave,3 bedroom flat,488.0,720.0,288,237,47.5,Melbourne,32
+South Eastern Melbourne,Narre Warren-Hampton Park,3 bedroom flat,373.0,550.0,114,92,47.5,Melbourne,33
+Outer Eastern Melbourne,Wantirna-Scoresby,3 bedroom flat,438.0,645.0,124,116,47.3,Melbourne,34
+Mornington Peninsula,Seaford-Carrum Downs,3 bedroom flat,395.0,580.0,187,139,46.8,Melbourne,35
+Inner Eastern Melbourne,Blackburn,3 bedroom flat,470.0,690.0,74,67,46.8,Melbourne,36
+Inner Melbourne,South Yarra,3 bedroom flat,750.0,1100.0,178,105,46.7,Melbourne,37
+Southern Melbourne,Elsternwick,3 bedroom flat,600.0,880.0,57,52,46.7,Melbourne,37
+North Western Melbourne,Gladstone Park-Tullamarine,3 bedroom flat,390.0,570.0,71,66,46.2,Melbourne,39
+South Eastern Melbourne,Berwick,3 bedroom flat,390.0,570.0,88,67,46.2,Melbourne,39
+Inner Melbourne,Elwood,3 bedroom flat,600.0,875.0,106,88,45.8,Melbourne,41
+Inner Eastern Melbourne,Doncaster East-Donvale,3 bedroom flat,498.0,725.0,174,120,45.6,Melbourne,42
+Outer Eastern Melbourne,Ringwood,3 bedroom flat,450.0,655.0,152,133,45.6,Melbourne,43
+Inner Eastern Melbourne,Camberwell-Glen Iris,3 bedroom flat,600.0,873.0,176,152,45.5,Melbourne,44
+Southern Melbourne,Aspendale-Chelsea-Carrum,3 bedroom flat,495.0,720.0,173,140,45.5,Melbourne,45
+Outer Western Melbourne,Keilor East-Avondale Heights,3 bedroom flat,430.0,625.0,125,119,45.3,Melbourne,46
+Southern Melbourne,Carnegie,3 bedroom flat,550.0,798.0,122,100,45.1,Melbourne,47
+South Eastern Melbourne,Dandenong,3 bedroom flat,400.0,580.0,188,176,45.0,Melbourne,48
+North Western Melbourne,Oak Park-Glenroy-Fawkner,3 bedroom flat,428.0,620.0,284,250,44.9,Melbourne,49
+Inner Eastern Melbourne,Bulleen-Templestowe-Doncaster,3 bedroom flat,518.0,750.0,234,200,44.8,Melbourne,50
+Other Regional Centres,Shepparton,3 bedroom flat,335.0,485.0,50,80,44.8,Regional,51
+Outer Eastern Melbourne,Croydon-Lilydale,3 bedroom flat,450.0,650.0,280,267,44.4,Melbourne,52
+Mornington Peninsula,Dromana-Portsea,3 bedroom flat,450.0,650.0,116,149,44.4,Melbourne,52
+South Eastern Melbourne,Cranbourne,3 bedroom flat,375.0,540.0,87,94,44.0,Melbourne,54
+Inner Melbourne,Toorak,3 bedroom flat,695.0,1000.0,105,75,43.9,Melbourne,55
+Inner Melbourne,Carlton-Parkville,3 bedroom flat,600.0,863.0,168,88,43.8,Melbourne,56
+Southern Melbourne,Murrumbeena-Hughesdale,3 bedroom flat,523.0,750.0,100,69,43.4,Melbourne,57
+Southern Melbourne,Mentone-Parkdale-Mordialloc,3 bedroom flat,523.0,750.0,96,88,43.4,Melbourne,57
+North Eastern Melbourne,Thomastown-Lalor,3 bedroom flat,370.0,530.0,84,75,43.2,Melbourne,59
+Outer Eastern Melbourne,Ferntree Gully,3 bedroom flat,440.0,630.0,75,71,43.2,Melbourne,60
+Mornington Peninsula,Frankston,3 bedroom flat,420.0,600.0,247,186,42.9,Melbourne,61
+North Eastern Melbourne,Preston,3 bedroom flat,490.0,700.0,111,110,42.9,Melbourne,61
+Outer Western Melbourne,St Albans-Deer Park,3 bedroom flat,350.0,500.0,204,166,42.9,Melbourne,61
+Inner Eastern Melbourne,Mount Waverley,3 bedroom flat,490.0,700.0,183,131,42.9,Melbourne,61
+Inner Eastern Melbourne,Burwood-Ashburton,3 bedroom flat,525.0,750.0,138,114,42.9,Melbourne,61
+Outer Eastern Melbourne,Rowville,3 bedroom flat,450.0,640.0,53,43,42.2,Melbourne,66
+North Eastern Melbourne,Mill Park-Epping,3 bedroom flat,370.0,525.0,120,131,41.9,Melbourne,67
+North Eastern Melbourne,Fairfield-Alphington,3 bedroom flat,600.0,850.0,33,33,41.7,Melbourne,68
+Inner Eastern Melbourne,Hawthorn,3 bedroom flat,680.0,963.0,104,70,41.6,Melbourne,69
+Inner Eastern Melbourne,Kew,3 bedroom flat,590.0,835.0,128,132,41.5,Melbourne,70
+Outer Western Melbourne,Newport-Spotswood,3 bedroom flat,530.0,750.0,60,89,41.5,Melbourne,71
+North Western Melbourne,West Brunswick,3 bedroom flat,550.0,778.0,49,46,41.5,Melbourne,72
+North Eastern Melbourne,Heidelberg-Heidelberg West,3 bedroom flat,480.0,678.0,162,192,41.3,Melbourne,73
+Inner Melbourne,East Melbourne,3 bedroom flat,850.0,1200.0,49,38,41.2,Melbourne,74
+Other Regional Centres,Wodonga,3 bedroom flat,340.0,480.0,62,55,41.2,Regional,74
+North Eastern Melbourne,Eltham-Research-Montmorency,3 bedroom flat,478.0,673.0,84,56,40.8,Melbourne,76
+North Western Melbourne,Broadmeadows-Roxburgh Park,3 bedroom flat,370.0,520.0,117,157,40.5,Melbourne,77
+Inner Eastern Melbourne,Nunawading-Mitcham,3 bedroom flat,480.0,673.0,125,124,40.2,Melbourne,78
+Inner Melbourne,Richmond-Burnley,3 bedroom flat,750.0,1050.0,121,104,40.0,Melbourne,79
+Outer Western Melbourne,Altona,3 bedroom flat,400.0,560.0,300,260,40.0,Melbourne,79
+North Western Melbourne,Pascoe Vale-Coburg North,3 bedroom flat,466.0,650.0,158,123,39.5,Melbourne,81
+Southern Melbourne,Cheltenham,3 bedroom flat,540.0,750.0,134,121,38.9,Melbourne,82
+Inner Eastern Melbourne,Chadstone-Oakleigh,3 bedroom flat,499.0,690.0,258,185,38.3,Melbourne,83
+Mornington Peninsula,Hastings-Flinders,3 bedroom flat,420.0,580.0,105,66,38.1,Melbourne,84
+Southern Melbourne,Bentleigh,3 bedroom flat,580.0,800.0,231,224,37.9,Melbourne,85
+Bendigo,Flora Hill-Bendigo East,3 bedroom flat,350.0,480.0,67,50,37.1,Regional,86
+Other Regional Centres,Sale-Maffra,3 bedroom flat,350.0,480.0,41,36,37.1,Regional,86
+North Western Melbourne,Moonee Ponds-Ascot Vale,3 bedroom flat,550.0,750.0,87,80,36.4,Melbourne,88
+North Western Melbourne,Coburg-Pascoe Vale South,3 bedroom flat,530.0,720.0,79,64,35.8,Melbourne,89
+Outer Western Melbourne,Werribee-Hoppers Crossing,3 bedroom flat,340.0,460.0,448,405,35.3,Melbourne,90
+Inner Melbourne,Fitzroy North-Clifton Hill,3 bedroom flat,740.0,1000.0,53,34,35.1,Melbourne,91
+Inner Melbourne,Collingwood-Abbotsford,3 bedroom flat,778.0,1050.0,102,77,35.0,Melbourne,92
+Other Regional Centres,Torquay,3 bedroom flat,515.0,695.0,54,38,35.0,Regional,93
+North Eastern Melbourne,Thornbury,3 bedroom flat,593.0,800.0,62,52,34.9,Melbourne,94
+Outer Western Melbourne,Footscray,3 bedroom flat,520.0,700.0,69,93,34.6,Melbourne,95
+North Western Melbourne,East Brunswick,3 bedroom flat,670.0,900.0,43,55,34.3,Melbourne,96
+Southern Melbourne,Hampton-Beaumaris,3 bedroom flat,670.0,900.0,129,85,34.3,Melbourne,96
+North Eastern Melbourne,Ivanhoe-Ivanhoe East,3 bedroom flat,560.0,750.0,62,72,33.9,Melbourne,98
+North Eastern Melbourne,Northcote,3 bedroom flat,640.0,855.0,59,62,33.6,Melbourne,99
+Inner Eastern Melbourne,Balwyn,3 bedroom flat,600.0,800.0,119,84,33.3,Melbourne,100
+Ballarat,Sebastopol-Delacombe,3 bedroom flat,300.0,400.0,35,46,33.3,Regional,100
+North Eastern Melbourne,Bundoora-Greensborough-Hurstbridge,3 bedroom flat,445.0,590.0,193,152,32.6,Melbourne,102
+Geelong,Corio,3 bedroom flat,340.0,450.0,42,32,32.4,Regional,103
+North Western Melbourne,Essendon,3 bedroom flat,500.0,660.0,162,183,32.0,Melbourne,104
+North Eastern Melbourne,Whittlesea,3 bedroom flat,380.0,500.0,36,66,31.6,Melbourne,105
+North Western Melbourne,Craigieburn,3 bedroom flat,365.0,480.0,93,99,31.5,Melbourne,106
+Geelong,Lara,3 bedroom flat,370.0,486.0,36,32,31.4,Regional,107
+Inner Melbourne,Port Melbourne,3 bedroom flat,890.0,1166.0,171,108,31.0,Melbourne,108
+Southern Melbourne,Brighton East,3 bedroom flat,650.0,850.0,32,39,30.8,Melbourne,109
+Geelong,Geelong-Newcombe,3 bedroom flat,400.0,520.0,101,65,30.0,Regional,110
+Outer Western Melbourne,Sydenham,3 bedroom flat,370.0,480.0,194,219,29.7,Melbourne,111
+North Western Melbourne,Sunbury,3 bedroom flat,370.0,480.0,57,77,29.7,Melbourne,111
+Outer Western Melbourne,Yarraville-Seddon,3 bedroom flat,565.0,730.0,47,36,29.2,Melbourne,113
+Other Regional Centres,Ocean Grove-Barwon Heads,3 bedroom flat,468.0,600.0,32,41,28.2,Regional,114
+Mornington Peninsula,Mt Eliza-Mornington-Mt Martha,3 bedroom flat,515.0,660.0,129,97,28.2,Melbourne,115
+Outer Western Melbourne,Melton,3 bedroom flat,315.0,400.0,132,126,27.0,Melbourne,116
+Geelong,Herne Hill-Geelong West,3 bedroom flat,450.0,570.0,48,31,26.7,Regional,117
+Inner Eastern Melbourne,Canterbury-Surrey Hills-Mont Albert,3 bedroom flat,595.0,750.0,82,73,26.1,Melbourne,118
+Geelong,Belmont-Grovedale,3 bedroom flat,418.0,520.0,104,103,24.4,Regional,119
+Ballarat,Ballarat,3 bedroom flat,338.0,420.0,86,101,24.3,Regional,120
+Geelong,North Geelong,3 bedroom flat,410.0,500.0,89,66,22.0,Regional,121
+Ballarat,Wendouree-Alfredton,3 bedroom flat,350.0,420.0,49,31,20.0,Regional,122
+Inner Eastern Melbourne,East Hawthorn,3 bedroom house,650.0,1100.0,61,32,69.2,Melbourne,1
+Other Regional Centres,Morwell,3 bedroom house,270.0,420.0,205,319,55.6,Regional,2
+Inner Eastern Melbourne,Clayton,3 bedroom house,425.0,650.0,224,158,52.9,Melbourne,3
+Inner Eastern Melbourne,Doncaster East-Donvale,3 bedroom house,460.0,700.0,207,153,52.2,Melbourne,4
+South Eastern Melbourne,Springvale,3 bedroom house,400.0,605.0,507,340,51.2,Melbourne,5
+Other Regional Centres,Swan Hill,3 bedroom house,330.0,498.0,123,104,50.9,Regional,6
+Other Regional Centres,Echuca,3 bedroom house,365.0,550.0,151,113,50.7,Regional,7
+South Eastern Melbourne,Pakenham,3 bedroom house,360.0,540.0,769,818,50.0,Melbourne,8
+South Eastern Melbourne,Noble Park,3 bedroom house,380.0,570.0,262,220,50.0,Melbourne,8
+Southern Melbourne,Malvern,3 bedroom house,800.0,1200.0,52,43,50.0,Melbourne,8
+Outer Eastern Melbourne,Boronia,3 bedroom house,403.0,600.0,188,161,48.9,Melbourne,11
+South Eastern Melbourne,Dandenong,3 bedroom house,400.0,595.0,336,280,48.8,Melbourne,12
+South Eastern Melbourne,Dandenong North-Endeavour Hills,3 bedroom house,370.0,550.0,520,436,48.6,Melbourne,13
+Inner Eastern Melbourne,Mount Waverley,3 bedroom house,460.0,680.0,234,178,47.8,Melbourne,14
+Other Regional Centres,Shepparton,3 bedroom house,328.0,483.0,602,692,47.3,Regional,15
+Outer Eastern Melbourne,Wantirna-Scoresby,3 bedroom house,425.0,625.0,355,261,47.1,Melbourne,16
+Mornington Peninsula,Seaford-Carrum Downs,3 bedroom house,395.0,580.0,627,656,46.8,Melbourne,17
+Inner Eastern Melbourne,Glen Waverley-Mulgrave,3 bedroom house,450.0,660.0,599,469,46.7,Melbourne,18
+Inner Eastern Melbourne,Nunawading-Mitcham,3 bedroom house,450.0,660.0,223,164,46.7,Melbourne,18
+Inner Eastern Melbourne,Box Hill,3 bedroom house,455.0,667.0,277,205,46.6,Melbourne,20
+Other Regional Centres,Wodonga,3 bedroom house,355.0,520.0,434,566,46.5,Regional,21
+Outer Eastern Melbourne,Bayswater,3 bedroom house,410.0,600.0,150,126,46.3,Melbourne,22
+North Eastern Melbourne,Reservoir,3 bedroom house,410.0,600.0,391,327,46.3,Melbourne,22
+Other Regional Centres,Warrnambool,3 bedroom house,390.0,570.0,312,347,46.2,Regional,24
+South Eastern Melbourne,Berwick,3 bedroom house,390.0,570.0,612,758,46.2,Melbourne,24
+Inner Melbourne,Prahran-Windsor,3 bedroom house,750.0,1095.0,168,135,46.0,Melbourne,26
+Outer Eastern Melbourne,Ferntree Gully,3 bedroom house,420.0,613.0,187,188,46.0,Melbourne,27
+Outer Eastern Melbourne,Ringwood,3 bedroom house,440.0,640.0,340,249,45.5,Melbourne,28
+Southern Melbourne,Carnegie,3 bedroom house,550.0,800.0,63,45,45.5,Melbourne,28
+Outer Eastern Melbourne,Croydon-Lilydale,3 bedroom house,440.0,640.0,712,534,45.5,Melbourne,28
+South Eastern Melbourne,Cranbourne,3 bedroom house,380.0,550.0,1231,1615,44.7,Melbourne,31
+South Eastern Melbourne,Narre Warren-Hampton Park,3 bedroom house,380.0,550.0,955,927,44.7,Melbourne,31
+Inner Eastern Melbourne,Chadstone-Oakleigh,3 bedroom house,450.0,650.0,225,140,44.4,Melbourne,33
+Other Regional Centres,Warragul,3 bedroom house,360.0,520.0,195,162,44.4,Regional,33
+Inner Eastern Melbourne,Blackburn,3 bedroom house,450.0,650.0,245,194,44.4,Melbourne,33
+North Western Melbourne,Broadmeadows-Roxburgh Park,3 bedroom house,360.0,520.0,653,720,44.4,Melbourne,33
+North Eastern Melbourne,Heidelberg-Heidelberg West,3 bedroom house,450.0,650.0,290,198,44.4,Melbourne,33
+Inner Eastern Melbourne,Vermont-Forest Hill-Burwood East,3 bedroom house,450.0,650.0,336,255,44.4,Melbourne,33
+Inner Eastern Melbourne,Burwood-Ashburton,3 bedroom house,485.0,700.0,282,164,44.3,Melbourne,39
+Outer Western Melbourne,Keilor East-Avondale Heights,3 bedroom house,430.0,620.0,312,248,44.2,Melbourne,40
+North Eastern Melbourne,Preston,3 bedroom house,500.0,720.0,297,242,44.0,Melbourne,41
+Other Regional Centres,Moe-Newborough,3 bedroom house,300.0,430.0,171,221,43.3,Regional,42
+Inner Eastern Melbourne,Bulleen-Templestowe-Doncaster,3 bedroom house,485.0,695.0,336,263,43.3,Melbourne,43
+North Eastern Melbourne,Thomastown-Lalor,3 bedroom house,370.0,530.0,456,488,43.2,Melbourne,44
+Bendigo,North Bendigo,3 bedroom house,350.0,500.0,357,422,42.9,Regional,45
+Bendigo,Golden Square-Kangaroo Flat,3 bedroom house,350.0,500.0,263,322,42.9,Regional,45
+Outer Eastern Melbourne,Yarra Ranges,3 bedroom house,420.0,600.0,312,277,42.9,Melbourne,45
+Outer Western Melbourne,Altona,3 bedroom house,380.0,540.0,1338,1229,42.1,Melbourne,48
+North Eastern Melbourne,Mill Park-Epping,3 bedroom house,380.0,540.0,792,784,42.1,Melbourne,48
+Southern Melbourne,Bentleigh,3 bedroom house,550.0,780.0,386,270,41.8,Melbourne,50
+Mornington Peninsula,Frankston,3 bedroom house,420.0,595.0,694,758,41.7,Melbourne,51
+Other Regional Centres,Mildura,3 bedroom house,350.0,495.0,545,703,41.4,Regional,52
+Outer Eastern Melbourne,Rowville,3 bedroom house,445.0,628.0,167,134,41.1,Melbourne,53
+Mornington Peninsula,Hastings-Flinders,3 bedroom house,440.0,620.0,271,210,40.9,Melbourne,54
+North Western Melbourne,Oak Park-Glenroy-Fawkner,3 bedroom house,410.0,575.0,522,338,40.2,Melbourne,55
+North Eastern Melbourne,Eltham-Research-Montmorency,3 bedroom house,485.0,680.0,188,115,40.2,Melbourne,56
+Inner Melbourne,Richmond-Burnley,3 bedroom house,750.0,1050.0,344,180,40.0,Melbourne,57
+Inner Melbourne,South Melbourne,3 bedroom house,775.0,1080.0,62,60,39.4,Melbourne,58
+North Eastern Melbourne,Bundoora-Greensborough-Hurstbridge,3 bedroom house,420.0,585.0,800,699,39.3,Melbourne,59
+Outer Western Melbourne,Sunshine,3 bedroom house,360.0,500.0,477,481,38.9,Melbourne,60
+Bendigo,Bendigo,3 bedroom house,360.0,500.0,173,123,38.9,Regional,60
+Bendigo,Flora Hill-Bendigo East,3 bedroom house,360.0,500.0,334,284,38.9,Regional,60
+Southern Melbourne,Caulfield,3 bedroom house,650.0,900.0,161,109,38.5,Melbourne,63
+Inner Eastern Melbourne,Kew,3 bedroom house,650.0,900.0,122,91,38.5,Melbourne,63
+Inner Melbourne,North Melbourne-West Melbourne,3 bedroom house,650.0,900.0,73,60,38.5,Melbourne,63
+Inner Eastern Melbourne,Balwyn,3 bedroom house,560.0,775.0,193,129,38.4,Melbourne,66
+North Western Melbourne,Pascoe Vale-Coburg North,3 bedroom house,470.0,650.0,209,122,38.3,Melbourne,67
+North Western Melbourne,Essendon,3 bedroom house,470.0,650.0,293,244,38.3,Melbourne,67
+Other Regional Centres,Sale-Maffra,3 bedroom house,340.0,470.0,278,280,38.2,Regional,69
+Inner Eastern Melbourne,Camberwell-Glen Iris,3 bedroom house,650.0,898.0,180,130,38.2,Melbourne,70
+Southern Melbourne,Aspendale-Chelsea-Carrum,3 bedroom house,498.0,688.0,258,170,38.2,Melbourne,71
+Outer Western Melbourne,St Albans-Deer Park,3 bedroom house,350.0,482.0,687,612,37.7,Melbourne,72
+North Western Melbourne,Gladstone Park-Tullamarine,3 bedroom house,400.0,550.0,216,206,37.5,Melbourne,73
+Geelong,Corio,3 bedroom house,320.0,440.0,416,579,37.5,Regional,73
+Other Regional Centres,Horsham,3 bedroom house,320.0,440.0,258,223,37.5,Regional,73
+Mornington Peninsula,Dromana-Portsea,3 bedroom house,430.0,590.0,587,608,37.2,Melbourne,76
+Other Regional Centres,Traralgon,3 bedroom house,350.0,480.0,394,468,37.1,Regional,77
+Inner Melbourne,East St Kilda,3 bedroom house,698.0,955.0,82,46,36.8,Melbourne,78
+Southern Melbourne,Murrumbeena-Hughesdale,3 bedroom house,548.0,748.0,86,62,36.5,Melbourne,79
+Geelong,Herne Hill-Geelong West,3 bedroom house,403.0,550.0,234,189,36.5,Regional,80
+Other Regional Centres,Seymour,3 bedroom house,330.0,450.0,95,71,36.4,Regional,81
+North Eastern Melbourne,Fairfield-Alphington,3 bedroom house,660.0,900.0,93,61,36.4,Melbourne,81
+North Western Melbourne,Coburg-Pascoe Vale South,3 bedroom house,550.0,750.0,348,236,36.4,Melbourne,81
+Southern Melbourne,Cheltenham,3 bedroom house,550.0,750.0,387,265,36.4,Melbourne,81
+Other Regional Centres,Wanagaratta,3 bedroom house,360.0,490.0,266,238,36.1,Regional,85
+Other Regional Centres,Bairnsdale,3 bedroom house,350.0,475.0,150,145,35.7,Regional,86
+Inner Melbourne,St Kilda,3 bedroom house,700.0,950.0,45,43,35.7,Melbourne,86
+Southern Melbourne,Brighton East,3 bedroom house,700.0,950.0,92,68,35.7,Melbourne,86
+Outer Western Melbourne,West Footscray,3 bedroom house,450.0,610.0,327,240,35.6,Melbourne,89
+Inner Melbourne,Toorak,3 bedroom house,1000.0,1350.0,58,30,35.0,Melbourne,90
+Other Regional Centres,Torquay,3 bedroom house,520.0,700.0,187,135,34.6,Regional,91
+North Western Melbourne,Moonee Ponds-Ascot Vale,3 bedroom house,580.0,780.0,230,181,34.5,Melbourne,92
+North Eastern Melbourne,Whittlesea,3 bedroom house,380.0,510.0,460,698,34.2,Melbourne,93
+Other Regional Centres,Castlemaine,3 bedroom house,395.0,530.0,94,63,34.2,Regional,94
+Inner Melbourne,Fitzroy,3 bedroom house,820.0,1100.0,65,33,34.1,Melbourne,95
+Southern Melbourne,Mentone-Parkdale-Mordialloc,3 bedroom house,580.0,778.0,142,134,34.1,Melbourne,96
+Outer Western Melbourne,Footscray,3 bedroom house,485.0,650.0,162,120,34.0,Melbourne,97
+Inner Melbourne,Albert Park-Middle Park-West St Kilda,3 bedroom house,898.0,1200.0,98,71,33.6,Melbourne,98
+Inner Melbourne,Port Melbourne,3 bedroom house,750.0,1000.0,172,151,33.3,Melbourne,99
+Other Regional Centres,Benalla,3 bedroom house,360.0,480.0,118,154,33.3,Regional,99
+Inner Melbourne,Fitzroy North-Clifton Hill,3 bedroom house,750.0,1000.0,147,88,33.3,Melbourne,99
+Inner Eastern Melbourne,Canterbury-Surrey Hills-Mont Albert,3 bedroom house,603.0,800.0,96,71,32.7,Melbourne,102
+Geelong,Lara,3 bedroom house,400.0,530.0,130,216,32.5,Regional,103
+Geelong,North Geelong,3 bedroom house,385.0,510.0,324,324,32.5,Regional,104
+North Western Melbourne,East Brunswick,3 bedroom house,680.0,900.0,97,54,32.4,Melbourne,105
+Inner Melbourne,Carlton-Parkville,3 bedroom house,750.0,990.0,72,49,32.0,Melbourne,106
+North Western Melbourne,West Brunswick,3 bedroom house,600.0,790.0,85,54,31.7,Melbourne,107
+North Western Melbourne,Craigieburn,3 bedroom house,380.0,500.0,906,1208,31.6,Melbourne,108
+North Western Melbourne,Sunbury,3 bedroom house,380.0,500.0,329,380,31.6,Melbourne,108
+Outer Western Melbourne,Werribee-Hoppers Crossing,3 bedroom house,350.0,460.0,2896,3745,31.4,Melbourne,110
+North Eastern Melbourne,Northcote,3 bedroom house,700.0,920.0,206,125,31.4,Melbourne,110
+Inner Melbourne,South Yarra,3 bedroom house,878.0,1150.0,120,75,31.0,Melbourne,112
+Outer Western Melbourne,Newport-Spotswood,3 bedroom house,550.0,720.0,224,153,30.9,Melbourne,113
+Inner Melbourne,Flemington-Kensington,3 bedroom house,600.0,785.0,168,123,30.8,Melbourne,114
+Mornington Peninsula,Mt Eliza-Mornington-Mt Martha,3 bedroom house,543.0,710.0,338,240,30.8,Melbourne,115
+Geelong,Geelong-Newcombe,3 bedroom house,375.0,490.0,405,440,30.7,Regional,116
+Inner Eastern Melbourne,Hawthorn,3 bedroom house,760.0,990.0,86,66,30.3,Melbourne,117
+North Eastern Melbourne,Ivanhoe-Ivanhoe East,3 bedroom house,600.0,780.0,85,71,30.0,Melbourne,118
+Outer Western Melbourne,Yarraville-Seddon,3 bedroom house,570.0,740.0,370,294,29.8,Melbourne,119
+Inner Melbourne,Elwood,3 bedroom house,850.0,1100.0,70,58,29.4,Melbourne,120
+Other Regional Centres,Ocean Grove-Barwon Heads,3 bedroom house,460.0,595.0,187,132,29.3,Regional,121
+Southern Melbourne,Malvern East,3 bedroom house,600.0,775.0,141,95,29.2,Melbourne,122
+Other Regional Centres,Hamilton,3 bedroom house,310.0,400.0,126,116,29.0,Regional,123
+Inner Melbourne,Collingwood-Abbotsford,3 bedroom house,750.0,965.0,124,40,28.7,Melbourne,124
+Other Regional Centres,Portland,3 bedroom house,350.0,450.0,124,126,28.6,Regional,125
+Geelong,Newtown,3 bedroom house,450.0,577.0,135,94,28.2,Regional,126
+Ballarat,Mount Clear-Buninyong,3 bedroom house,345.0,440.0,94,61,27.5,Regional,127
+Ballarat,Sebastopol-Delacombe,3 bedroom house,330.0,420.0,344,441,27.3,Regional,128
+Outer Western Melbourne,Melton,3 bedroom house,330.0,420.0,996,1384,27.3,Melbourne,128
+Geelong,Belmont-Grovedale,3 bedroom house,410.0,520.0,695,668,26.8,Regional,130
+Inner Melbourne,Carlton North,3 bedroom house,750.0,950.0,107,73,26.7,Melbourne,131
+Ballarat,Ballarat,3 bedroom house,340.0,430.0,762,529,26.5,Regional,132
+Outer Western Melbourne,Williamstown,3 bedroom house,630.0,795.0,115,92,26.2,Melbourne,133
+North Western Melbourne,Brunswick,3 bedroom house,675.0,850.0,221,162,25.9,Melbourne,134
+Inner Melbourne,Armadale,3 bedroom house,900.0,1125.0,53,46,25.0,Melbourne,135
+Ballarat,Wendouree-Alfredton,3 bedroom house,340.0,425.0,581,564,25.0,Regional,135
+North Eastern Melbourne,Thornbury,3 bedroom house,650.0,810.0,153,87,24.6,Melbourne,137
+Southern Melbourne,Brighton,3 bedroom house,893.0,1100.0,136,89,23.2,Melbourne,138
+Outer Western Melbourne,Sydenham,3 bedroom house,390.0,480.0,907,1453,23.1,Melbourne,139
+Southern Melbourne,Hampton-Beaumaris,3 bedroom house,750.0,895.0,198,126,19.3,Melbourne,140
+Southern Melbourne,Elsternwick,3 bedroom house,725.0,850.0,37,35,17.2,Melbourne,141
+Inner Eastern Melbourne,Clayton,4 bedroom house,508.0,800.0,124,100,57.5,Melbourne,1
+South Eastern Melbourne,Noble Park,4 bedroom house,435.0,685.0,44,42,57.5,Melbourne,2
+North Eastern Melbourne,Preston,4 bedroom house,595.0,928.0,54,54,56.0,Melbourne,3
+Inner Eastern Melbourne,Glen Waverley-Mulgrave,4 bedroom house,530.0,820.0,491,489,54.7,Melbourne,4
+North Western Melbourne,Oak Park-Glenroy-Fawkner,4 bedroom house,490.0,750.0,84,90,53.1,Melbourne,5
+Other Regional Centres,Portland,4 bedroom house,380.0,580.0,43,34,52.6,Regional,6
+South Eastern Melbourne,Dandenong North-Endeavour Hills,4 bedroom house,426.0,650.0,126,148,52.6,Melbourne,7
+Outer Eastern Melbourne,Ringwood,4 bedroom house,520.0,790.0,167,127,51.9,Melbourne,8
+Other Regional Centres,Morwell,4 bedroom house,330.0,500.0,33,77,51.5,Regional,9
+Outer Eastern Melbourne,Ferntree Gully,4 bedroom house,490.0,740.0,65,56,51.0,Melbourne,10
+South Eastern Melbourne,Pakenham,4 bedroom house,400.0,600.0,528,720,50.0,Melbourne,11
+Southern Melbourne,Malvern East,4 bedroom house,855.0,1280.0,90,49,49.7,Melbourne,12
+Outer Eastern Melbourne,Wantirna-Scoresby,4 bedroom house,500.0,748.0,235,220,49.6,Melbourne,13
+South Eastern Melbourne,Springvale,4 bedroom house,485.0,725.0,137,109,49.5,Melbourne,14
+Inner Eastern Melbourne,Bulleen-Templestowe-Doncaster,4 bedroom house,600.0,895.0,395,345,49.2,Melbourne,15
+Inner Eastern Melbourne,Nunawading-Mitcham,4 bedroom house,530.0,790.0,70,69,49.1,Melbourne,16
+Outer Eastern Melbourne,Bayswater,4 bedroom house,470.0,700.0,47,55,48.9,Melbourne,17
+North Eastern Melbourne,Reservoir,4 bedroom house,470.0,700.0,83,70,48.9,Melbourne,17
+North Eastern Melbourne,Northcote,4 bedroom house,870.0,1285.0,39,52,47.7,Melbourne,19
+Outer Western Melbourne,Sunshine,4 bedroom house,420.0,620.0,97,130,47.6,Melbourne,20
+Other Regional Centres,Mildura,4 bedroom house,400.0,590.0,145,266,47.5,Regional,21
+North Western Melbourne,Pascoe Vale-Coburg North,4 bedroom house,565.0,830.0,51,37,46.9,Melbourne,22
+Inner Eastern Melbourne,Doncaster East-Donvale,4 bedroom house,600.0,880.0,223,227,46.7,Melbourne,23
+Outer Eastern Melbourne,Boronia,4 bedroom house,478.0,700.0,70,58,46.4,Melbourne,24
+Bendigo,North Bendigo,4 bedroom house,390.0,570.0,177,244,46.2,Regional,25
+Mornington Peninsula,Frankston,4 bedroom house,480.0,700.0,243,298,45.8,Melbourne,26
+Other Regional Centres,Swan Hill,4 bedroom house,405.0,590.0,32,37,45.7,Regional,27
+Inner Eastern Melbourne,Mount Waverley,4 bedroom house,585.0,850.0,194,166,45.3,Melbourne,28
+Inner Melbourne,Richmond-Burnley,4 bedroom house,895.0,1300.0,50,37,45.3,Melbourne,29
+South Eastern Melbourne,Narre Warren-Hampton Park,4 bedroom house,448.0,650.0,503,594,45.1,Melbourne,30
+Other Regional Centres,Shepparton,4 bedroom house,415.0,600.0,226,311,44.6,Regional,31
+Outer Western Melbourne,West Footscray,4 bedroom house,520.0,750.0,64,71,44.2,Melbourne,32
+Outer Eastern Melbourne,Rowville,4 bedroom house,520.0,750.0,141,108,44.2,Melbourne,32
+Inner Eastern Melbourne,Burwood-Ashburton,4 bedroom house,605.0,870.0,136,110,43.8,Melbourne,34
+Southern Melbourne,Caulfield,4 bedroom house,870.0,1250.0,111,101,43.7,Melbourne,35
+Other Regional Centres,Wanagaratta,4 bedroom house,420.0,600.0,80,100,42.9,Regional,36
+Inner Eastern Melbourne,Blackburn,4 bedroom house,565.0,805.0,96,107,42.5,Melbourne,37
+North Eastern Melbourne,Mill Park-Epping,4 bedroom house,436.0,620.0,384,433,42.2,Melbourne,38
+South Eastern Melbourne,Cranbourne,4 bedroom house,429.0,610.0,1614,2767,42.2,Melbourne,39
+Outer Western Melbourne,Keilor East-Avondale Heights,4 bedroom house,598.0,850.0,100,113,42.1,Melbourne,40
+Inner Eastern Melbourne,East Hawthorn,4 bedroom house,950.0,1350.0,41,35,42.1,Melbourne,41
+South Eastern Melbourne,Dandenong,4 bedroom house,535.0,760.0,176,178,42.1,Melbourne,42
+North Western Melbourne,Coburg-Pascoe Vale South,4 bedroom house,650.0,923.0,96,90,42.0,Melbourne,43
+Inner Eastern Melbourne,Box Hill,4 bedroom house,620.0,880.0,137,123,41.9,Melbourne,44
+Other Regional Centres,Warragul,4 bedroom house,423.0,600.0,214,306,41.8,Regional,45
+Mornington Peninsula,Seaford-Carrum Downs,4 bedroom house,480.0,680.0,205,259,41.7,Melbourne,46
+Other Regional Centres,Warrnambool,4 bedroom house,480.0,680.0,117,175,41.7,Regional,46
+Outer Eastern Melbourne,Croydon-Lilydale,4 bedroom house,530.0,750.0,256,227,41.5,Melbourne,48
+Outer Eastern Melbourne,Yarra Ranges,4 bedroom house,530.0,750.0,107,115,41.5,Melbourne,48
+Southern Melbourne,Bentleigh,4 bedroom house,780.0,1100.0,248,277,41.0,Melbourne,50
+Inner Eastern Melbourne,Balwyn,4 bedroom house,745.0,1050.0,186,160,40.9,Melbourne,51
+North Western Melbourne,Broadmeadows-Roxburgh Park,4 bedroom house,440.0,620.0,350,451,40.9,Melbourne,52
+Southern Melbourne,Mentone-Parkdale-Mordialloc,4 bedroom house,697.0,980.0,106,85,40.6,Melbourne,53
+Inner Eastern Melbourne,Vermont-Forest Hill-Burwood East,4 bedroom house,550.0,773.0,203,202,40.5,Melbourne,54
+Outer Western Melbourne,Altona,4 bedroom house,420.0,590.0,1848,1691,40.5,Melbourne,55
+South Eastern Melbourne,Berwick,4 bedroom house,445.0,625.0,742,1122,40.4,Melbourne,56
+Other Regional Centres,Benalla,4 bedroom house,400.0,560.0,53,131,40.0,Regional,57
+Inner Eastern Melbourne,Camberwell-Glen Iris,4 bedroom house,895.0,1250.0,170,150,39.7,Melbourne,58
+Other Regional Centres,Wodonga,4 bedroom house,430.0,600.0,285,320,39.5,Regional,59
+Southern Melbourne,Hampton-Beaumaris,4 bedroom house,1000.0,1395.0,166,165,39.5,Melbourne,60
+Inner Eastern Melbourne,Hawthorn,4 bedroom house,1078.0,1500.0,56,35,39.1,Melbourne,61
+Southern Melbourne,Aspendale-Chelsea-Carrum,4 bedroom house,640.0,890.0,108,99,39.1,Melbourne,62
+Southern Melbourne,Brighton,4 bedroom house,1223.0,1695.0,108,97,38.6,Melbourne,63
+Bendigo,Golden Square-Kangaroo Flat,4 bedroom house,430.0,595.0,77,98,38.4,Regional,64
+Other Regional Centres,Echuca,4 bedroom house,470.0,650.0,72,51,38.3,Regional,65
+Inner Eastern Melbourne,Kew,4 bedroom house,1000.0,1380.0,121,89,38.0,Melbourne,66
+North Eastern Melbourne,Bundoora-Greensborough-Hurstbridge,4 bedroom house,450.0,620.0,606,500,37.8,Melbourne,67
+North Eastern Melbourne,Eltham-Research-Montmorency,4 bedroom house,620.0,850.0,89,74,37.1,Melbourne,68
+Other Regional Centres,Moe-Newborough,4 bedroom house,380.0,520.0,40,96,36.8,Regional,69
+Outer Western Melbourne,St Albans-Deer Park,4 bedroom house,417.0,570.0,238,213,36.7,Melbourne,70
+Other Regional Centres,Sale-Maffra,4 bedroom house,410.0,560.0,152,178,36.6,Regional,71
+Bendigo,Flora Hill-Bendigo East,4 bedroom house,440.0,600.0,113,121,36.4,Regional,72
+North Eastern Melbourne,Thomastown-Lalor,4 bedroom house,440.0,600.0,91,95,36.4,Melbourne,72
+Mornington Peninsula,Dromana-Portsea,4 bedroom house,550.0,750.0,220,282,36.4,Melbourne,72
+Mornington Peninsula,Hastings-Flinders,4 bedroom house,550.0,750.0,90,95,36.4,Melbourne,72
+North Western Melbourne,Gladstone Park-Tullamarine,4 bedroom house,455.0,620.0,70,50,36.3,Melbourne,76
+North Western Melbourne,Brunswick,4 bedroom house,808.0,1100.0,56,39,36.1,Melbourne,77
+Mornington Peninsula,Mt Eliza-Mornington-Mt Martha,4 bedroom house,700.0,950.0,234,217,35.7,Melbourne,78
+Inner Eastern Melbourne,Chadstone-Oakleigh,4 bedroom house,600.0,810.0,93,64,35.0,Melbourne,79
+Southern Melbourne,Cheltenham,4 bedroom house,692.0,928.0,176,194,34.1,Melbourne,80
+Outer Western Melbourne,Werribee-Hoppers Crossing,4 bedroom house,390.0,520.0,3868,6032,33.3,Melbourne,81
+Southern Melbourne,Murrumbeena-Hughesdale,4 bedroom house,748.0,995.0,52,35,33.0,Melbourne,82
+Outer Western Melbourne,Yarraville-Seddon,4 bedroom house,650.0,860.0,51,58,32.3,Melbourne,83
+North Eastern Melbourne,Heidelberg-Heidelberg West,4 bedroom house,590.0,780.0,61,81,32.2,Melbourne,84
+North Western Melbourne,Moonee Ponds-Ascot Vale,4 bedroom house,750.0,990.0,93,69,32.0,Melbourne,85
+Southern Melbourne,Brighton East,4 bedroom house,1100.0,1450.0,91,66,31.8,Melbourne,86
+Inner Eastern Melbourne,Canterbury-Surrey Hills-Mont Albert,4 bedroom house,850.0,1120.0,87,70,31.8,Melbourne,87
+Inner Melbourne,Fitzroy North-Clifton Hill,4 bedroom house,950.0,1250.0,35,32,31.6,Melbourne,88
+North Western Melbourne,Essendon,4 bedroom house,700.0,920.0,129,121,31.4,Melbourne,89
+North Western Melbourne,Craigieburn,4 bedroom house,420.0,550.0,1123,1790,31.0,Melbourne,90
+Other Regional Centres,Horsham,4 bedroom house,420.0,550.0,61,42,31.0,Regional,90
+Other Regional Centres,Bairnsdale,4 bedroom house,420.0,550.0,62,147,31.0,Regional,90
+North Eastern Melbourne,Whittlesea,4 bedroom house,420.0,550.0,701,1775,31.0,Melbourne,90
+Other Regional Centres,Torquay,4 bedroom house,600.0,780.0,253,166,30.0,Regional,94
+Inner Melbourne,Carlton-Parkville,4 bedroom house,943.0,1225.0,42,32,29.9,Melbourne,95
+North Western Melbourne,Sunbury,4 bedroom house,440.0,570.0,238,613,29.5,Melbourne,96
+Other Regional Centres,Traralgon,4 bedroom house,450.0,580.0,137,230,28.9,Regional,97
+Geelong,Belmont-Grovedale,4 bedroom house,460.0,590.0,446,480,28.3,Regional,98
+Other Regional Centres,Ocean Grove-Barwon Heads,4 bedroom house,550.0,698.0,97,108,26.9,Regional,99
+Geelong,Herne Hill-Geelong West,4 bedroom house,550.0,690.0,51,66,25.5,Regional,100
+North Eastern Melbourne,Ivanhoe-Ivanhoe East,4 bedroom house,750.0,938.0,41,36,25.1,Melbourne,101
+Outer Western Melbourne,Newport-Spotswood,4 bedroom house,740.0,925.0,51,51,25.0,Melbourne,102
+Geelong,Lara,4 bedroom house,480.0,600.0,159,301,25.0,Regional,102
+Geelong,Corio,4 bedroom house,400.0,500.0,42,72,25.0,Regional,102
+Geelong,North Geelong,4 bedroom house,470.0,580.0,81,95,23.4,Regional,105
+Outer Western Melbourne,Sydenham,4 bedroom house,430.0,530.0,1014,2300,23.3,Melbourne,106
+Outer Western Melbourne,Melton,4 bedroom house,375.0,460.0,1171,1974,22.7,Melbourne,107
+Ballarat,Ballarat,4 bedroom house,400.0,490.0,236,167,22.5,Regional,108
+North Eastern Melbourne,Thornbury,4 bedroom house,810.0,990.0,30,31,22.2,Melbourne,109
+Outer Western Melbourne,Williamstown,4 bedroom house,785.0,943.0,54,38,20.1,Melbourne,110
+Geelong,Newtown,4 bedroom house,625.0,750.0,55,34,20.0,Regional,111
+Ballarat,Mount Clear-Buninyong,4 bedroom house,420.0,498.0,64,42,18.6,Regional,112
+Ballarat,Sebastopol-Delacombe,4 bedroom house,400.0,470.0,291,633,17.5,Regional,113
+Ballarat,Wendouree-Alfredton,4 bedroom house,420.0,490.0,538,561,16.7,Regional,114
+Geelong,Geelong-Newcombe,4 bedroom house,495.0,570.0,56,79,15.2,Regional,115
+Inner Melbourne,CBD-St Kilda Rd,All properties,370.0,680.0,17039,13183,83.8,Melbourne,1
+Inner Melbourne,Docklands,All properties,400.0,730.0,3870,3032,82.5,Melbourne,2
+Inner Melbourne,Southbank,All properties,400.0,700.0,6282,4524,75.0,Melbourne,3
+Inner Melbourne,Carlton-Parkville,All properties,380.0,649.0,3444,2461,70.8,Melbourne,4
+Southern Melbourne,Caulfield,All properties,410.0,690.0,2602,2278,68.3,Melbourne,5
+Inner Melbourne,North Melbourne-West Melbourne,All properties,380.0,620.0,3582,2914,63.2,Melbourne,6
+Inner Melbourne,South Melbourne,All properties,430.0,695.0,1344,1315,61.6,Melbourne,7
+Other Regional Centres,Morwell,All properties,250.0,400.0,440,600,60.0,Regional,8
+Inner Melbourne,South Yarra,All properties,410.0,650.0,4552,3195,58.5,Melbourne,9
+Other Regional Centres,Moe-Newborough,All properties,260.0,410.0,438,512,57.7,Regional,10
+Inner Eastern Melbourne,Clayton,All properties,400.0,630.0,2707,1999,57.5,Melbourne,11
+Inner Eastern Melbourne,Box Hill,All properties,400.0,630.0,2709,2546,57.5,Melbourne,11
+Inner Eastern Melbourne,East Hawthorn,All properties,400.0,625.0,1092,821,56.3,Melbourne,13
+Inner Eastern Melbourne,Doncaster East-Donvale,All properties,480.0,750.0,1150,859,56.3,Melbourne,13
+Other Regional Centres,Shepparton,All properties,310.0,480.0,1402,1614,54.8,Regional,15
+North Western Melbourne,Keilor,All properties,420.0,650.0,53,39,54.8,Melbourne,16
+Southern Melbourne,Malvern East,All properties,410.0,632.0,1274,829,54.1,Melbourne,17
+South Eastern Melbourne,Springvale,All properties,390.0,599.0,1868,1451,53.6,Melbourne,18
+South Eastern Melbourne,Dandenong North-Endeavour Hills,All properties,360.0,550.0,1101,1017,52.8,Melbourne,19
+Mornington Peninsula,Frankston,All properties,380.0,580.0,2220,1959,52.6,Melbourne,20
+Inner Melbourne,St Kilda,All properties,380.0,580.0,3174,2524,52.6,Melbourne,20
+Inner Eastern Melbourne,Blackburn,All properties,420.0,640.0,926,757,52.4,Melbourne,22
+Inner Eastern Melbourne,Glen Waverley-Mulgrave,All properties,480.0,730.0,2255,1843,52.1,Melbourne,23
+South Eastern Melbourne,Dandenong,All properties,350.0,530.0,1857,1552,51.4,Melbourne,24
+North Western Melbourne,East Brunswick,All properties,410.0,620.0,1552,903,51.2,Melbourne,25
+Inner Melbourne,Collingwood-Abbotsford,All properties,430.0,650.0,2474,1525,51.2,Melbourne,26
+Inner Eastern Melbourne,Vermont-Forest Hill-Burwood East,All properties,450.0,680.0,1026,881,51.1,Melbourne,27
+Inner Eastern Melbourne,Camberwell-Glen Iris,All properties,450.0,680.0,1823,1331,51.1,Melbourne,27
+South Eastern Melbourne,Pakenham,All properties,365.0,550.0,1869,1969,50.7,Melbourne,29
+Inner Eastern Melbourne,Hawthorn,All properties,385.0,580.0,1972,1297,50.6,Melbourne,30
+North Western Melbourne,Brunswick,All properties,425.0,640.0,2218,1820,50.6,Melbourne,31
+Inner Melbourne,Flemington-Kensington,All properties,400.0,600.0,1729,1978,50.0,Melbourne,32
+Other Regional Centres,Warrnambool,All properties,360.0,540.0,865,914,50.0,Regional,32
+Other Regional Centres,Swan Hill,All properties,300.0,450.0,312,281,50.0,Regional,32
+Inner Melbourne,East St Kilda,All properties,385.0,575.0,1742,1325,49.4,Melbourne,35
+Inner Melbourne,East Melbourne,All properties,450.0,672.0,599,430,49.3,Melbourne,36
+Outer Western Melbourne,Footscray,All properties,365.0,545.0,1791,1708,49.3,Melbourne,37
+Inner Eastern Melbourne,Chadstone-Oakleigh,All properties,430.0,640.0,1491,935,48.8,Melbourne,38
+South Eastern Melbourne,Narre Warren-Hampton Park,All properties,390.0,580.0,1896,1980,48.7,Melbourne,39
+Mornington Peninsula,Seaford-Carrum Downs,All properties,390.0,580.0,1522,1468,48.7,Melbourne,39
+Other Regional Centres,Wodonga,All properties,350.0,520.0,1195,1242,48.6,Regional,41
+Southern Melbourne,Bentleigh,All properties,485.0,720.0,2375,1847,48.5,Melbourne,42
+Inner Eastern Melbourne,Burwood-Ashburton,All properties,473.0,700.0,1266,819,48.0,Melbourne,43
+Inner Melbourne,Armadale,All properties,440.0,650.0,819,550,47.7,Melbourne,44
+Inner Eastern Melbourne,Nunawading-Mitcham,All properties,420.0,620.0,877,696,47.6,Melbourne,45
+Southern Melbourne,Murrumbeena-Hughesdale,All properties,400.0,590.0,1006,705,47.5,Melbourne,46
+Southern Melbourne,Carnegie,All properties,400.0,590.0,1454,1004,47.5,Melbourne,46
+Outer Eastern Melbourne,Bayswater,All properties,400.0,590.0,542,432,47.5,Melbourne,46
+South Eastern Melbourne,Cranbourne,All properties,400.0,590.0,3531,5190,47.5,Melbourne,46
+Other Regional Centres,Warragul,All properties,380.0,560.0,540,579,47.4,Regional,50
+South Eastern Melbourne,Noble Park,All properties,360.0,530.0,1231,1031,47.2,Melbourne,51
+Bendigo,Golden Square-Kangaroo Flat,All properties,340.0,500.0,546,557,47.1,Regional,52
+Outer Eastern Melbourne,Croydon-Lilydale,All properties,425.0,625.0,1941,1625,47.1,Melbourne,52
+Outer Eastern Melbourne,Boronia,All properties,395.0,580.0,697,555,46.8,Melbourne,54
+Inner Melbourne,Elwood,All properties,420.0,615.0,1691,1112,46.4,Melbourne,55
+Outer Eastern Melbourne,Ferntree Gully,All properties,420.0,615.0,478,429,46.4,Melbourne,55
+South Eastern Melbourne,Berwick,All properties,410.0,600.0,1752,2376,46.3,Melbourne,57
+North Eastern Melbourne,Preston,All properties,410.0,600.0,1706,1350,46.3,Melbourne,57
+North Eastern Melbourne,Fairfield-Alphington,All properties,400.0,585.0,742,693,46.2,Melbourne,59
+North Western Melbourne,Moonee Ponds-Ascot Vale,All properties,400.0,585.0,1930,1444,46.2,Melbourne,59
+Inner Eastern Melbourne,Mount Waverley,All properties,500.0,730.0,1017,800,46.0,Melbourne,61
+Inner Eastern Melbourne,Kew,All properties,480.0,700.0,1103,782,45.8,Melbourne,62
+Inner Eastern Melbourne,Bulleen-Templestowe-Doncaster,All properties,480.0,700.0,2058,1651,45.8,Melbourne,62
+North Western Melbourne,West Brunswick,All properties,360.0,525.0,1338,916,45.8,Melbourne,62
+Inner Melbourne,Richmond-Burnley,All properties,460.0,670.0,3437,2368,45.7,Melbourne,65
+Other Regional Centres,Bairnsdale,All properties,330.0,480.0,344,437,45.5,Regional,66
+Other Regional Centres,Mildura,All properties,330.0,480.0,1148,1484,45.5,Regional,66
+North Western Melbourne,Broadmeadows-Roxburgh Park,All properties,365.0,530.0,1647,1863,45.2,Melbourne,68
+Bendigo,North Bendigo,All properties,345.0,500.0,786,895,44.9,Regional,69
+Other Regional Centres,Benalla,All properties,330.0,478.0,338,410,44.8,Regional,70
+North Eastern Melbourne,Reservoir,All properties,380.0,550.0,2065,1727,44.7,Melbourne,71
+North Eastern Melbourne,Heidelberg-Heidelberg West,All properties,415.0,600.0,1411,1349,44.6,Melbourne,72
+Outer Eastern Melbourne,Yarra Ranges,All properties,415.0,600.0,688,619,44.6,Melbourne,72
+Outer Eastern Melbourne,Wantirna-Scoresby,All properties,450.0,650.0,990,848,44.4,Melbourne,74
+Southern Melbourne,Malvern,All properties,450.0,650.0,534,421,44.4,Melbourne,74
+Inner Eastern Melbourne,Balwyn,All properties,520.0,750.0,1020,781,44.2,Melbourne,76
+North Eastern Melbourne,Eltham-Research-Montmorency,All properties,460.0,663.0,578,454,44.1,Melbourne,77
+Outer Eastern Melbourne,Ringwood,All properties,410.0,590.0,1475,1113,43.9,Melbourne,78
+Inner Melbourne,Prahran-Windsor,All properties,425.0,610.0,2472,1815,43.5,Melbourne,79
+Outer Eastern Melbourne,Rowville,All properties,460.0,660.0,459,381,43.5,Melbourne,80
+Other Regional Centres,Seymour,All properties,300.0,430.0,192,162,43.3,Regional,81
+Mornington Peninsula,Hastings-Flinders,All properties,420.0,600.0,687,523,42.9,Melbourne,82
+Other Regional Centres,Sale-Maffra,All properties,330.0,470.0,789,707,42.4,Regional,83
+North Eastern Melbourne,Mill Park-Epping,All properties,380.0,540.0,1936,1864,42.1,Melbourne,84
+Outer Western Melbourne,West Footscray,All properties,395.0,560.0,1510,1203,41.8,Melbourne,85
+North Eastern Melbourne,Thomastown-Lalor,All properties,360.0,510.0,1074,1028,41.7,Melbourne,86
+Inner Melbourne,Fitzroy North-Clifton Hill,All properties,530.0,750.0,1221,787,41.5,Melbourne,87
+Southern Melbourne,Cheltenham,All properties,460.0,650.0,1816,1504,41.3,Melbourne,88
+North Western Melbourne,Essendon,All properties,400.0,565.0,2295,1757,41.3,Melbourne,89
+Bendigo,Flora Hill-Bendigo East,All properties,340.0,480.0,864,723,41.2,Regional,90
+North Western Melbourne,Gladstone Park-Tullamarine,All properties,390.0,550.0,568,497,41.0,Melbourne,91
+North Western Melbourne,Oak Park-Glenroy-Fawkner,All properties,390.0,550.0,2083,1676,41.0,Melbourne,91
+Outer Western Melbourne,Keilor East-Avondale Heights,All properties,410.0,575.0,1458,1097,40.2,Melbourne,93
+North Eastern Melbourne,Bundoora-Greensborough-Hurstbridge,All properties,410.0,575.0,2811,2156,40.2,Melbourne,93
+Outer Western Melbourne,Williamstown,All properties,500.0,700.0,543,396,40.0,Melbourne,95
+Southern Melbourne,Aspendale-Chelsea-Carrum,All properties,450.0,630.0,1330,960,40.0,Melbourne,95
+Outer Western Melbourne,Sunshine,All properties,350.0,490.0,1385,1467,40.0,Melbourne,95
+Outer Western Melbourne,Altona,All properties,400.0,560.0,4915,4196,40.0,Melbourne,95
+North Eastern Melbourne,Thornbury,All properties,400.0,560.0,1236,763,40.0,Melbourne,95
+Other Regional Centres,Horsham,All properties,300.0,420.0,580,450,40.0,Regional,95
+Southern Melbourne,Mentone-Parkdale-Mordialloc,All properties,430.0,600.0,1279,961,39.5,Melbourne,101
+North Western Melbourne,Sunbury,All properties,380.0,530.0,825,1270,39.5,Melbourne,102
+Other Regional Centres,Wanagaratta,All properties,330.0,460.0,573,557,39.4,Regional,103
+Geelong,Corio,All properties,305.0,425.0,722,953,39.3,Regional,104
+Other Regional Centres,Hamilton,All properties,280.0,390.0,258,205,39.3,Regional,105
+Inner Melbourne,Albert Park-Middle Park-West St Kilda,All properties,500.0,695.0,940,546,39.0,Melbourne,106
+Inner Melbourne,Toorak,All properties,500.0,695.0,685,528,39.0,Melbourne,106
+Other Regional Centres,Echuca,All properties,360.0,500.0,378,322,38.9,Regional,108
+Inner Eastern Melbourne,Canterbury-Surrey Hills-Mont Albert,All properties,490.0,680.0,763,533,38.8,Melbourne,109
+Other Regional Centres,Traralgon,All properties,340.0,470.0,846,983,38.2,Regional,110
+North Western Melbourne,Coburg-Pascoe Vale South,All properties,450.0,620.0,1388,1125,37.8,Melbourne,111
+Outer Western Melbourne,St Albans-Deer Park,All properties,350.0,480.0,1681,1500,37.1,Melbourne,112
+Southern Melbourne,Elsternwick,All properties,449.0,615.0,887,549,37.0,Melbourne,113
+Outer Western Melbourne,Yarraville-Seddon,All properties,475.0,650.0,1297,1008,36.8,Melbourne,114
+Other Regional Centres,Castlemaine,All properties,375.0,513.0,199,150,36.8,Regional,115
+Southern Melbourne,Brighton,All properties,653.0,893.0,990,738,36.8,Melbourne,116
+North Western Melbourne,Pascoe Vale-Coburg North,All properties,410.0,560.0,1220,938,36.6,Melbourne,117
+Mornington Peninsula,Dromana-Portsea,All properties,440.0,600.0,1379,1501,36.4,Melbourne,118
+North Eastern Melbourne,Whittlesea,All properties,390.0,530.0,1629,3044,35.9,Melbourne,119
+Southern Melbourne,Hampton-Beaumaris,All properties,590.0,800.0,1194,896,35.6,Melbourne,120
+Inner Melbourne,Port Melbourne,All properties,590.0,800.0,1540,1079,35.6,Melbourne,120
+Bendigo,Bendigo,All properties,350.0,470.0,436,382,34.3,Regional,122
+Geelong,North Geelong,All properties,373.0,500.0,744,704,34.0,Regional,123
+Mornington Peninsula,Mt Eliza-Mornington-Mt Martha,All properties,545.0,730.0,1010,842,33.9,Melbourne,124
+Geelong,Lara,All properties,420.0,560.0,418,620,33.3,Regional,125
+North Western Melbourne,Craigieburn,All properties,390.0,520.0,2701,3731,33.3,Melbourne,125
+Ballarat,Sebastopol-Delacombe,All properties,330.0,440.0,951,1336,33.3,Regional,125
+Outer Western Melbourne,Werribee-Hoppers Crossing,All properties,365.0,485.0,8621,11627,32.9,Melbourne,128
+Inner Melbourne,Carlton North,All properties,575.0,763.0,603,348,32.7,Melbourne,129
+Outer Western Melbourne,Newport-Spotswood,All properties,490.0,650.0,804,783,32.7,Melbourne,130
+Geelong,Newtown,All properties,400.0,530.0,426,296,32.5,Regional,131
+Geelong,Herne Hill-Geelong West,All properties,370.0,490.0,750,594,32.4,Regional,132
+Other Regional Centres,Torquay,All properties,550.0,720.0,655,440,30.9,Regional,133
+Inner Melbourne,Fitzroy,All properties,535.0,700.0,912,566,30.8,Melbourne,134
+North Eastern Melbourne,Northcote,All properties,490.0,640.0,1323,957,30.6,Melbourne,135
+North Eastern Melbourne,Ivanhoe-Ivanhoe East,All properties,460.0,600.0,619,810,30.4,Melbourne,136
+Geelong,Belmont-Grovedale,All properties,400.0,520.0,1921,1841,30.0,Regional,137
+Other Regional Centres,Ocean Grove-Barwon Heads,All properties,480.0,620.0,434,375,29.2,Regional,138
+Southern Melbourne,Brighton East,All properties,700.0,900.0,396,337,28.6,Melbourne,139
+Other Regional Centres,Portland,All properties,350.0,450.0,296,291,28.6,Regional,139
+Geelong,Geelong-Newcombe,All properties,370.0,475.0,1279,1353,28.4,Regional,141
+Ballarat,Ballarat,All properties,330.0,420.0,1656,1241,27.3,Regional,142
+Outer Western Melbourne,Melton,All properties,350.0,440.0,2579,3864,25.7,Melbourne,143
+Ballarat,Wendouree-Alfredton,All properties,360.0,450.0,1463,1406,25.0,Regional,144
+Outer Western Melbourne,Sydenham,All properties,400.0,500.0,2520,4590,25.0,Melbourne,144
+Ballarat,Mount Clear-Buninyong,All properties,350.0,430.0,243,165,22.9,Regional,146

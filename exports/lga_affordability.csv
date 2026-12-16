@@ -1,0 +1,77 @@
+lga_name,region,metro_regional,lga_code,income_2021,rent_sep_2021,rent_jun_2026,new_bonds_jun_2026,rent_growth_pct_2021_2026,rent_share_of_income_2021,rent_2026_share_of_2021_income,pct_households_can_afford_2021,pct_households_can_afford_2026_at_2021_income
+Bass Coast,Gippsland,Regional,20740,1163.0,400.0,500.0,148,25.0,34.4,43.0,43.8,34.3
+Central Goldfields,Loddon Mallee,Regional,21670,906.0,300.0,400.0,45,33.3,33.1,44.2,45.3,33.3
+Mornington Penin'a,Southern Metro,Metro,25340,1556.0,496.0,650.0,642,31.0,31.9,41.8,47.9,36.8
+Mount Alexander,Loddon Mallee,Regional,25430,1252.0,393.0,555.0,54,41.2,31.4,44.3,48.1,33.2
+East Gippsland,Gippsland,Regional,22110,1110.0,340.0,470.0,273,38.2,30.6,42.3,49.1,34.1
+Mansfield,Hume,Regional,24250,1323.0,400.0,580.0,49,45.0,30.2,43.8,49.6,32.9
+Hepburn,Grampians,Regional,22910,1278.0,380.0,500.0,61,31.6,29.7,39.1,50.4,38.3
+Benalla,Hume,Regional,21010,1192.0,350.0,490.0,95,40.0,29.4,41.1,51.0,35.7
+Alpine,Hume,Regional,20110,1339.0,383.0,498.0,56,30.0,28.6,37.2,52.2,40.6
+Strathbogie,Hume,Regional,26430,1189.0,335.0,470.0,38,40.3,28.2,39.5,52.7,37.6
+Murrindindi,Hume,Regional,25620,1283.0,358.0,440.0,33,22.9,27.9,34.3,53.2,44.4
+South Gippsland,Gippsland,Regional,26170,1264.0,350.0,440.0,83,25.7,27.7,34.8,53.5,43.2
+Colac-Otway,Barwon South West,Regional,21750,1278.0,350.0,485.0,79,38.6,27.4,37.9,54.1,39.5
+Glenelg,Barwon South West,Regional,22410,1216.0,330.0,450.0,77,36.4,27.1,37.0,54.0,40.5
+Wangaratta,Hume,Regional,26700,1328.0,360.0,460.0,147,27.8,27.1,34.6,54.4,43.5
+Wellington,Gippsland,Regional,26810,1271.0,340.0,480.0,232,41.2,26.8,37.8,54.7,39.9
+Moira,Hume,Regional,24900,1194.0,320.0,500.0,142,56.3,26.8,41.9,54.4,35.4
+Warrnambool,Barwon South West,Regional,26730,1422.0,380.0,560.0,204,47.4,26.7,39.4,55.6,38.5
+Baw Baw,Gippsland,Regional,20830,1496.0,395.0,550.0,258,39.2,26.4,36.8,55.8,41.3
+Campaspe,Loddon Mallee,Regional,21370,1265.0,330.0,480.0,112,45.5,26.1,37.9,55.9,39.6
+Greater Geelong,Barwon South West,Regional,22750,1592.0,415.0,530.0,1907,27.7,26.1,33.3,55.9,45.8
+Greater Bendigo,Loddon Mallee,Regional,22620,1448.0,375.0,510.0,656,36.0,25.9,35.2,56.8,43.2
+Surf Coast,Barwon South West,Regional,26490,2086.0,540.0,600.0,275,11.1,25.9,28.8,56.4,52.0
+Mildura,Loddon Mallee,Regional,24780,1342.0,340.0,480.0,442,41.2,25.3,35.8,57.4,42.0
+Wodonga,Hume,Regional,27170,1500.0,380.0,540.0,309,42.1,25.3,36.0,58.1,42.3
+Greater Dandenong,Southern Metro,Metro,22670,1454.0,365.0,550.0,852,50.7,25.1,37.8,58.2,39.6
+Corangamite,Barwon South West,Regional,21830,1265.0,315.0,380.0,54,20.6,24.9,30.0,58.0,49.9
+Latrobe,Gippsland,Regional,23810,1259.0,313.0,430.0,572,37.4,24.9,34.2,57.2,44.4
+Ballarat,Grampians,Regional,20570,1429.0,350.0,450.0,994,28.6,24.5,31.5,59.1,47.6
+Northern Grampians,Grampians,Regional,25810,1130.0,275.0,400.0,42,45.5,24.3,35.4,58.7,42.8
+Frankston,Southern Metro,Metro,22170,1653.0,400.0,590.0,737,47.5,24.2,35.7,59.3,42.1
+Pyrenees,Grampians,Regional,25990,1098.0,265.0,400.0,12,50.9,24.1,36.4,59.6,41.3
+Manningham,Eastern Metro,Metro,24210,1920.0,460.0,700.0,515,52.2,24.0,36.5,58.4,41.0
+Ararat,Grampians,Regional,20260,1255.0,300.0,413.0,60,37.7,23.9,32.9,59.1,45.8
+Brimbank,North and West Metro,Metro,21180,1506.0,360.0,500.0,825,38.9,23.9,33.2,60.1,45.9
+Horsham,Grampians,Regional,23190,1381.0,330.0,430.0,109,30.3,23.9,31.1,60.3,48.1
+Gannawarra,Loddon Mallee,Regional,22250,1069.0,255.0,370.0,27,45.1,23.9,34.6,60.1,44.1
+Indigo,Hume,Regional,23350,1510.0,360.0,500.0,33,38.9,23.8,33.1,61.0,46.0
+Greater Shepparton,Hume,Regional,22830,1400.0,330.0,495.0,430,50.0,23.6,35.4,60.5,42.7
+Knox,Eastern Metro,Metro,23670,1884.0,437.0,630.0,531,44.2,23.2,33.4,60.6,44.7
+Bayside,Southern Metro,Metro,20910,2488.0,570.0,760.0,542,33.3,22.9,30.5,60.8,49.4
+Hume,North and West Metro,Metro,23270,1704.0,390.0,525.0,1629,34.6,22.9,30.8,62.8,48.7
+Whitehorse,Eastern Metro,Metro,26980,1842.0,420.0,650.0,1084,54.8,22.8,35.3,60.0,43.0
+Southern Grampians,Barwon South West,Regional,26260,1262.0,285.0,390.0,42,36.8,22.6,30.9,61.6,48.6
+Yarra Ranges,Eastern Metro,Metro,27450,1882.0,425.0,620.0,323,45.9,22.6,32.9,61.5,45.5
+Maroondah,Eastern Metro,Metro,24410,1867.0,420.0,600.0,448,42.9,22.5,32.1,61.6,47.0
+Moyne,Barwon South West,Regional,25490,1532.0,345.0,470.0,27,36.2,22.5,30.7,62.8,49.1
+Kingston,Southern Metro,Metro,23430,1915.0,430.0,620.0,784,44.2,22.5,32.4,61.0,46.6
+Monash,Eastern Metro,Metro,24970,1901.0,425.0,670.0,954,57.6,22.4,35.2,61.1,42.6
+Macedon Ranges,Loddon Mallee,Regional,24130,2059.0,460.0,585.0,117,27.2,22.3,28.4,62.1,52.5
+Melbourne,North and West Metro,Metro,24600,1678.0,370.0,680.0,4948,83.8,22.1,40.5,63.6,34.3
+Mitchell,Hume,Regional,24850,1719.0,380.0,470.0,341,23.7,22.1,27.3,63.4,54.2
+Moorabool,Grampians,Regional,25150,1784.0,390.0,500.0,142,28.2,21.9,28.0,63.5,52.9
+Towong,Hume,Regional,26670,1280.0,280.0,438.0,12,56.4,21.9,34.2,63.1,43.4
+Whittlesea,North and West Metro,Metro,27070,1768.0,380.0,540.0,1268,42.1,21.5,30.5,65.3,49.2
+Casey,Southern Metro,Metro,21610,1919.0,410.0,595.0,1775,45.1,21.4,31.0,66.4,48.2
+Golden Plains,Grampians,Regional,22490,1899.0,405.0,470.0,42,16.0,21.3,24.7,64.9,58.6
+Darebin,North and West Metro,Metro,21890,1829.0,390.0,590.0,1082,51.3,21.3,32.3,63.8,46.8
+Buloke,Loddon Mallee,Regional,21270,1088.0,230.0,310.0,11,34.8,21.1,28.5,65.8,52.2
+Cardinia,Southern Metro,Metro,21450,1874.0,390.0,575.0,605,47.4,20.8,30.7,66.9,48.8
+Swan Hill,Loddon Mallee,Regional,26610,1377.0,280.0,400.0,83,42.9,20.3,29.0,65.8,51.5
+Hobsons Bay,North and West Metro,Metro,23110,1974.0,400.0,590.0,474,47.5,20.3,29.9,64.8,50.2
+Banyule,North and West Metro,Metro,20660,2027.0,410.0,580.0,758,41.5,20.2,28.6,65.3,52.1
+Merri-bek,North and West Metro,Metro,25250,1944.0,390.0,595.0,1434,52.6,20.1,30.6,66.5,49.0
+Melton,North and West Metro,Metro,24650,1887.0,380.0,480.0,2151,26.3,20.1,25.4,68.7,58.1
+Yarra,North and West Metro,Metro,27350,2271.0,450.0,660.0,1154,46.7,19.8,29.1,68.1,51.9
+Port Phillip,Southern Metro,Metro,25900,2069.0,400.0,650.0,1527,62.5,19.3,31.4,69.0,47.3
+Yarriambiack,Grampians,Regional,27630,1107.0,210.0,280.0,9,33.3,19.0,25.3,69.1,56.8
+Maribyrnong,North and West Metro,Metro,24330,1998.0,380.0,585.0,878,53.9,19.0,29.3,68.6,51.1
+Hindmarsh,Grampians,Regional,22980,1155.0,220.0,320.0,11,45.5,19.0,27.7,68.2,53.4
+Moonee Valley,North and West Metro,Metro,25060,2011.0,380.0,575.0,820,51.3,18.9,28.6,67.4,52.0
+Stonnington,Southern Metro,Metro,26350,2210.0,410.0,650.0,1504,58.5,18.6,29.4,70.3,51.1
+Glen Eira,Southern Metro,Metro,22310,2133.0,395.0,640.0,1397,62.0,18.5,30.0,68.4,50.0
+Wyndham,North and West Metro,Metro,27260,2024.0,370.0,490.0,2803,32.4,18.3,24.2,73.0,60.7
+Boroondara,Eastern Metro,Metro,21110,2377.0,415.0,650.0,1051,56.6,17.5,27.3,70.9,54.5
+Nillumbik,North and West Metro,Metro,25710,2477.0,430.0,600.0,159,39.5,17.4,24.2,72.7,61.0

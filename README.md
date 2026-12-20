@@ -5,6 +5,22 @@ How far have rents in Victoria moved since the 2021 Census, and where are they h
 **Data:** 155,019 quarterly rent medians across 79 councils and 146 suburb groups (1999–2026), plus 2021 Census household income for every Victorian council.
 **Stack:** Python (ingest) · DuckDB SQL (models and checks) · Power BI (dashboard) · matplotlib (README charts)
 
+## Power BI dashboard
+
+Three pages, built in Power BI Desktop from the star-schema exports: [`dashboard/vic_rental_affordability.pbix`](dashboard/vic_rental_affordability.pbix) · [PDF version](dashboard/vic_rental_affordability.pdf)
+
+**Overview:** headline numbers and Victoria's rent trend by property type, 1999–2026.
+
+![Overview page](dashboard/overview.png)
+
+**Affordability by council:** 2026 rent as a share of 2021 income for every council, with the 30% rental-stress line, plus a sortable table.
+
+![Affordability by council page](dashboard/affordability_by_council.png)
+
+**Suburb growth:** the 15 fastest-growing suburb groups, filterable by property type.
+
+![Suburb growth page](dashboard/suburb_growth.png)
+
 ## Key findings
 
 1. **Victoria's median weekly rent for new leases rose 44% in five years**, from $390 (June 2021) to $560 (June 2026). One-bedroom flats rose fastest, up 61% from $310 to $500, partly because they started from a COVID-era low: the 1-bedroom median fell from $380 (March 2020) to $310 (June 2021).
@@ -69,7 +85,7 @@ python charts.py     # charts/*.png
 
 `data/raw/` holds the source files, so the pipeline runs offline. `fetch_abs.py` refreshes the Census table from the ABS API.
 
-To build the dashboard, see **[POWERBI.md](POWERBI.md)**.
+The finished dashboard is in `dashboard/`. To rebuild it from scratch, see **[POWERBI.md](POWERBI.md)**.
 
 ## Sources and licences
 
